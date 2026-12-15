@@ -1,5 +1,23 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+
+test("reads the new Richmond Hill tabs and respects seasonal and venue closures", () => {
+  const html = `<main><section>
+    <div class="component-introduction">Fall drop-in swim schedule. This schedule is valid until January 3, 2027.</div>
+    <button aria-controls="bayview">Bayview Hill Pool</button>
+    <div class="tab-pane" id="bayview"><table>
+      <tr><th>Activity</th><th>Monday</th><th>Thursday</th></tr>
+      <tr><td>Lane Swim</td><td><p>10 - 11 a.m.</p><p>2 - 3 p.m.</p></td><td>3:30 - 4:30 p.m.</td></tr>
+    </table><p>Closures: November 23 - December 20, December 24 (after 4 p.m.)</p></div>
+  </section></main>`;
+  const events = parseRichmondHillSchedule(html, {
+    heading: /drop-in swim schedule/i, defaultType: "Leisure Swim", url: "https://example.com/",
+  }, ["2026-12-14", "2026-12-21", "2026-12-24", "2027-01-04"]);
+  assert.deepEqual(events.map(({ date, venue, start }) => [date, venue, start]), [
+    ["2026-12-21", "Bayview Hill Pool", "10:00"],
+    ["2026-12-21", "Bayview Hill Pool", "14:00"],
+  ]);
+});
 import {
   classifyActivity,
   addDays,

@@ -23,12 +23,12 @@ export const CITY_CONFIGS = [
 
 export const RICHMOND_HILL_SOURCES = [
   {
-    url: "https://www.richmondhill.ca/en/things-to-do/Swimming.aspx",
+    url: "https://www.richmondhill.ca/parks-recreation-culture/recreation-and-sports/swimming/",
     heading: /Drop-In Swim Schedule/i,
     defaultType: "Leisure Swim",
   },
   {
-    url: "https://www.richmondhill.ca/en/things-to-do/aquafitness-schedule-and-fees.aspx",
+    url: "https://www.richmondhill.ca/parks-recreation-culture/recreation-and-sports/fitness/aquafitness-classes/",
     heading: /Aquafitness Schedules/i,
     defaultType: "Aquafit",
   },
@@ -138,25 +138,113 @@ function cleanText(value) {
 }
 
 function headingContainsDate(heading, dateKey) {
-  const year = Number(dateKey.slice(0, 4));
-  const date = new Date(`${dateKey}T12:00:00Z`);
   const months = "January|February|March|April|May|June|July|August|September|October|November|December";
   const matches = [...heading.matchAll(new RegExp(`(${months})\\s+(\\d{1,2})(?:,\\s*(\\d{4}))?`, "gi"))];
   if (!matches.length) return true;
-  const toDate = (match, fallbackYear) => new Date(`${match[1]} ${match[2]}, ${match[3] || fallbackYear} 12:00:00 UTC`);
-  if (matches.length === 1 && /until/i.test(heading)) return date <= toDate(matches[0], year);
+  const toDate = (match) => monthDayAgainst(dateKey, match[1], match[2], match[3]);
+  if (matches.length === 1 && /until/i.test(heading)) return dateKey <= toDate(matches[0]);
   if (matches.length >= 2) {
-    const start = toDate(matches[0], year);
-    let endYear = Number(matches[1][3] || year);
-    let end = toDate(matches[1], endYear);
-    if (end < start && !matches[1][3]) end = toDate(matches[1], year + 1);
-    return date >= start && date <= end;
+    const start = toDate(matches[0]);
+    const end = toDate(matches[1]);
+    return dateKey >= start && dateKey <= end;
   }
   return true;
 }
 
+const monthNames = "January|February|March|April|May|June|July|August|September|October|November|December";
+const cityDate = new RegExp(`(?:(${monthNames})\\s+)?(\\d{1,2})(?:,\\s*(\\d{4}))?`, "i");
+
+function monthDayAgainst(dateKey, month, day, year) {
+  const targetYear = Number(dateKey.slice(0, 4));
+  const date = new Date(`${month} ${day}, ${year || targetYear} 12:00:00 UTC`);
+  if (!year) {
+    const target = new Date(`${dateKey}T12:00:00Z`);
+    const distance = (date - target) / 86400000;
+    if (Math.abs(distance) > 183) date.setUTCFullYear(targetYear - Math.sign(distance));
+  }
+  return date.toISOString().slice(0, 10);
+}
+
+function richmondHillClosed(notes, dateKey, activity, endTime) {
+  return notes.some((note) => {
+    const separator = note.indexOf(":");
+    if (separator < 0) return false;
+    const label = note.slice(0, separator);
+    const entries = note.slice(separator + 1).trim().replace(
+      /(\d{1,2}) and (\d{1,2})( \(after [^)]+\))/gi,
+      "$1$3, $2$3",
+    );
+    if (!/^(closures?|exclusion dates|cancellations?)$/i.test(label) || !entries) return false;
+    let currentMonth;
+    for (const entry of entries.replace(/\band\s+(?=\d)/gi, ", ").split(/,\s*(?!\d{4}\b)/)) {
+      const [dates, qualification = ""] = entry.split("(");
+      const [from, to] = dates.split(/\s*[-–—]\s*/).map((part) => cityDate.exec(part));
+      if (!from || !(currentMonth = from[1] || currentMonth)) continue;
+      const start = monthDayAgainst(dateKey, currentMonth, from[2], from[3]);
+      const end = to ? monthDayAgainst(dateKey, to[1] || currentMonth, to[2], to[3]) : start;
+      if (dateKey < start || dateKey > end) continue;
+      const cutoff = qualification.match(/after\s+([\d:]+\s*(?:a\.?m\.?|p\.?m\.?))/i);
+      if (cutoff) return endTime > parseTime(cutoff[1]);
+      if (/^(cancellations?|exclusion dates)$/i.test(label) && qualification &&
+          !activity.toLowerCase().includes(qualification.replace(/\).*/, "").trim().toLowerCase())) continue;
+      return true;
+    }
+    return false;
+  });
+}
+
+function parseRichmondHillVenuePanels($, sourceConfig, targetDates) {
+  const labels = new Map();
+  $("[aria-controls], [data-bs-target], a[href^='#']").each((_, element) => {
+    const control = $(element);
+    const target = control.attr("aria-controls") || (control.attr("data-bs-target") || control.attr("href") || "").replace(/^#/, "");
+    const label = cleanText(control.text());
+    if (target && /(?:Pool|Centre)$/i.test(label)) labels.set(target, label);
+  });
+  const events = [];
+  for (const element of $("main table").toArray()) {
+    const table = $(element);
+    const panel = table.closest(".tab-pane, .collapse");
+    const venue = labels.get(panel.attr("id"));
+    if (!venue) continue;
+    const intro = cleanText(panel.closest("section").find(".component-introduction").text());
+    if (!sourceConfig.heading.test(intro)) continue;
+    const validity = intro.match(/(?:schedule is|schedules are) valid ([^.]+)/i)?.[1];
+    const notes = table.nextAll().map((_, node) => cleanText($(node).text())).get();
+    const rows = table.find("tr").toArray();
+    const columns = $(rows[0]).find("th,td").map((_, cell) => cleanText($(cell).text()).toLowerCase()).get();
+    for (const date of targetDates) {
+      if (validity && !headingContainsDate(validity, date)) continue;
+      const weekday = new Date(`${date}T12:00:00Z`).toLocaleDateString("en-CA", { weekday: "long", timeZone: "UTC" }).toLowerCase();
+      const column = columns.indexOf(weekday);
+      if (column <= 0) continue;
+      for (const row of rows.slice(1)) {
+        const cells = $(row).children("th,td");
+        const activity = cleanText(cells.first().text());
+        const cell = cells.eq(column).clone();
+        cell.find("br").replaceWith("\n");
+        cell.find("p,li").append("\n");
+        for (const range of parseTimeRanges(cell.text())) {
+          if (range.start >= range.end || richmondHillClosed(notes, date, activity, range.end)) continue;
+          events.push({
+            date, venue, ...range,
+            type: classifyActivity(activity, sourceConfig.defaultType),
+            womenOnly: isWomenOnly(activity),
+            free: false,
+            fee: "Richmond Hill drop-in fee",
+            source: sourceConfig.url,
+          });
+        }
+      }
+    }
+  }
+  return events;
+}
+
 export function parseRichmondHillSchedule(html, sourceConfig, targetDates) {
   const $ = cheerio.load(html);
+  const venuePanelEvents = parseRichmondHillVenuePanels($, sourceConfig, targetDates);
+  if (venuePanelEvents.length) return venuePanelEvents;
   const events = [];
   const headings = $("h2").filter((_, element) => sourceConfig.heading.test(cleanText($(element).text()))).toArray();
   for (const dateKey of targetDates) {
