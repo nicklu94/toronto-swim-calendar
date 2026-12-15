@@ -1,8 +1,8 @@
 export const scheduleMetadata = {
-  "cacheStart": "2026-11-30",
-  "cacheEnd": "2026-12-15",
-  "fetchedAt": "2026-11-30T23:38:47.958Z",
-  "updatedLabel": "11/30 18:38"
+  "cacheStart": "2026-12-14",
+  "cacheEnd": "2026-12-29",
+  "fetchedAt": "2026-12-15T00:05:53.548Z",
+  "updatedLabel": "12/14 19:05"
 } as const;
 
 export const venues = [
@@ -17,13 +17,23 @@ export const venues = [
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
+    "id": "albert-campbell-collegiate-institute",
+    "name": "Albert Campbell Collegiate Institute",
+    "shortName": "Albert Campbell",
+    "district": "Scarborough",
+    "lat": 43.809265,
+    "lng": -79.272212,
+    "color": "#7a4b95",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1110"
+  },
+  {
     "id": "albion-pool-and-health-club",
     "name": "Albion Pool and Health Club",
     "shortName": "Albion Pool and Health Club",
     "district": "Etobicoke York",
     "lat": 43.7392632426,
     "lng": -79.5811300019,
-    "color": "#7a4b95",
+    "color": "#687d39",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
@@ -33,7 +43,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.6017214884,
     "lng": -79.5477780552,
-    "color": "#687d39",
+    "color": "#a34d78",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
@@ -43,7 +53,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6611733002,
     "lng": -79.473882206,
-    "color": "#a34d78",
+    "color": "#1779a7",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
@@ -53,7 +63,7 @@ export const venues = [
     "district": "North York",
     "lat": 43.7811383787,
     "lng": -79.4469957603,
-    "color": "#1779a7",
+    "color": "#c87d24",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
@@ -63,8 +73,18 @@ export const venues = [
     "district": "Scarborough",
     "lat": 43.6954854305,
     "lng": -79.2621805295,
-    "color": "#c87d24",
+    "color": "#397d67",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+  },
+  {
+    "id": "cedarbrae-collegiate-institute",
+    "name": "Cedarbrae Collegiate Institute",
+    "shortName": "Cedarbrae",
+    "district": "Scarborough",
+    "lat": 43.756582,
+    "lng": -79.226156,
+    "color": "#8b5b3e",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1143"
   },
   {
     "id": "centennial-recreation-centre-scarborough",
@@ -73,7 +93,7 @@ export const venues = [
     "district": "Scarborough",
     "lat": 43.7745337738,
     "lng": -79.2370287041,
-    "color": "#397d67",
+    "color": "#3976b8",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
@@ -83,8 +103,18 @@ export const venues = [
     "district": "North York",
     "lat": 43.8001014521,
     "lng": -79.3712734,
-    "color": "#8b5b3e",
+    "color": "#7a4b95",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+  },
+  {
+    "id": "da-morrison-middle-school",
+    "name": "DA Morrison Middle School",
+    "shortName": "DA Morrison Middle School",
+    "district": "Toronto and East York",
+    "lat": 43.69542425,
+    "lng": -79.31168994,
+    "color": "#687d39",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1164"
   },
   {
     "id": "dennis-r-timbrell-resource-centre",
@@ -93,7 +123,7 @@ export const venues = [
     "district": "North York",
     "lat": 43.7178757617,
     "lng": -79.3317945617,
-    "color": "#3976b8",
+    "color": "#a34d78",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
@@ -103,7 +133,7 @@ export const venues = [
     "district": "North York",
     "lat": 43.7671270409,
     "lng": -79.4153038949,
-    "color": "#7a4b95",
+    "color": "#1779a7",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
   },
   {
@@ -113,7 +143,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6861614627,
     "lng": -79.3211484935,
-    "color": "#687d39",
+    "color": "#c87d24",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
   },
   {
@@ -123,8 +153,18 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6917662254,
     "lng": -79.3492559061,
-    "color": "#a34d78",
+    "color": "#397d67",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "id": "emery-collegiate-institute",
+    "name": "Emery Collegiate Institute",
+    "shortName": "Emery",
+    "district": "Etobicoke York",
+    "lat": 43.74872599,
+    "lng": -79.53958063,
+    "color": "#8b5b3e",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1186"
   },
   {
     "id": "ethennonnhawahstihnen-community-recreation-centre-and-library",
@@ -133,7 +173,7 @@ export const venues = [
     "district": "North York",
     "lat": 43.76856852,
     "lng": -79.37563063,
-    "color": "#1779a7",
+    "color": "#3976b8",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
@@ -143,7 +183,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.6502300613,
     "lng": -79.5844327452,
-    "color": "#c87d24",
+    "color": "#7a4b95",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
@@ -153,8 +193,28 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6766857432,
     "lng": -79.3149233158,
-    "color": "#397d67",
+    "color": "#687d39",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=308"
+  },
+  {
+    "id": "frankland-community-centre",
+    "name": "Frankland Community Centre",
+    "shortName": "Frankland",
+    "district": "Toronto and East York",
+    "lat": 43.6772435104,
+    "lng": -79.3501468991,
+    "color": "#a34d78",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=39"
+  },
+  {
+    "id": "gordon-a-brown-middle-school",
+    "name": "Gordon A. Brown Middle School",
+    "shortName": "Gordon A. Brown Middle School",
+    "district": "Toronto and East York",
+    "lat": 43.70753935,
+    "lng": -79.30536914,
+    "color": "#1779a7",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1205"
   },
   {
     "id": "gus-ryder-pool-and-health-club",
@@ -163,7 +223,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.6012154911,
     "lng": -79.5219470045,
-    "color": "#8b5b3e",
+    "color": "#c87d24",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
@@ -173,18 +233,8 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6510882561,
     "lng": -79.3908365215,
-    "color": "#3976b8",
+    "color": "#397d67",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
-  },
-  {
-    "id": "hillcrest-community-centre",
-    "name": "Hillcrest Community Centre",
-    "shortName": "Hillcrest",
-    "district": "Toronto and East York",
-    "lat": 43.6791928045,
-    "lng": -79.4159949473,
-    "color": "#7a4b95",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
   },
   {
     "id": "humber-community-pool",
@@ -193,7 +243,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.7305517835,
     "lng": -79.608667829,
-    "color": "#687d39",
+    "color": "#8b5b3e",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
   },
   {
@@ -203,8 +253,18 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6604475847,
     "lng": -79.3453133539,
-    "color": "#a34d78",
+    "color": "#3976b8",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "id": "john-innes-community-recreation-centre",
+    "name": "John Innes Community Recreation Centre",
+    "shortName": "John Innes",
+    "district": "Toronto and East York",
+    "lat": 43.6554231288,
+    "lng": -79.3703437807,
+    "color": "#7a4b95",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=63"
   },
   {
     "id": "joseph-j-piccininni-community-recreation-centre",
@@ -213,7 +273,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6753207225,
     "lng": -79.4514499254,
-    "color": "#1779a7",
+    "color": "#687d39",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
@@ -223,7 +283,7 @@ export const venues = [
     "district": "North York",
     "lat": 43.701891,
     "lng": -79.36099099,
-    "color": "#c87d24",
+    "color": "#a34d78",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
   },
   {
@@ -233,7 +293,7 @@ export const venues = [
     "district": "Scarborough",
     "lat": 43.803059,
     "lng": -79.226017,
-    "color": "#397d67",
+    "color": "#1779a7",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1255"
   },
   {
@@ -243,7 +303,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.687172376,
     "lng": -79.2997884972,
-    "color": "#8b5b3e",
+    "color": "#c87d24",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
@@ -253,7 +313,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6473984626,
     "lng": -79.4331856298,
-    "color": "#3976b8",
+    "color": "#397d67",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
@@ -263,7 +323,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6679040188,
     "lng": -79.3395835221,
-    "color": "#7a4b95",
+    "color": "#8b5b3e",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
@@ -273,7 +333,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.648379084,
     "lng": -79.5196174904,
-    "color": "#687d39",
+    "color": "#3976b8",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
@@ -283,7 +343,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.6342945544,
     "lng": -79.5164833659,
-    "color": "#a34d78",
+    "color": "#7a4b95",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
@@ -293,7 +353,7 @@ export const venues = [
     "district": "North York",
     "lat": 43.7060603033,
     "lng": -79.4045943922,
-    "color": "#1779a7",
+    "color": "#687d39",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
@@ -303,7 +363,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6612288668,
     "lng": -79.3611018311,
-    "color": "#c87d24",
+    "color": "#a34d78",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
@@ -313,7 +373,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.643359689,
     "lng": -79.4371133056,
-    "color": "#397d67",
+    "color": "#1779a7",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=243"
   },
   {
@@ -323,7 +383,7 @@ export const venues = [
     "district": "Scarborough",
     "lat": 43.805171,
     "lng": -79.189786,
-    "color": "#8b5b3e",
+    "color": "#c87d24",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
@@ -333,7 +393,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.665903489,
     "lng": -79.3228166065,
-    "color": "#3976b8",
+    "color": "#397d67",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=267"
   },
   {
@@ -343,7 +403,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6518252776,
     "lng": -79.4049504151,
-    "color": "#7a4b95",
+    "color": "#8b5b3e",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
@@ -353,7 +413,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6497591195,
     "lng": -79.3649478632,
-    "color": "#687d39",
+    "color": "#3976b8",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
@@ -363,7 +423,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6439799368,
     "lng": -79.4771006187,
-    "color": "#a34d78",
+    "color": "#7a4b95",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
@@ -373,7 +433,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.7221973665,
     "lng": -79.5519841574,
-    "color": "#1779a7",
+    "color": "#687d39",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
@@ -383,7 +443,7 @@ export const venues = [
     "district": "Scarborough",
     "lat": 43.7907755,
     "lng": -79.1936912,
-    "color": "#c87d24",
+    "color": "#a34d78",
     "source": "https://www.tpasc.ca/portal/city-toronto/schedule"
   },
   {
@@ -393,18 +453,8 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6462504565,
     "lng": -79.41487781,
-    "color": "#397d67",
+    "color": "#1779a7",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "id": "vaughan-road-academy",
-    "name": "Vaughan Road Academy",
-    "shortName": "Vaughan Road Academy",
-    "district": "Toronto and East York",
-    "lat": 43.690589,
-    "lng": -79.436815,
-    "color": "#8b5b3e",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
   },
   {
     "id": "wallace-emerson-community-recreation-centre",
@@ -413,7 +463,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6673368844,
     "lng": -79.4393144856,
-    "color": "#3976b8",
+    "color": "#c87d24",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
@@ -423,7 +473,7 @@ export const venues = [
     "district": "Toronto and East York",
     "lat": 43.6677008503,
     "lng": -79.3745558804,
-    "color": "#7a4b95",
+    "color": "#397d67",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
@@ -433,7 +483,7 @@ export const venues = [
     "district": "Scarborough",
     "lat": 43.746001,
     "lng": -79.30676699,
-    "color": "#687d39",
+    "color": "#8b5b3e",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
   },
   {
@@ -443,7 +493,7 @@ export const venues = [
     "district": "Etobicoke York",
     "lat": 43.6878729055,
     "lng": -79.4820344156,
-    "color": "#a34d78",
+    "color": "#3976b8",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   }
 ] as const;
@@ -453,7 +503,7 @@ type SwimType = "Leisure Swim" | "Lane Swim" | "Aquafit";
 
 export const schedule: Array<{date: string; venue: VenueId; start: string; end: string; type: SwimType; womenOnly: boolean; free: boolean; fee: string; source: string}> = [
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:40",
@@ -464,7 +514,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -475,7 +525,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -486,18 +536,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-11-30",
-    "venue": "main-square-community-recreation-centre",
-    "start": "06:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -508,29 +547,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-11-30",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -541,7 +558,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "07:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-14",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "10:00",
@@ -552,7 +580,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -563,7 +591,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -574,7 +602,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -585,18 +613,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-11-30",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "07:00",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "memorial-pool-and-health-club",
     "start": "07:00",
     "end": "08:25",
@@ -607,7 +624,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -618,7 +635,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "07:00",
     "end": "08:30",
@@ -629,7 +646,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -640,7 +657,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-14",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "08:15",
@@ -651,7 +679,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "birchmount-community-centre",
     "start": "07:15",
     "end": "08:45",
@@ -662,7 +690,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
@@ -673,7 +701,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:15",
@@ -684,7 +712,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "07:30",
     "end": "09:30",
@@ -695,29 +723,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-11-30",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "norseman-community-school-and-pool",
     "start": "07:30",
     "end": "08:25",
@@ -728,7 +734,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "alderwood-pool",
     "start": "08:00",
     "end": "09:00",
@@ -739,7 +745,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "09:00",
@@ -750,29 +756,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-11-30",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "08:00",
-    "end": "11:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
     "end": "09:30",
@@ -783,18 +767,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-11-30",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "08:00",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -805,7 +778,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -816,7 +789,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "york-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -827,7 +800,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -838,10 +811,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:45",
-    "end": "10:15",
+    "end": "10:30",
     "type": "Lane Swim",
     "womenOnly": true,
     "free": true,
@@ -849,7 +822,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "albion-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -860,18 +833,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-11-30",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "09:00",
     "end": "10:00",
@@ -882,7 +844,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -893,7 +855,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -904,7 +866,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "etobicoke-olympium",
     "start": "09:15",
     "end": "10:15",
@@ -915,18 +877,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-11-30",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-14",
+    "venue": "jimmie-simpson-recreation-centre",
     "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
+    "end": "10:30",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "east-york-community-recreation-centre",
     "start": "09:30",
     "end": "10:45",
@@ -937,7 +899,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -948,7 +910,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -959,7 +921,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -970,7 +932,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -981,7 +943,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "trinity-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -992,7 +954,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -1003,7 +965,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "memorial-pool-and-health-club",
     "start": "09:45",
     "end": "10:45",
@@ -1014,7 +976,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "york-recreation-centre",
     "start": "09:45",
     "end": "10:45",
@@ -1025,7 +987,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -1036,7 +998,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -1047,7 +1009,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:00",
     "end": "11:00",
@@ -1058,7 +1020,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "albion-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -1069,7 +1031,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -1080,7 +1042,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "cummer-park-community-centre",
     "start": "10:15",
     "end": "11:15",
@@ -1091,18 +1053,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-11-30",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "10:15",
     "end": "11:15",
@@ -1113,7 +1064,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "norseman-community-school-and-pool",
     "start": "10:15",
     "end": "11:15",
@@ -1124,7 +1075,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "10:30",
     "end": "11:45",
@@ -1135,7 +1086,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "10:45",
     "end": "11:40",
@@ -1146,7 +1097,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "main-square-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -1157,7 +1108,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -1168,7 +1119,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "trinity-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -1179,10 +1130,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "wellesley-community-centre",
     "start": "10:45",
-    "end": "13:00",
+    "end": "14:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -1190,18 +1141,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-11-30",
-    "venue": "humber-community-pool",
-    "start": "11:00",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "memorial-pool-and-health-club",
     "start": "11:00",
     "end": "12:00",
@@ -1212,7 +1152,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "12:00",
@@ -1223,7 +1163,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -1234,7 +1174,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "11:15",
     "end": "15:15",
@@ -1245,18 +1185,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-11-30",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "11:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "mary-mccormick-recreation-centre",
     "start": "11:15",
     "end": "12:15",
@@ -1267,7 +1196,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "north-toronto-memorial-community-centre",
     "start": "11:15",
     "end": "14:00",
@@ -1278,7 +1207,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -1289,7 +1218,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "alderwood-pool",
     "start": "11:30",
     "end": "13:25",
@@ -1300,7 +1229,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "13:15",
@@ -1311,7 +1240,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -1322,7 +1251,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -1333,7 +1262,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "etobicoke-olympium",
     "start": "11:30",
     "end": "13:55",
@@ -1344,7 +1273,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "swansea-community-recreation-centre",
     "start": "11:30",
     "end": "12:15",
@@ -1355,7 +1284,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "york-recreation-centre",
     "start": "11:30",
     "end": "12:45",
@@ -1366,7 +1295,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -1377,18 +1306,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-11-30",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "11:45",
-    "end": "12:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -1399,7 +1317,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -1410,7 +1328,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:45",
     "end": "13:15",
@@ -1421,18 +1339,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-11-30",
-    "venue": "main-square-community-recreation-centre",
-    "start": "11:50",
-    "end": "13:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -1443,18 +1350,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-11-30",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "etobicoke-olympium",
     "start": "12:00",
     "end": "13:25",
@@ -1465,7 +1361,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:00",
     "end": "13:00",
@@ -1476,7 +1372,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "trinity-community-recreation-centre",
     "start": "12:00",
     "end": "15:45",
@@ -1487,7 +1383,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:15",
     "end": "14:15",
@@ -1498,7 +1394,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "14:15",
@@ -1509,7 +1405,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "14:00",
@@ -1520,7 +1416,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "mary-mccormick-recreation-centre",
     "start": "12:30",
     "end": "15:00",
@@ -1531,18 +1427,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-11-30",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "12:30",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -1553,7 +1438,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "12:45",
     "end": "14:15",
@@ -1564,7 +1449,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -1575,7 +1460,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "albion-pool-and-health-club",
     "start": "13:00",
     "end": "13:45",
@@ -1586,7 +1471,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "birchmount-community-centre",
     "start": "13:00",
     "end": "14:00",
@@ -1597,18 +1482,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-11-30",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "cummer-park-community-centre",
     "start": "13:15",
     "end": "14:15",
@@ -1619,7 +1493,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "east-york-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -1630,7 +1504,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "13:15",
     "end": "15:15",
@@ -1641,7 +1515,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:30",
@@ -1652,7 +1526,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -1663,7 +1537,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -1674,7 +1548,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "birchmount-community-centre",
     "start": "14:00",
     "end": "15:00",
@@ -1685,18 +1559,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-11-30",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "14:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:00",
     "end": "15:00",
@@ -1707,18 +1570,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-11-30",
-    "venue": "main-square-community-recreation-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:15",
     "end": "15:15",
@@ -1729,18 +1581,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-11-30",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "14:30",
     "end": "15:30",
@@ -1751,7 +1592,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "east-york-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -1762,7 +1603,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "16:00",
@@ -1773,7 +1614,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "memorial-pool-and-health-club",
     "start": "15:15",
     "end": "16:10",
@@ -1784,7 +1625,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "birchmount-community-centre",
     "start": "16:00",
     "end": "17:00",
@@ -1795,7 +1636,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "16:00",
+    "end": "18:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-14",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
@@ -1806,7 +1669,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "16:15",
     "end": "17:10",
@@ -1817,18 +1680,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-11-30",
-    "venue": "earl-beatty-community-centre",
-    "start": "16:30",
-    "end": "17:30",
+    "date": "2026-12-14",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "scadding-court-community-centre",
     "start": "16:30",
     "end": "19:15",
@@ -1839,10 +1702,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "antibes-community-centre",
     "start": "17:00",
-    "end": "21:00",
+    "end": "18:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -1850,7 +1713,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
+    "venue": "jimmie-simpson-recreation-centre",
+    "start": "17:00",
+    "end": "18:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "17:15",
+    "end": "20:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-14",
     "venue": "norseman-community-school-and-pool",
     "start": "17:30",
     "end": "18:15",
@@ -1861,7 +1746,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "north-toronto-memorial-community-centre",
     "start": "18:15",
     "end": "19:15",
@@ -1872,7 +1757,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "18:30",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-14",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -1883,18 +1790,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-11-30",
-    "venue": "wexford-collegiate-institute",
-    "start": "18:30",
-    "end": "19:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "wellesley-community-centre",
     "start": "18:35",
     "end": "19:30",
@@ -1905,7 +1801,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "18:45",
     "end": "19:45",
@@ -1916,18 +1812,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-11-30",
-    "venue": "hillcrest-community-centre",
-    "start": "19:00",
-    "end": "20:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "19:00",
     "end": "20:00",
@@ -1938,7 +1823,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "annette-community-recreation-centre",
     "start": "19:05",
     "end": "20:00",
@@ -1949,18 +1834,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-11-30",
-    "venue": "trinity-community-recreation-centre",
-    "start": "19:15",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "scadding-court-community-centre",
     "start": "19:30",
     "end": "21:00",
@@ -1971,7 +1845,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "19:30",
     "end": "20:55",
@@ -1982,7 +1856,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "swansea-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -1993,7 +1867,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
+    "venue": "wellesley-community-centre",
+    "start": "19:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-14",
     "venue": "york-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -2004,7 +1889,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "19:45",
     "end": "20:45",
@@ -2015,7 +1900,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-14",
     "venue": "east-york-community-recreation-centre",
     "start": "19:45",
     "end": "21:30",
@@ -2026,9 +1911,1219 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-11-30",
-    "venue": "mary-mccormick-recreation-centre",
+    "date": "2026-12-14",
+    "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "20:00",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "jimmie-simpson-recreation-centre",
+    "start": "20:00",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "annette-community-recreation-centre",
+    "start": "20:05",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "antibes-community-centre",
+    "start": "20:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "memorial-pool-and-health-club",
+    "start": "20:15",
+    "end": "21:10",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "20:15",
+    "end": "21:15",
+    "type": "Lane Swim",
+    "womenOnly": true,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "albion-pool-and-health-club",
+    "start": "20:30",
+    "end": "22:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "cummer-park-community-centre",
+    "start": "20:30",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "swansea-community-recreation-centre",
+    "start": "20:35",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "birchmount-community-centre",
+    "start": "20:45",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "york-recreation-centre",
+    "start": "20:45",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "etobicoke-olympium",
+    "start": "21:00",
+    "end": "21:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
+  },
+  {
+    "date": "2026-12-14",
+    "venue": "memorial-pool-and-health-club",
+    "start": "21:30",
+    "end": "22:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "alderwood-pool",
+    "start": "06:00",
+    "end": "07:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "etobicoke-olympium",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "06:30",
+    "end": "07:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "main-square-community-recreation-centre",
+    "start": "06:30",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "albion-pool-and-health-club",
+    "start": "07:00",
+    "end": "08:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "07:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "cummer-park-community-centre",
+    "start": "07:00",
+    "end": "08:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "east-york-community-recreation-centre",
+    "start": "07:00",
+    "end": "09:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "07:00",
+    "end": "08:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "north-toronto-memorial-community-centre",
+    "start": "07:00",
+    "end": "08:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "07:00",
+    "end": "08:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wellesley-community-centre",
+    "start": "07:00",
+    "end": "09:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "york-recreation-centre",
+    "start": "07:10",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "birchmount-community-centre",
+    "start": "07:15",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "07:15",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "norseman-community-school-and-pool",
+    "start": "07:15",
+    "end": "08:10",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "07:15",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "st-lawrence-community-recreation-centre",
+    "start": "07:30",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "etobicoke-olympium",
+    "start": "08:00",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "memorial-pool-and-health-club",
+    "start": "08:00",
+    "end": "09:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "08:00",
+    "end": "09:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "trinity-community-recreation-centre",
+    "start": "08:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "08:15",
+    "end": "09:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "north-toronto-memorial-community-centre",
+    "start": "08:15",
+    "end": "09:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "08:30",
+    "end": "09:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "cummer-park-community-centre",
+    "start": "08:45",
+    "end": "09:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "09:00",
+    "end": "10:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "09:15",
+    "end": "10:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "matty-eckler-recreation-centre",
+    "start": "09:15",
+    "end": "10:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "memorial-pool-and-health-club",
+    "start": "09:15",
+    "end": "10:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "09:30",
+    "end": "10:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "north-toronto-memorial-community-centre",
+    "start": "09:30",
+    "end": "10:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wellesley-community-centre",
+    "start": "09:30",
+    "end": "10:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "antibes-community-centre",
+    "start": "10:00",
+    "end": "11:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "cummer-park-community-centre",
+    "start": "10:00",
+    "end": "11:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "etobicoke-olympium",
+    "start": "10:00",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "harrison-pool",
+    "start": "10:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "st-lawrence-community-recreation-centre",
+    "start": "10:00",
+    "end": "11:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "10:15",
+    "end": "11:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "jimmie-simpson-recreation-centre",
+    "start": "10:30",
+    "end": "11:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "main-square-community-recreation-centre",
+    "start": "10:30",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "matty-eckler-recreation-centre",
+    "start": "10:30",
+    "end": "11:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "dennis-r-timbrell-resource-centre",
+    "start": "10:45",
+    "end": "11:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "north-toronto-memorial-community-centre",
+    "start": "10:45",
+    "end": "11:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wellesley-community-centre",
+    "start": "10:45",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "11:00",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "11:00",
+    "end": "12:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "st-lawrence-community-recreation-centre",
+    "start": "11:15",
+    "end": "13:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "albion-pool-and-health-club",
+    "start": "11:30",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "antibes-community-centre",
+    "start": "11:30",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "11:30",
+    "end": "12:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "east-york-community-recreation-centre",
+    "start": "11:30",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "cummer-park-community-centre",
+    "start": "11:45",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "jimmie-simpson-recreation-centre",
+    "start": "11:45",
+    "end": "13:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "norseman-community-school-and-pool",
+    "start": "11:45",
+    "end": "13:10",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "trinity-community-recreation-centre",
+    "start": "11:45",
+    "end": "15:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "annette-community-recreation-centre",
+    "start": "12:00",
+    "end": "13:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "etobicoke-olympium",
+    "start": "12:00",
+    "end": "13:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "12:00",
+    "end": "13:10",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "north-toronto-memorial-community-centre",
+    "start": "12:00",
+    "end": "14:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:00",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "york-recreation-centre",
+    "start": "12:00",
+    "end": "13:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "12:15",
+    "end": "15:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "memorial-pool-and-health-club",
+    "start": "12:15",
+    "end": "13:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:30",
+    "end": "15:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "12:30",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "12:45",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "dennis-r-timbrell-resource-centre",
+    "start": "12:45",
+    "end": "15:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "matty-eckler-recreation-centre",
+    "start": "12:45",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "birchmount-community-centre",
+    "start": "13:00",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "albion-pool-and-health-club",
+    "start": "13:15",
+    "end": "14:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "memorial-pool-and-health-club",
+    "start": "13:15",
+    "end": "15:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "13:30",
+    "end": "14:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "norseman-community-school-and-pool",
+    "start": "13:30",
+    "end": "14:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "york-recreation-centre",
+    "start": "13:30",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "annette-community-recreation-centre",
+    "start": "13:45",
+    "end": "14:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "14:00",
+    "end": "14:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "14:00",
+    "end": "15:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "annette-community-recreation-centre",
+    "start": "15:00",
+    "end": "15:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "jimmie-simpson-recreation-centre",
+    "start": "16:00",
+    "end": "18:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "main-square-community-recreation-centre",
+    "start": "16:00",
+    "end": "17:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "16:00",
+    "end": "20:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "18:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "16:30",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "scadding-court-community-centre",
+    "start": "16:30",
+    "end": "19:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "17:00",
+    "end": "18:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "wellesley-community-centre",
+    "start": "17:00",
+    "end": "18:45",
+    "type": "Lane Swim",
+    "womenOnly": true,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "main-square-community-recreation-centre",
+    "start": "17:15",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "norseman-community-school-and-pool",
+    "start": "17:30",
+    "end": "18:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "main-square-community-recreation-centre",
+    "start": "18:00",
+    "end": "19:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "18:00",
+    "end": "21:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "annette-community-recreation-centre",
+    "start": "18:30",
+    "end": "19:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
+  },
+  {
+    "date": "2026-12-15",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
     "end": "20:45",
     "type": "Lane Swim",
     "womenOnly": false,
@@ -2037,1327 +3132,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-11-30",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "wellesley-community-centre",
-    "start": "19:45",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "wexford-collegiate-institute",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "hillcrest-community-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "humber-community-pool",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "main-square-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "parkdale-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=243"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "annette-community-recreation-centre",
-    "start": "20:05",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "cummer-park-community-centre",
-    "start": "20:15",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "memorial-pool-and-health-club",
-    "start": "20:15",
-    "end": "21:10",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "20:15",
-    "end": "21:15",
-    "type": "Lane Swim",
-    "womenOnly": true,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "albion-pool-and-health-club",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "birchmount-community-centre",
-    "start": "20:45",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "york-recreation-centre",
-    "start": "20:45",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "etobicoke-olympium",
-    "start": "21:00",
-    "end": "21:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-11-30",
-    "venue": "memorial-pool-and-health-club",
-    "start": "21:30",
-    "end": "22:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "alderwood-pool",
-    "start": "06:00",
-    "end": "07:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "etobicoke-olympium",
-    "start": "06:00",
-    "end": "07:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "06:30",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "main-square-community-recreation-centre",
-    "start": "06:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "albion-pool-and-health-club",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "centennial-recreation-centre-scarborough",
-    "start": "07:00",
-    "end": "08:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "cummer-park-community-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "east-york-community-recreation-centre",
-    "start": "07:00",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "07:00",
-    "end": "08:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "wellesley-community-centre",
-    "start": "07:00",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "york-recreation-centre",
-    "start": "07:10",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "birchmount-community-centre",
-    "start": "07:15",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "norseman-community-school-and-pool",
-    "start": "07:15",
-    "end": "08:10",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "07:15",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "07:30",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "etobicoke-olympium",
-    "start": "08:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "memorial-pool-and-health-club",
-    "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "08:00",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "trinity-community-recreation-centre",
-    "start": "08:00",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "08:15",
-    "end": "09:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "08:15",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "08:30",
-    "end": "09:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "cummer-park-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "memorial-pool-and-health-club",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "wellesley-community-centre",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "antibes-community-centre",
-    "start": "10:00",
-    "end": "11:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "cummer-park-community-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "etobicoke-olympium",
-    "start": "10:00",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "harrison-pool",
-    "start": "10:00",
-    "end": "17:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "centennial-recreation-centre-scarborough",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "10:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "main-square-community-recreation-centre",
-    "start": "10:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "10:30",
-    "end": "11:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "10:45",
-    "end": "11:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "10:45",
-    "end": "11:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "wellesley-community-centre",
-    "start": "10:45",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "11:00",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "11:00",
-    "end": "12:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "11:15",
-    "end": "13:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "albion-pool-and-health-club",
-    "start": "11:30",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "antibes-community-centre",
-    "start": "11:30",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "centennial-recreation-centre-scarborough",
-    "start": "11:30",
-    "end": "12:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "east-york-community-recreation-centre",
-    "start": "11:30",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "humber-community-pool",
-    "start": "11:30",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "cummer-park-community-centre",
-    "start": "11:45",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "11:45",
-    "end": "13:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "norseman-community-school-and-pool",
-    "start": "11:45",
-    "end": "13:10",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "trinity-community-recreation-centre",
-    "start": "11:45",
-    "end": "15:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "annette-community-recreation-centre",
-    "start": "12:00",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "13:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "12:00",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "etobicoke-olympium",
-    "start": "12:00",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "12:00",
-    "end": "13:10",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "12:00",
-    "end": "14:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "york-recreation-centre",
-    "start": "12:00",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "12:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "memorial-pool-and-health-club",
-    "start": "12:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "12:30",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "12:45",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "12:45",
-    "end": "15:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "12:45",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "birchmount-community-centre",
-    "start": "13:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "albion-pool-and-health-club",
-    "start": "13:15",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "memorial-pool-and-health-club",
-    "start": "13:15",
-    "end": "15:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "etobicoke-olympium",
-    "start": "13:30",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "13:30",
-    "end": "14:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "norseman-community-school-and-pool",
-    "start": "13:30",
-    "end": "14:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "york-recreation-centre",
-    "start": "13:30",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "annette-community-recreation-centre",
-    "start": "13:45",
-    "end": "14:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "annette-community-recreation-centre",
-    "start": "15:00",
-    "end": "15:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "east-york-community-recreation-centre",
-    "start": "16:30",
-    "end": "18:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "fairmount-park-community-centre",
-    "start": "16:30",
-    "end": "17:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=308"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "vaughan-road-academy",
-    "start": "16:30",
-    "end": "17:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "main-square-community-recreation-centre",
-    "start": "17:15",
-    "end": "18:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "norseman-community-school-and-pool",
-    "start": "17:30",
-    "end": "18:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "main-square-community-recreation-centre",
-    "start": "18:00",
-    "end": "19:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "annette-community-recreation-centre",
-    "start": "18:30",
-    "end": "19:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -3368,18 +3143,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-01",
-    "venue": "pam-mcconnell-aquatic-centre",
+    "date": "2026-12-15",
+    "venue": "wallace-emerson-community-recreation-centre",
     "start": "18:30",
-    "end": "20:00",
-    "type": "Lane Swim",
+    "end": "19:45",
+    "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "18:45",
     "end": "19:45",
@@ -3390,7 +3165,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "main-square-community-recreation-centre",
     "start": "19:00",
     "end": "20:00",
@@ -3401,7 +3176,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "memorial-pool-and-health-club",
     "start": "19:00",
     "end": "19:45",
@@ -3412,18 +3187,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-01",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "19:00",
-    "end": "21:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "wellesley-community-centre",
     "start": "19:00",
     "end": "20:00",
@@ -3434,7 +3198,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "east-york-community-recreation-centre",
     "start": "19:15",
     "end": "20:15",
@@ -3445,18 +3209,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-01",
-    "venue": "hillcrest-community-centre",
-    "start": "19:15",
-    "end": "20:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "19:15",
     "end": "20:15",
@@ -3467,7 +3220,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "agincourt-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -3478,7 +3231,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "annette-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -3489,7 +3242,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "antibes-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -3500,7 +3253,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "birchmount-community-centre",
     "start": "19:45",
     "end": "20:45",
@@ -3511,7 +3264,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -3522,18 +3275,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-01",
-    "venue": "trinity-community-recreation-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "alderwood-pool",
     "start": "20:00",
     "end": "21:25",
@@ -3544,29 +3286,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-01",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-01",
-    "venue": "humber-community-pool",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "north-toronto-memorial-community-centre",
     "start": "20:00",
     "end": "21:30",
@@ -3577,7 +3297,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "20:00",
     "end": "20:55",
@@ -3588,18 +3308,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-01",
-    "venue": "vaughan-road-academy",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -3610,7 +3319,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "wellesley-community-centre",
     "start": "20:00",
     "end": "21:00",
@@ -3621,7 +3330,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "cummer-park-community-centre",
     "start": "20:15",
     "end": "21:30",
@@ -3632,7 +3341,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "east-york-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -3643,7 +3352,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "main-square-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -3654,7 +3363,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "scadding-court-community-centre",
     "start": "20:15",
     "end": "21:00",
@@ -3665,7 +3374,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -3676,18 +3385,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-01",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "swansea-community-recreation-centre",
     "start": "20:35",
     "end": "21:30",
@@ -3698,18 +3396,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-01",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -3720,7 +3407,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "birchmount-community-centre",
     "start": "21:00",
     "end": "21:45",
@@ -3731,7 +3418,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -3742,7 +3429,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-01",
+    "date": "2026-12-15",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "21:15",
     "end": "22:00",
@@ -3753,7 +3440,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -3764,7 +3451,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -3775,7 +3462,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "06:30",
     "end": "08:00",
@@ -3786,29 +3473,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-02",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -3819,10 +3484,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "07:00",
-    "end": "08:15",
+    "end": "09:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -3830,7 +3495,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -3841,7 +3506,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -3852,7 +3517,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -3863,7 +3528,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "08:15",
@@ -3874,18 +3539,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-02",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "07:00",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "07:00",
     "end": "08:25",
@@ -3896,7 +3550,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -3907,7 +3561,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "07:00",
     "end": "09:00",
@@ -3918,10 +3572,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "07:00",
-    "end": "08:45",
+    "end": "08:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -3929,7 +3583,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -3940,7 +3594,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "08:15",
@@ -3951,7 +3616,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "birchmount-community-centre",
     "start": "07:15",
     "end": "08:45",
@@ -3962,7 +3627,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "07:15",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:30",
@@ -3973,7 +3649,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "alderwood-pool",
     "start": "07:30",
     "end": "08:40",
@@ -3984,7 +3660,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "07:30",
     "end": "09:30",
@@ -3995,29 +3671,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-02",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "norseman-community-school-and-pool",
     "start": "07:45",
     "end": "08:45",
@@ -4028,21 +3682,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-02",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
-    "end": "09:30",
+    "end": "10:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -4050,7 +3693,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -4061,7 +3704,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "08:15",
     "end": "09:15",
@@ -4072,7 +3715,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -4083,7 +3726,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "york-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -4094,7 +3737,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "cummer-park-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -4105,7 +3748,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -4116,7 +3759,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:45",
     "end": "09:45",
@@ -4127,7 +3770,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "albion-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -4138,18 +3781,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-02",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "09:00",
     "end": "10:00",
@@ -4160,7 +3792,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "09:00",
+    "end": "10:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -4171,7 +3814,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -4182,7 +3825,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:00",
     "end": "10:00",
@@ -4193,7 +3836,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -4204,18 +3847,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-02",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "alderwood-pool",
     "start": "09:30",
     "end": "10:30",
@@ -4226,7 +3858,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "east-york-community-recreation-centre",
     "start": "09:30",
     "end": "10:45",
@@ -4237,7 +3869,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -4248,7 +3880,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -4259,7 +3891,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "09:30",
+    "end": "10:30",
+    "type": "Aquafit",
+    "womenOnly": true,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "09:30",
     "end": "10:30",
@@ -4270,7 +3913,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -4281,7 +3924,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "york-recreation-centre",
     "start": "09:45",
     "end": "10:45",
@@ -4292,7 +3935,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -4303,7 +3946,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -4314,7 +3957,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "albion-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -4325,7 +3968,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -4336,7 +3979,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "cummer-park-community-centre",
     "start": "10:15",
     "end": "11:15",
@@ -4347,7 +3990,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "10:15",
     "end": "11:15",
@@ -4358,7 +4001,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "10:15",
+    "end": "11:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -4369,7 +4023,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "alderwood-pool",
     "start": "10:45",
     "end": "11:45",
@@ -4380,7 +4034,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "10:45",
+    "end": "11:40",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "main-square-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -4391,7 +4056,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "trinity-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -4402,7 +4067,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "12:45",
@@ -4413,7 +4078,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "12:00",
@@ -4424,7 +4089,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -4435,18 +4100,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-02",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "11:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -4457,7 +4111,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "14:00",
@@ -4468,7 +4122,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -4479,7 +4133,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -4490,18 +4144,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-02",
-    "venue": "humber-community-pool",
-    "start": "11:30",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "11:30",
     "end": "12:50",
@@ -4512,7 +4155,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:30",
     "end": "13:15",
@@ -4523,7 +4166,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "swansea-community-recreation-centre",
     "start": "11:30",
     "end": "12:15",
@@ -4534,7 +4177,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "york-recreation-centre",
     "start": "11:30",
     "end": "12:45",
@@ -4545,7 +4188,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -4556,18 +4199,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-02",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "11:45",
-    "end": "12:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -4578,10 +4210,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "main-square-community-recreation-centre",
     "start": "11:50",
-    "end": "14:00",
+    "end": "13:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -4589,7 +4221,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "alderwood-pool",
     "start": "12:00",
     "end": "13:55",
@@ -4600,7 +4232,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -4611,18 +4243,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-02",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-16",
+    "venue": "etobicoke-olympium",
     "start": "12:00",
-    "end": "13:55",
+    "end": "13:25",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "norseman-community-school-and-pool",
     "start": "12:00",
     "end": "13:10",
@@ -4633,7 +4265,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "north-toronto-memorial-community-centre",
     "start": "12:00",
     "end": "14:00",
@@ -4644,10 +4276,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:00",
-    "end": "13:00",
+    "end": "15:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -4655,7 +4287,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "trinity-community-recreation-centre",
     "start": "12:00",
     "end": "13:00",
@@ -4666,7 +4298,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:15",
     "end": "14:15",
@@ -4677,7 +4309,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "12:15",
     "end": "15:15",
@@ -4688,7 +4320,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:15",
+    "end": "15:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "14:00",
@@ -4699,7 +4342,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:30",
+    "end": "15:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -4710,7 +4364,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "12:45",
     "end": "14:15",
@@ -4721,7 +4375,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -4732,7 +4386,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "wellesley-community-centre",
     "start": "12:45",
     "end": "13:45",
@@ -4743,7 +4397,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "albion-pool-and-health-club",
     "start": "13:00",
     "end": "13:45",
@@ -4754,7 +4408,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "birchmount-community-centre",
     "start": "13:00",
     "end": "14:00",
@@ -4765,7 +4419,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "13:00",
     "end": "14:00",
@@ -4776,7 +4430,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "trinity-community-recreation-centre",
     "start": "13:00",
     "end": "15:45",
@@ -4787,7 +4441,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "cummer-park-community-centre",
     "start": "13:15",
     "end": "14:15",
@@ -4798,7 +4452,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "east-york-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -4809,7 +4463,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:25",
@@ -4820,7 +4474,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "13:30",
     "end": "14:30",
@@ -4831,7 +4485,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -4842,7 +4496,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -4853,40 +4507,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-02",
-    "venue": "birchmount-community-centre",
-    "start": "14:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "14:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:00",
     "end": "15:00",
@@ -4897,7 +4518,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "14:15",
     "end": "15:15",
@@ -4908,7 +4529,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:15",
     "end": "15:15",
@@ -4919,7 +4540,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "14:30",
     "end": "15:30",
@@ -4930,7 +4551,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "east-york-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -4941,18 +4562,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-02",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "16:00",
@@ -4963,7 +4573,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "15:20",
     "end": "16:10",
@@ -4974,7 +4584,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "15:30",
     "end": "17:30",
@@ -4985,7 +4595,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "birchmount-community-centre",
     "start": "16:00",
     "end": "17:00",
@@ -4996,7 +4606,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "main-square-community-recreation-centre",
     "start": "16:00",
     "end": "17:30",
@@ -5007,7 +4617,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "16:15",
     "end": "17:15",
@@ -5018,7 +4639,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-16",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "19:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "16:30",
     "end": "18:30",
@@ -5029,10 +4672,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "scadding-court-community-centre",
     "start": "16:30",
-    "end": "18:30",
+    "end": "18:45",
     "type": "Leisure Swim",
     "womenOnly": true,
     "free": true,
@@ -5040,29 +4683,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-02",
-    "venue": "s-h-armstrong-community-recreation-centre",
-    "start": "16:45",
-    "end": "17:45",
-    "type": "Aquafit",
-    "womenOnly": true,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=267"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "wellesley-community-centre",
+    "date": "2026-12-16",
+    "venue": "pam-mcconnell-aquatic-centre",
     "start": "17:00",
-    "end": "21:00",
-    "type": "Lane Swim",
+    "end": "19:45",
+    "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "17:45",
     "end": "20:45",
@@ -5073,18 +4705,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "18:00",
-    "end": "19:45",
-    "type": "Leisure Swim",
+    "date": "2026-12-16",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "18:30",
+    "end": "21:30",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "18:45",
     "end": "19:45",
@@ -5095,7 +4738,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "norseman-community-school-and-pool",
     "start": "18:45",
     "end": "19:25",
@@ -5106,18 +4749,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-02",
-    "venue": "hillcrest-community-centre",
-    "start": "19:00",
-    "end": "20:00",
-    "type": "Aquafit",
+    "date": "2026-12-16",
+    "venue": "wellesley-community-centre",
+    "start": "18:45",
+    "end": "21:00",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
+    "venue": "scadding-court-community-centre",
+    "start": "19:00",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": true,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-16",
     "venue": "annette-community-recreation-centre",
     "start": "19:05",
     "end": "20:00",
@@ -5128,7 +4782,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "alderwood-pool",
     "start": "19:30",
     "end": "20:30",
@@ -5139,7 +4793,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "19:30",
     "end": "20:55",
@@ -5150,7 +4804,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "swansea-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -5161,18 +4815,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-02",
-    "venue": "wellesley-community-centre",
-    "start": "19:30",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "york-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -5183,7 +4826,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "antibes-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -5194,7 +4837,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "19:45",
     "end": "20:45",
@@ -5205,7 +4848,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "east-york-community-recreation-centre",
     "start": "19:45",
     "end": "21:30",
@@ -5216,7 +4859,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -5227,7 +4870,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "norseman-community-school-and-pool",
     "start": "19:45",
     "end": "20:45",
@@ -5238,51 +4881,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-02",
-    "venue": "scadding-court-community-centre",
-    "start": "19:45",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": true,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "hillcrest-community-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "humber-community-pool",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -5293,7 +4892,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "20:00",
     "end": "21:00",
@@ -5304,18 +4903,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-02",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "annette-community-recreation-centre",
     "start": "20:05",
     "end": "20:45",
@@ -5326,7 +4914,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "agincourt-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -5337,7 +4925,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "cummer-park-community-centre",
     "start": "20:15",
     "end": "21:30",
@@ -5348,7 +4936,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "albion-pool-and-health-club",
     "start": "20:30",
     "end": "22:00",
@@ -5359,29 +4947,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-02",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-02",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "main-square-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -5392,7 +4958,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "memorial-pool-and-health-club",
     "start": "20:30",
     "end": "21:55",
@@ -5403,7 +4969,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "swansea-community-recreation-centre",
     "start": "20:35",
     "end": "21:30",
@@ -5414,7 +4980,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "birchmount-community-centre",
     "start": "20:45",
     "end": "21:45",
@@ -5425,18 +4991,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-02",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "20:45",
     "end": "21:45",
@@ -5447,7 +5002,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -5458,18 +5013,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-02",
-    "venue": "etobicoke-olympium",
-    "start": "21:00",
-    "end": "21:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:00",
@@ -5480,7 +5024,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -5491,7 +5035,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -5502,7 +5046,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -5513,29 +5057,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-03",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-03",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -5546,10 +5068,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "07:00",
-    "end": "08:15",
+    "end": "09:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -5557,7 +5079,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -5568,7 +5090,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -5579,7 +5101,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -5590,7 +5112,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:15",
@@ -5601,10 +5123,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "07:00",
-    "end": "09:30",
+    "end": "09:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -5612,7 +5134,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -5623,18 +5145,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-03",
-    "venue": "york-recreation-centre",
-    "start": "07:10",
-    "end": "09:30",
+    "date": "2026-12-17",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "birchmount-community-centre",
     "start": "07:15",
     "end": "08:45",
@@ -5645,7 +5167,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "07:15",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "07:15",
     "end": "08:10",
@@ -5656,7 +5189,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:45",
@@ -5667,29 +5200,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-03",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-03",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "07:30",
     "end": "09:30",
@@ -5700,7 +5211,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "08:55",
@@ -5711,7 +5222,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "memorial-pool-and-health-club",
     "start": "08:00",
     "end": "09:00",
@@ -5722,10 +5233,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:00",
-    "end": "09:15",
+    "end": "12:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -5733,10 +5244,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
-    "end": "09:30",
+    "end": "14:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -5744,7 +5255,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -5755,7 +5266,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:15",
     "end": "09:15",
@@ -5766,7 +5277,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "cummer-park-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -5777,7 +5288,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "alderwood-pool",
     "start": "09:00",
     "end": "10:00",
@@ -5788,29 +5299,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-03",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-17",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "09:00",
     "end": "10:00",
     "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-03",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -5821,7 +5321,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -5832,7 +5332,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "matty-eckler-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -5843,7 +5343,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "memorial-pool-and-health-club",
     "start": "09:15",
     "end": "10:15",
@@ -5854,7 +5354,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -5865,18 +5365,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-03",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "date": "2026-12-17",
+    "venue": "main-square-community-recreation-centre",
     "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
+    "end": "13:30",
+    "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "north-toronto-memorial-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -5887,7 +5387,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -5898,7 +5398,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -5909,10 +5409,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "etobicoke-olympium",
     "start": "10:00",
-    "end": "12:55",
+    "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -5920,7 +5420,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -5931,7 +5431,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "10:00",
     "end": "11:00",
@@ -5942,7 +5442,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -5953,7 +5453,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "cummer-park-community-centre",
     "start": "10:15",
     "end": "11:15",
@@ -5964,18 +5464,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-03",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "10:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "10:15",
     "end": "11:15",
@@ -5986,7 +5475,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "matty-eckler-recreation-centre",
     "start": "10:30",
     "end": "11:30",
@@ -5997,7 +5486,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "10:45",
     "end": "11:45",
@@ -6008,7 +5497,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:45",
     "end": "11:45",
@@ -6019,7 +5508,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "10:45",
+    "end": "12:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "13:15",
@@ -6030,18 +5530,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-03",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "11:00",
-    "end": "12:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "11:15",
     "end": "15:15",
@@ -6052,18 +5541,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-03",
-    "venue": "main-square-community-recreation-centre",
-    "start": "11:15",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:15",
     "end": "13:45",
@@ -6074,7 +5552,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -6085,7 +5563,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "14:00",
@@ -6096,7 +5574,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -6107,7 +5585,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -6118,18 +5596,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-03",
-    "venue": "humber-community-pool",
-    "start": "11:30",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -6140,7 +5607,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -6151,7 +5618,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -6162,18 +5629,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
-    "venue": "trinity-community-recreation-centre",
-    "start": "11:45",
-    "end": "14:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "12:45",
@@ -6184,29 +5640,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-03",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "13:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-03",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "12:00",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "etobicoke-olympium",
     "start": "12:00",
     "end": "13:25",
@@ -6217,7 +5651,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:00",
     "end": "13:10",
@@ -6228,7 +5662,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "north-toronto-memorial-community-centre",
     "start": "12:00",
     "end": "14:30",
@@ -6239,7 +5673,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "york-recreation-centre",
     "start": "12:00",
     "end": "13:25",
@@ -6250,7 +5684,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:15",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "13:15",
@@ -6261,7 +5706,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "12:30",
     "end": "14:00",
@@ -6272,7 +5717,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -6283,7 +5728,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:45",
     "end": "15:30",
@@ -6294,7 +5750,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -6305,7 +5761,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "12:45",
+    "end": "13:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "birchmount-community-centre",
     "start": "13:00",
     "end": "15:00",
@@ -6316,18 +5783,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-03",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "13:00",
     "end": "14:00",
@@ -6338,7 +5794,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "14:15",
@@ -6349,7 +5805,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "memorial-pool-and-health-club",
     "start": "13:15",
     "end": "15:45",
@@ -6360,18 +5816,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-03",
-    "venue": "etobicoke-olympium",
-    "start": "13:30",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "etobicoke-olympium",
     "start": "13:30",
     "end": "14:30",
@@ -6382,7 +5827,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:30",
     "end": "14:30",
@@ -6393,7 +5838,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:30",
@@ -6404,7 +5849,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "york-recreation-centre",
     "start": "13:30",
     "end": "14:45",
@@ -6415,7 +5860,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "main-square-community-recreation-centre",
     "start": "13:45",
     "end": "14:30",
@@ -6426,7 +5871,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -6437,18 +5882,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-03",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "14:00",
     "end": "15:00",
@@ -6459,7 +5893,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "14:00",
     "end": "15:15",
@@ -6470,18 +5904,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-03",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "14:15",
     "end": "15:15",
@@ -6492,7 +5915,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "albion-pool-and-health-club",
+    "start": "14:30",
+    "end": "15:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
+  },
+  {
+    "date": "2026-12-17",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "14:30",
+    "end": "15:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "trinity-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -6503,7 +5948,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "annette-community-recreation-centre",
     "start": "15:10",
     "end": "15:55",
@@ -6514,7 +5959,40 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "main-square-community-recreation-centre",
+    "start": "16:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-17",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-17",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "16:00",
+    "end": "19:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "16:15",
     "end": "17:45",
@@ -6525,18 +6003,51 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-03",
-    "venue": "vaughan-road-academy",
+    "date": "2026-12-17",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-17",
+    "venue": "east-york-community-recreation-centre",
     "start": "16:30",
-    "end": "17:30",
+    "end": "19:15",
     "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
+    "venue": "scadding-court-community-centre",
+    "start": "16:30",
+    "end": "19:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-17",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "17:00",
+    "end": "18:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-17",
     "venue": "wellesley-community-centre",
     "start": "17:00",
     "end": "18:45",
@@ -6547,18 +6058,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-03",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "17:15",
-    "end": "20:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "17:45",
     "end": "19:15",
@@ -6569,7 +6069,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "main-square-community-recreation-centre",
     "start": "18:00",
     "end": "19:30",
@@ -6580,7 +6080,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "annette-community-recreation-centre",
     "start": "18:30",
     "end": "19:30",
@@ -6591,29 +6091,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-03",
-    "venue": "earl-beatty-community-centre",
+    "date": "2026-12-17",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "18:30",
-    "end": "19:30",
+    "end": "20:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-03",
-    "venue": "pam-mcconnell-aquatic-centre",
+    "date": "2026-12-17",
+    "venue": "wallace-emerson-community-recreation-centre",
     "start": "18:30",
-    "end": "20:00",
-    "type": "Lane Swim",
+    "end": "19:45",
+    "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "18:45",
     "end": "19:45",
@@ -6624,7 +6124,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "18:45",
     "end": "19:25",
@@ -6635,7 +6135,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wellesley-community-centre",
     "start": "18:45",
     "end": "21:00",
@@ -6646,18 +6146,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-03",
-    "venue": "wellesley-community-centre",
-    "start": "19:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "19:15",
     "end": "20:15",
@@ -6668,29 +6157,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-03",
-    "venue": "trinity-community-recreation-centre",
+    "date": "2026-12-17",
+    "venue": "scadding-court-community-centre",
     "start": "19:15",
-    "end": "20:45",
+    "end": "21:00",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-03",
-    "venue": "earl-beatty-community-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "main-square-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -6701,7 +6179,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "agincourt-community-recreation-centre",
     "start": "19:45",
     "end": "21:25",
@@ -6712,7 +6190,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "annette-community-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -6723,7 +6201,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "antibes-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -6734,7 +6212,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "19:45",
     "end": "20:45",
@@ -6745,7 +6223,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "east-york-community-recreation-centre",
     "start": "19:45",
     "end": "21:30",
@@ -6756,7 +6234,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -6767,7 +6245,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "norseman-community-school-and-pool",
     "start": "19:45",
     "end": "20:45",
@@ -6778,7 +6256,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "19:45",
     "end": "20:55",
@@ -6789,7 +6267,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "birchmount-community-centre",
     "start": "20:00",
     "end": "21:45",
@@ -6800,29 +6278,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-03",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-03",
-    "venue": "humber-community-pool",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -6833,7 +6289,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "north-toronto-memorial-community-centre",
     "start": "20:00",
     "end": "21:30",
@@ -6844,18 +6300,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-03",
-    "venue": "vaughan-road-academy",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -6866,7 +6311,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -6877,18 +6322,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-03",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "main-square-community-recreation-centre",
     "start": "20:35",
     "end": "21:30",
@@ -6899,7 +6333,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "swansea-community-recreation-centre",
     "start": "20:35",
     "end": "21:30",
@@ -6910,7 +6344,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "alderwood-pool",
     "start": "20:45",
     "end": "21:45",
@@ -6921,18 +6355,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-03",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -6943,7 +6366,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-17",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -6954,18 +6377,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-03",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "21:00",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -6976,7 +6388,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -6987,7 +6399,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -6998,7 +6410,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "06:30",
     "end": "09:15",
@@ -7009,29 +6421,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-04",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-04",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -7042,7 +6432,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -7053,7 +6443,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -7064,7 +6454,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -7075,7 +6465,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "08:15",
@@ -7086,18 +6476,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-04",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "07:00",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "memorial-pool-and-health-club",
     "start": "07:00",
     "end": "08:25",
@@ -7108,7 +6487,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -7119,7 +6498,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "07:00",
     "end": "08:30",
@@ -7130,18 +6509,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-04",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "07:00",
-    "end": "09:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -7152,7 +6520,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "08:15",
@@ -7163,7 +6542,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "birchmount-community-centre",
     "start": "07:15",
     "end": "08:45",
@@ -7174,7 +6553,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "07:15",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:15",
@@ -7185,7 +6575,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "07:30",
     "end": "09:30",
@@ -7196,29 +6586,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-04",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-04",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "alderwood-pool",
     "start": "07:45",
     "end": "08:45",
@@ -7229,7 +6597,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "norseman-community-school-and-pool",
     "start": "07:45",
     "end": "08:45",
@@ -7240,7 +6608,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "09:00",
@@ -7251,18 +6619,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-04",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-18",
+    "venue": "the-elms-community-school-and-pool",
     "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-18",
+    "venue": "trinity-community-recreation-centre",
+    "start": "08:00",
+    "end": "09:30",
+    "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -7273,7 +6652,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -7284,7 +6663,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:30",
     "end": "09:15",
@@ -7295,7 +6674,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "york-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -7306,7 +6685,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "cummer-park-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -7317,7 +6696,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -7328,7 +6707,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "albion-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -7339,7 +6718,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "alderwood-pool",
     "start": "09:00",
     "end": "10:00",
@@ -7350,18 +6729,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-04",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "09:00",
     "end": "10:00",
@@ -7372,7 +6740,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "09:00",
+    "end": "10:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "memorial-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -7383,7 +6762,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -7394,7 +6773,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -7405,7 +6784,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "etobicoke-olympium",
     "start": "09:15",
     "end": "10:15",
@@ -7416,18 +6795,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-04",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "east-york-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -7438,7 +6806,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -7449,7 +6817,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -7460,7 +6828,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -7471,7 +6839,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -7482,7 +6850,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "09:45",
     "end": "11:15",
@@ -7493,7 +6861,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:45",
     "end": "10:45",
@@ -7504,7 +6872,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "york-recreation-centre",
     "start": "09:45",
     "end": "10:45",
@@ -7515,7 +6883,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -7526,7 +6894,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -7537,7 +6905,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:00",
     "end": "11:00",
@@ -7548,18 +6916,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "albion-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -7570,7 +6927,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "cummer-park-community-centre",
     "start": "10:15",
     "end": "11:15",
@@ -7581,18 +6938,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-04",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "10:15",
     "end": "11:15",
@@ -7603,7 +6949,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "memorial-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -7614,7 +6960,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "10:30",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "10:45",
     "end": "11:40",
@@ -7625,7 +6982,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "main-square-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -7636,7 +6993,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "12:45",
@@ -7647,18 +7004,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-04",
-    "venue": "humber-community-pool",
-    "start": "11:00",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "12:00",
@@ -7669,18 +7015,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-04",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "11:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "11:15",
     "end": "14:00",
@@ -7691,7 +7026,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -7702,7 +7037,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "alderwood-pool",
     "start": "11:30",
     "end": "13:25",
@@ -7713,7 +7048,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "13:15",
@@ -7724,18 +7059,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-04",
-    "venue": "etobicoke-olympium",
-    "start": "11:30",
-    "end": "13:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "memorial-pool-and-health-club",
     "start": "11:30",
     "end": "13:30",
@@ -7746,7 +7070,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "swansea-community-recreation-centre",
     "start": "11:30",
     "end": "12:15",
@@ -7757,7 +7081,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "york-recreation-centre",
     "start": "11:30",
     "end": "12:45",
@@ -7768,7 +7092,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -7779,18 +7103,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-04",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "11:45",
-    "end": "12:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -7801,7 +7114,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:45",
     "end": "13:15",
@@ -7812,10 +7125,21 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "trinity-community-recreation-centre",
+    "start": "11:45",
+    "end": "15:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "main-square-community-recreation-centre",
     "start": "11:50",
-    "end": "14:15",
+    "end": "14:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -7823,7 +7147,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -7834,18 +7158,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-04",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "etobicoke-olympium",
     "start": "12:00",
     "end": "13:25",
@@ -7856,7 +7169,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "norseman-community-school-and-pool",
     "start": "12:00",
     "end": "13:10",
@@ -7867,10 +7180,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:00",
-    "end": "13:00",
+    "end": "15:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
@@ -7878,7 +7191,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:15",
     "end": "14:15",
@@ -7889,7 +7202,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "east-york-community-recreation-centre",
     "start": "12:15",
     "end": "13:15",
@@ -7900,18 +7213,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "date": "2026-12-18",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "12:15",
-    "end": "15:15",
+    "end": "14:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "12:15",
     "end": "13:15",
@@ -7922,7 +7235,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "14:00",
@@ -7933,7 +7246,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -7944,7 +7257,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -7955,7 +7279,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "albion-pool-and-health-club",
     "start": "13:00",
     "end": "13:45",
@@ -7966,7 +7290,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "birchmount-community-centre",
     "start": "13:00",
     "end": "14:00",
@@ -7977,29 +7301,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-04",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-04",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "wellesley-community-centre",
     "start": "13:00",
     "end": "14:00",
@@ -8010,7 +7312,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "cummer-park-community-centre",
     "start": "13:15",
     "end": "14:15",
@@ -8021,7 +7323,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "east-york-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -8032,7 +7334,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -8043,7 +7345,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:30",
@@ -8054,7 +7356,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:25",
@@ -8065,7 +7367,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -8076,7 +7378,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -8087,18 +7389,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-04",
-    "venue": "birchmount-community-centre",
-    "start": "14:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:00",
     "end": "15:00",
@@ -8109,7 +7400,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:15",
     "end": "15:15",
@@ -8120,7 +7411,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "14:15",
     "end": "15:15",
@@ -8131,18 +7422,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "14:30",
     "end": "15:30",
@@ -8153,7 +7433,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "east-york-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -8164,7 +7444,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "14:30",
+    "end": "15:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "memorial-pool-and-health-club",
     "start": "14:30",
     "end": "15:55",
@@ -8175,7 +7466,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "16:00",
@@ -8186,7 +7477,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "birchmount-community-centre",
     "start": "16:00",
     "end": "17:00",
@@ -8197,7 +7488,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "main-square-community-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
+  },
+  {
+    "date": "2026-12-18",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "trinity-community-recreation-centre",
     "start": "16:00",
     "end": "18:15",
@@ -8208,7 +7521,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "16:15",
     "end": "17:10",
@@ -8219,7 +7532,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "16:15",
     "end": "18:30",
@@ -8230,7 +7543,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "matty-eckler-recreation-centre",
     "start": "16:15",
     "end": "18:00",
@@ -8241,18 +7554,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-04",
-    "venue": "fairmount-park-community-centre",
+    "date": "2026-12-18",
+    "venue": "east-york-community-recreation-centre",
     "start": "16:30",
-    "end": "17:30",
+    "end": "19:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=308"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "antibes-community-centre",
     "start": "17:00",
     "end": "18:15",
@@ -8263,7 +7576,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "birchmount-community-centre",
     "start": "17:15",
     "end": "20:15",
@@ -8274,7 +7587,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "scadding-court-community-centre",
     "start": "17:15",
     "end": "19:15",
@@ -8285,18 +7598,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-04",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "17:15",
-    "end": "18:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "norseman-community-school-and-pool",
     "start": "17:30",
     "end": "18:15",
@@ -8307,7 +7609,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "17:45",
     "end": "18:45",
@@ -8318,7 +7620,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "alderwood-pool",
     "start": "18:00",
     "end": "19:25",
@@ -8329,7 +7631,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "18:00",
     "end": "20:00",
@@ -8340,7 +7642,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "18:00",
     "end": "21:00",
@@ -8351,7 +7653,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "main-square-community-recreation-centre",
     "start": "18:15",
     "end": "20:15",
@@ -8362,7 +7664,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "18:15",
+    "end": "19:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "annette-community-recreation-centre",
     "start": "18:30",
     "end": "19:30",
@@ -8373,7 +7686,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "antibes-community-centre",
     "start": "18:30",
     "end": "20:00",
@@ -8384,7 +7697,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "matty-eckler-recreation-centre",
     "start": "18:30",
     "end": "21:00",
@@ -8395,7 +7719,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -8406,7 +7730,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "18:30",
     "end": "19:45",
@@ -8417,7 +7741,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "18:30",
+    "end": "19:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "trinity-community-recreation-centre",
     "start": "18:30",
     "end": "19:30",
@@ -8428,18 +7763,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-04",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "18:45",
-    "end": "19:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "18:45",
     "end": "19:45",
@@ -8450,7 +7774,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "19:00",
     "end": "20:00",
@@ -8461,7 +7785,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "19:15",
     "end": "20:30",
@@ -8472,7 +7796,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "cummer-park-community-centre",
     "start": "19:15",
     "end": "20:30",
@@ -8483,18 +7807,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-04",
-    "venue": "hillcrest-community-centre",
-    "start": "19:15",
-    "end": "20:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "albion-pool-and-health-club",
     "start": "19:30",
     "end": "20:30",
@@ -8505,18 +7818,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-04",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-18",
+    "venue": "east-york-community-recreation-centre",
     "start": "19:30",
-    "end": "20:45",
-    "type": "Leisure Swim",
+    "end": "21:30",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "scadding-court-community-centre",
     "start": "19:30",
     "end": "21:00",
@@ -8527,7 +7840,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "swansea-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -8538,7 +7851,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "19:30",
+    "end": "20:55",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-18",
     "venue": "annette-community-recreation-centre",
     "start": "19:35",
     "end": "20:30",
@@ -8549,7 +7873,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "agincourt-community-recreation-centre",
     "start": "19:45",
     "end": "21:25",
@@ -8560,7 +7884,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "alderwood-pool",
     "start": "19:45",
     "end": "20:55",
@@ -8571,7 +7895,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "wellesley-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -8582,18 +7906,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-04",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -8604,7 +7917,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "north-toronto-memorial-community-centre",
     "start": "20:00",
     "end": "21:30",
@@ -8615,7 +7928,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "20:00",
     "end": "21:00",
@@ -8626,7 +7939,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -8637,7 +7950,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -8648,7 +7961,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "memorial-pool-and-health-club",
     "start": "20:15",
     "end": "21:10",
@@ -8659,7 +7972,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "birchmount-community-centre",
     "start": "20:30",
     "end": "21:45",
@@ -8670,29 +7983,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
   },
   {
-    "date": "2026-12-04",
-    "venue": "east-york-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-04",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "main-square-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -8703,7 +7994,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "swansea-community-recreation-centre",
     "start": "20:35",
     "end": "21:30",
@@ -8714,7 +8005,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
   },
   {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "20:45",
     "end": "21:45",
@@ -8725,18 +8016,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-04",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "21:00",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-04",
+    "date": "2026-12-18",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "21:15",
     "end": "22:00",
@@ -8747,7 +8027,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -8758,7 +8038,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "main-square-community-recreation-centre",
     "start": "07:00",
     "end": "08:30",
@@ -8769,18 +8049,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-05",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "memorial-pool-and-health-club",
     "start": "07:45",
     "end": "08:45",
@@ -8791,7 +8060,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:00",
     "end": "09:00",
@@ -8802,18 +8071,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-05",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "08:30",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "main-square-community-recreation-centre",
     "start": "08:45",
     "end": "11:30",
@@ -8824,7 +8082,51 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
+    "venue": "scadding-court-community-centre",
+    "start": "09:15",
+    "end": "11:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-19",
+    "venue": "east-york-community-recreation-centre",
+    "start": "10:00",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-19",
+    "venue": "trinity-community-recreation-centre",
+    "start": "10:00",
+    "end": "12:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-19",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "10:00",
+    "end": "12:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-19",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "10:15",
     "end": "12:45",
@@ -8835,18 +8137,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-05",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "11:00",
-    "end": "12:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "harrison-pool",
     "start": "11:00",
     "end": "11:45",
@@ -8857,7 +8148,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "13:00",
@@ -8868,7 +8159,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
+    "venue": "wellesley-community-centre",
+    "start": "11:15",
+    "end": "15:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-19",
     "venue": "scadding-court-community-centre",
     "start": "11:30",
     "end": "12:30",
@@ -8879,7 +8181,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "main-square-community-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -8890,7 +8192,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "albion-pool-and-health-club",
     "start": "12:00",
     "end": "13:00",
@@ -8901,7 +8203,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -8912,7 +8214,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "harrison-pool",
     "start": "12:00",
     "end": "15:45",
@@ -8923,7 +8225,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
+    "venue": "york-recreation-centre",
+    "start": "12:00",
+    "end": "13:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+  },
+  {
+    "date": "2026-12-19",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:15",
+    "end": "14:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-19",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "12:30",
     "end": "15:30",
@@ -8934,18 +8258,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-05",
-    "venue": "east-york-community-recreation-centre",
-    "start": "12:30",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "norseman-community-school-and-pool",
     "start": "12:30",
     "end": "13:25",
@@ -8956,7 +8269,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "12:30",
     "end": "14:00",
@@ -8967,18 +8280,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-05",
-    "venue": "fairmount-park-community-centre",
-    "start": "12:45",
-    "end": "14:15",
-    "type": "Lane Swim",
+    "date": "2026-12-19",
+    "venue": "trinity-community-recreation-centre",
+    "start": "12:30",
+    "end": "15:30",
+    "type": "Leisure Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=308"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:45",
     "end": "13:40",
@@ -8989,7 +8302,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "scadding-court-community-centre",
     "start": "12:45",
     "end": "15:30",
@@ -9000,7 +8313,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-19",
     "venue": "alderwood-pool",
     "start": "13:00",
     "end": "14:10",
@@ -9011,7 +8335,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "13:00",
     "end": "16:00",
@@ -9022,29 +8346,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-05",
-    "venue": "hillcrest-community-centre",
-    "start": "13:00",
-    "end": "14:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "humber-community-pool",
-    "start": "13:00",
-    "end": "14:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "13:00",
     "end": "14:15",
@@ -9055,29 +8357,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-05",
-    "venue": "s-h-armstrong-community-recreation-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=267"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "vaughan-road-academy",
-    "start": "13:00",
-    "end": "14:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "15:00",
@@ -9088,7 +8368,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "13:15",
     "end": "16:00",
@@ -9099,7 +8379,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "annette-community-recreation-centre",
     "start": "13:30",
     "end": "14:25",
@@ -9110,7 +8390,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:15",
@@ -9121,29 +8401,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-05",
-    "venue": "lester-b-pearson-collegiate-institute",
-    "start": "13:30",
-    "end": "15:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1255"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "13:30",
-    "end": "14:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "13:30",
     "end": "15:30",
@@ -9154,29 +8412,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-05",
-    "venue": "wellesley-community-centre",
-    "start": "13:30",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "earl-beatty-community-centre",
-    "start": "13:45",
-    "end": "15:10",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:45",
     "end": "14:45",
@@ -9187,7 +8423,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "norseman-community-school-and-pool",
     "start": "13:45",
     "end": "15:55",
@@ -9198,18 +8434,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-05",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "13:45",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "main-square-community-recreation-centre",
     "start": "14:00",
     "end": "16:30",
@@ -9220,7 +8445,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "14:00",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-19",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:00",
     "end": "15:30",
@@ -9231,18 +8467,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-05",
-    "venue": "trinity-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "memorial-pool-and-health-club",
     "start": "14:05",
     "end": "14:55",
@@ -9253,62 +8478,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-05",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:15",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "14:15",
-    "end": "16:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "fairmount-park-community-centre",
-    "start": "14:15",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=308"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "s-h-armstrong-community-recreation-centre",
-    "start": "14:15",
-    "end": "16:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=267"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "14:15",
     "end": "17:00",
@@ -9319,18 +8489,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-05",
-    "venue": "swansea-community-recreation-centre",
+    "date": "2026-12-19",
+    "venue": "wallace-emerson-community-recreation-centre",
     "start": "14:15",
     "end": "15:45",
-    "type": "Leisure Swim",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:30",
     "end": "18:25",
@@ -9341,7 +8511,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "alderwood-pool",
     "start": "14:30",
     "end": "15:55",
@@ -9352,7 +8522,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "annette-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -9363,7 +8533,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "antibes-community-centre",
     "start": "14:30",
     "end": "15:30",
@@ -9374,7 +8544,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "cummer-park-community-centre",
     "start": "14:30",
     "end": "16:00",
@@ -9385,18 +8555,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-05",
-    "venue": "humber-community-pool",
-    "start": "14:30",
-    "end": "15:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -9407,29 +8566,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-05",
-    "venue": "matty-eckler-recreation-centre",
+    "date": "2026-12-19",
+    "venue": "the-elms-community-school-and-pool",
     "start": "14:30",
-    "end": "15:30",
-    "type": "Leisure Swim",
+    "end": "15:25",
+    "type": "Lane Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-05",
-    "venue": "vaughan-road-academy",
-    "start": "14:45",
-    "end": "15:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "east-york-community-recreation-centre",
     "start": "15:00",
     "end": "16:30",
@@ -9440,7 +8588,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "15:00",
     "end": "16:00",
@@ -9451,29 +8599,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-05",
-    "venue": "hillcrest-community-centre",
-    "start": "15:00",
-    "end": "16:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "15:00",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "memorial-pool-and-health-club",
     "start": "15:05",
     "end": "15:55",
@@ -9484,7 +8610,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "wexford-collegiate-institute",
     "start": "15:15",
     "end": "17:00",
@@ -9495,7 +8621,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "15:30",
     "end": "19:00",
@@ -9506,7 +8632,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "15:45",
     "end": "17:45",
@@ -9517,29 +8643,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-05",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "15:45",
-    "end": "17:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "15:45",
-    "end": "17:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "north-toronto-memorial-community-centre",
     "start": "15:45",
     "end": "17:15",
@@ -9550,29 +8654,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-05",
-    "venue": "pam-mcconnell-aquatic-centre",
+    "date": "2026-12-19",
+    "venue": "trinity-community-recreation-centre",
     "start": "15:45",
-    "end": "17:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-05",
-    "venue": "swansea-community-recreation-centre",
-    "start": "16:00",
-    "end": "17:00",
+    "end": "18:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "17:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-19",
     "venue": "wellesley-community-centre",
     "start": "16:00",
     "end": "17:45",
@@ -9583,7 +8687,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "16:15",
     "end": "17:15",
@@ -9594,7 +8698,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "16:15",
     "end": "17:15",
@@ -9605,18 +8709,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-05",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "16:30",
-    "end": "17:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "york-recreation-centre",
     "start": "16:30",
     "end": "17:45",
@@ -9627,29 +8720,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-05",
-    "venue": "birchmount-community-centre",
-    "start": "18:30",
-    "end": "19:45",
+    "date": "2026-12-19",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "17:15",
+    "end": "18:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-05",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "19:00",
-    "end": "21:00",
-    "type": "Leisure Swim",
-    "womenOnly": true,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-05",
+    "date": "2026-12-19",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "19:15",
     "end": "20:00",
@@ -9660,7 +8742,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -9671,18 +8753,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-06",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:00",
     "end": "08:45",
@@ -9693,18 +8764,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-06",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "08:30",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "main-square-community-recreation-centre",
     "start": "09:00",
     "end": "11:15",
@@ -9715,7 +8775,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
+    "venue": "east-york-community-recreation-centre",
+    "start": "10:00",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-20",
+    "venue": "trinity-community-recreation-centre",
+    "start": "10:00",
+    "end": "12:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-20",
     "venue": "harrison-pool",
     "start": "11:00",
     "end": "11:45",
@@ -9726,7 +8808,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "13:00",
@@ -9737,18 +8819,40 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-06",
-    "venue": "east-york-community-recreation-centre",
-    "start": "11:30",
-    "end": "13:00",
+    "date": "2026-12-20",
+    "venue": "scadding-court-community-centre",
+    "start": "11:00",
+    "end": "14:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-20",
+    "venue": "wellesley-community-centre",
+    "start": "11:15",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-20",
+    "venue": "main-square-community-recreation-centre",
+    "start": "11:45",
+    "end": "13:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "albion-pool-and-health-club",
     "start": "12:00",
     "end": "13:00",
@@ -9759,7 +8863,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "12:45",
@@ -9770,7 +8874,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "harrison-pool",
     "start": "12:00",
     "end": "16:00",
@@ -9781,7 +8885,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "12:00",
     "end": "14:15",
@@ -9792,7 +8896,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "york-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -9803,18 +8907,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-06",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:15",
-    "end": "13:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "13:25",
@@ -9825,7 +8918,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "12:30",
     "end": "14:00",
@@ -9836,18 +8929,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "trinity-community-recreation-centre",
     "start": "12:30",
-    "end": "13:45",
-    "type": "Lane Swim",
+    "end": "15:30",
+    "type": "Leisure Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
+    "free": true,
+    "fee": "",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "annette-community-recreation-centre",
     "start": "12:45",
     "end": "13:45",
@@ -9858,40 +8951,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-06",
-    "venue": "earl-beatty-community-centre",
+    "date": "2026-12-20",
+    "venue": "the-elms-community-school-and-pool",
     "start": "12:45",
     "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "hillcrest-community-centre",
-    "start": "12:45",
-    "end": "15:00",
     "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-06",
-    "venue": "main-square-community-recreation-centre",
-    "start": "12:45",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "13:00",
     "end": "16:00",
@@ -9902,29 +8973,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-06",
-    "venue": "humber-community-pool",
-    "start": "13:00",
-    "end": "14:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "vaughan-road-academy",
-    "start": "13:00",
-    "end": "14:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "agincourt-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -9935,7 +8984,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "14:45",
@@ -9946,7 +8995,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "13:15",
     "end": "16:00",
@@ -9957,7 +9006,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "13:15",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-20",
     "venue": "norseman-community-school-and-pool",
     "start": "13:15",
     "end": "14:10",
@@ -9968,7 +9028,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:15",
@@ -9979,18 +9039,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-06",
-    "venue": "lester-b-pearson-collegiate-institute",
-    "start": "13:30",
-    "end": "15:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1255"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "matty-eckler-recreation-centre",
     "start": "13:30",
     "end": "15:30",
@@ -10001,7 +9050,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "13:30",
     "end": "17:00",
@@ -10012,18 +9061,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-06",
-    "venue": "wellesley-community-centre",
-    "start": "13:30",
-    "end": "15:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "east-york-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -10034,7 +9072,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:45",
     "end": "14:45",
@@ -10045,7 +9083,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "main-square-community-recreation-centre",
     "start": "13:45",
     "end": "15:30",
@@ -10056,18 +9094,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-06",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "13:45",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "york-recreation-centre",
     "start": "13:45",
     "end": "15:00",
@@ -10078,7 +9105,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "annette-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -10089,7 +9116,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:00",
     "end": "15:30",
@@ -10100,7 +9127,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "14:00",
     "end": "17:30",
@@ -10111,18 +9138,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-06",
-    "venue": "trinity-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "wexford-collegiate-institute",
     "start": "14:00",
     "end": "16:00",
@@ -10133,62 +9149,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
   },
   {
-    "date": "2026-12-06",
-    "venue": "memorial-pool-and-health-club",
-    "start": "14:05",
-    "end": "14:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:15",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "earl-beatty-community-centre",
-    "start": "14:15",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "scadding-court-community-centre",
     "start": "14:15",
     "end": "17:00",
@@ -10199,7 +9160,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "14:15",
     "end": "15:30",
@@ -10210,18 +9171,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-06",
-    "venue": "swansea-community-recreation-centre",
-    "start": "14:15",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:30",
     "end": "18:25",
@@ -10232,7 +9182,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
+    "venue": "alderwood-pool",
+    "start": "14:30",
+    "end": "15:55",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
+  },
+  {
+    "date": "2026-12-20",
     "venue": "antibes-community-centre",
     "start": "14:30",
     "end": "15:30",
@@ -10243,7 +9204,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "14:30",
     "end": "17:30",
@@ -10254,7 +9215,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "cummer-park-community-centre",
     "start": "14:30",
     "end": "16:00",
@@ -10265,18 +9226,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-06",
-    "venue": "humber-community-pool",
-    "start": "14:30",
-    "end": "15:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -10287,7 +9237,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "norseman-community-school-and-pool",
     "start": "14:30",
     "end": "16:25",
@@ -10298,18 +9248,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-06",
-    "venue": "vaughan-road-academy",
-    "start": "14:45",
-    "end": "15:45",
+    "date": "2026-12-20",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "14:30",
+    "end": "15:25",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "albion-pool-and-health-club",
     "start": "15:00",
     "end": "16:00",
@@ -10320,40 +9270,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-06",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "15:00",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "memorial-pool-and-health-club",
-    "start": "15:05",
-    "end": "15:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "hillcrest-community-centre",
+    "date": "2026-12-20",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "15:15",
-    "end": "16:30",
-    "type": "Lane Swim",
+    "end": "16:15",
+    "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "wellesley-community-centre",
     "start": "15:15",
     "end": "16:30",
@@ -10364,18 +9292,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-06",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "15:30",
-    "end": "16:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "york-recreation-centre",
     "start": "15:30",
     "end": "16:30",
@@ -10386,29 +9303,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-06",
-    "venue": "earl-beatty-community-centre",
-    "start": "15:45",
-    "end": "16:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-06",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "15:45",
-    "end": "17:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "matty-eckler-recreation-centre",
     "start": "15:45",
     "end": "17:15",
@@ -10419,7 +9314,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "north-toronto-memorial-community-centre",
     "start": "15:45",
     "end": "17:15",
@@ -10430,7 +9325,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
+    "venue": "trinity-community-recreation-centre",
+    "start": "15:45",
+    "end": "18:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-20",
     "venue": "east-york-community-recreation-centre",
     "start": "16:00",
     "end": "17:15",
@@ -10441,18 +9347,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-06",
-    "venue": "swansea-community-recreation-centre",
-    "start": "16:00",
-    "end": "17:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "16:15",
     "end": "17:15",
@@ -10463,7 +9358,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:30",
+    "end": "18:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-20",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "17:00",
     "end": "20:00",
@@ -10474,7 +9380,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "wellesley-community-centre",
     "start": "17:00",
     "end": "18:15",
@@ -10485,7 +9391,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "17:45",
     "end": "19:45",
@@ -10496,18 +9402,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-06",
-    "venue": "birchmount-community-centre",
-    "start": "18:30",
-    "end": "19:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-06",
+    "date": "2026-12-20",
     "venue": "wellesley-community-centre",
     "start": "18:30",
     "end": "19:30",
@@ -10518,7 +9413,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:40",
@@ -10529,7 +9424,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -10540,7 +9435,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -10551,7 +9446,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -10562,7 +9457,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -10573,29 +9468,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-07",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-07",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -10606,7 +9479,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "07:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "10:00",
@@ -10617,7 +9501,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -10628,7 +9512,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -10639,7 +9523,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -10650,18 +9534,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-07",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "07:00",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "07:00",
     "end": "08:25",
@@ -10672,7 +9545,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -10683,7 +9556,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "07:00",
     "end": "08:30",
@@ -10694,7 +9567,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "07:00",
+    "end": "09:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -10705,7 +9589,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "08:15",
@@ -10716,18 +9611,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-07",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-21",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:15",
@@ -10738,7 +9633,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "07:30",
     "end": "09:30",
@@ -10749,18 +9644,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-07",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-21",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "07:30",
-    "end": "08:55",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "norseman-community-school-and-pool",
     "start": "07:30",
     "end": "08:25",
@@ -10771,7 +9666,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "alderwood-pool",
     "start": "08:00",
     "end": "09:00",
@@ -10782,7 +9677,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "09:00",
@@ -10793,18 +9688,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-07",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-21",
+    "venue": "the-elms-community-school-and-pool",
     "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
+    "end": "11:30",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
     "end": "09:30",
@@ -10815,18 +9710,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-07",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "08:00",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -10837,7 +9721,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -10848,7 +9732,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "york-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -10859,7 +9743,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -10870,10 +9754,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:45",
-    "end": "10:15",
+    "end": "10:30",
     "type": "Lane Swim",
     "womenOnly": true,
     "free": true,
@@ -10881,7 +9765,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "albion-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -10892,18 +9776,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-07",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "09:00",
     "end": "10:00",
@@ -10914,7 +9787,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -10925,7 +9798,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -10936,7 +9809,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "etobicoke-olympium",
     "start": "09:15",
     "end": "10:15",
@@ -10947,18 +9820,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-07",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-21",
+    "venue": "jimmie-simpson-recreation-centre",
     "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
+    "end": "10:30",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "east-york-community-recreation-centre",
     "start": "09:30",
     "end": "10:45",
@@ -10969,7 +9842,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -10980,7 +9853,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -10991,7 +9864,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -11002,7 +9875,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -11013,7 +9886,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "trinity-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -11024,7 +9897,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -11035,7 +9908,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "dennis-r-timbrell-resource-centre",
+    "start": "09:45",
+    "end": "11:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "09:45",
     "end": "10:45",
@@ -11046,7 +9930,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "york-recreation-centre",
     "start": "09:45",
     "end": "10:45",
@@ -11057,7 +9941,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -11068,7 +9952,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -11079,7 +9963,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:00",
     "end": "11:00",
@@ -11090,7 +9974,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "albion-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -11101,7 +9985,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -11112,29 +9996,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-07",
-    "venue": "cummer-park-community-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-07",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "10:15",
     "end": "11:15",
@@ -11145,7 +10007,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "norseman-community-school-and-pool",
     "start": "10:15",
     "end": "11:15",
@@ -11156,7 +10018,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "10:30",
     "end": "11:45",
@@ -11167,18 +10029,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "10:45",
-    "end": "11:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -11189,7 +10040,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -11200,7 +10051,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "trinity-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -11211,18 +10062,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-07",
-    "venue": "humber-community-pool",
-    "start": "11:00",
-    "end": "12:55",
+    "date": "2026-12-21",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "10:45",
+    "end": "12:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "wellesley-community-centre",
+    "start": "10:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "11:00",
     "end": "12:00",
@@ -11233,7 +10095,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "12:00",
@@ -11244,7 +10106,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -11255,7 +10117,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "11:15",
     "end": "15:15",
@@ -11266,18 +10128,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-07",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-21",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "11:15",
-    "end": "15:15",
-    "type": "Lane Swim",
+    "end": "12:15",
+    "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "north-toronto-memorial-community-centre",
     "start": "11:15",
     "end": "14:00",
@@ -11288,7 +10150,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -11299,7 +10161,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "alderwood-pool",
     "start": "11:30",
     "end": "13:25",
@@ -11310,7 +10172,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "13:15",
@@ -11321,7 +10183,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -11332,7 +10194,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -11343,7 +10205,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "etobicoke-olympium",
     "start": "11:30",
     "end": "13:55",
@@ -11354,18 +10216,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-07",
-    "venue": "swansea-community-recreation-centre",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "york-recreation-centre",
     "start": "11:30",
     "end": "12:45",
@@ -11376,7 +10227,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -11387,7 +10238,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
+    "start": "11:45",
+    "end": "12:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -11398,7 +10260,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -11409,7 +10271,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:45",
     "end": "13:15",
@@ -11420,7 +10282,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "11:50",
     "end": "13:45",
@@ -11431,7 +10293,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -11442,18 +10304,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-07",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "etobicoke-olympium",
     "start": "12:00",
     "end": "13:25",
@@ -11464,7 +10315,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:00",
     "end": "13:00",
@@ -11475,7 +10326,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "trinity-community-recreation-centre",
     "start": "12:00",
     "end": "15:45",
@@ -11486,7 +10337,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:15",
     "end": "14:15",
@@ -11497,7 +10348,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "14:15",
@@ -11508,7 +10359,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "14:00",
@@ -11519,7 +10370,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:30",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-21",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "12:30",
+    "end": "13:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -11530,7 +10403,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -11541,7 +10425,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "albion-pool-and-health-club",
     "start": "13:00",
     "end": "13:45",
@@ -11552,18 +10436,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-07",
-    "venue": "birchmount-community-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "13:00",
     "end": "14:00",
@@ -11574,18 +10447,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-07",
-    "venue": "cummer-park-community-centre",
-    "start": "13:15",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "east-york-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -11596,7 +10458,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "13:15",
     "end": "15:15",
@@ -11607,7 +10469,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:30",
@@ -11618,7 +10480,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -11629,7 +10491,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "13:50",
     "end": "14:30",
@@ -11640,7 +10502,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -11651,18 +10513,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-07",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-21",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "14:00",
     "end": "15:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:00",
     "end": "15:00",
@@ -11673,7 +10535,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:15",
     "end": "15:15",
@@ -11684,7 +10546,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "14:15",
     "end": "15:15",
@@ -11695,7 +10557,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "14:30",
     "end": "15:30",
@@ -11706,7 +10568,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "east-york-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -11717,7 +10579,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "16:00",
@@ -11728,7 +10590,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "15:15",
     "end": "16:10",
@@ -11739,18 +10601,40 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-07",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-21",
+    "venue": "main-square-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-21",
+    "venue": "pam-mcconnell-aquatic-centre",
+    "start": "16:00",
+    "end": "18:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
@@ -11761,7 +10645,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "16:15",
     "end": "17:10",
@@ -11772,7 +10656,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-21",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "19:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "scadding-court-community-centre",
     "start": "16:30",
     "end": "19:15",
@@ -11783,7 +10689,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "antibes-community-centre",
     "start": "17:00",
     "end": "21:00",
@@ -11794,7 +10700,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "jimmie-simpson-recreation-centre",
+    "start": "17:00",
+    "end": "18:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
+  },
+  {
+    "date": "2026-12-21",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "17:00",
+    "end": "18:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "17:15",
     "end": "18:15",
@@ -11805,7 +10733,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "17:15",
     "end": "20:15",
@@ -11816,7 +10744,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "norseman-community-school-and-pool",
     "start": "17:30",
     "end": "18:15",
@@ -11827,7 +10755,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "north-toronto-memorial-community-centre",
     "start": "18:15",
     "end": "19:15",
@@ -11838,7 +10766,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "18:30",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-21",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -11849,7 +10799,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "18:30",
+    "end": "19:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-21",
+    "venue": "wellesley-community-centre",
+    "start": "18:35",
+    "end": "19:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+  },
+  {
+    "date": "2026-12-21",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "18:45",
     "end": "19:45",
@@ -11860,18 +10832,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
-    "venue": "hillcrest-community-centre",
-    "start": "19:00",
-    "end": "20:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "19:00",
     "end": "20:00",
@@ -11882,7 +10843,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "annette-community-recreation-centre",
     "start": "19:05",
     "end": "20:00",
@@ -11893,18 +10854,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-07",
-    "venue": "trinity-community-recreation-centre",
-    "start": "19:15",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "scadding-court-community-centre",
     "start": "19:30",
     "end": "21:00",
@@ -11915,7 +10865,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "19:30",
     "end": "20:55",
@@ -11926,18 +10876,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-07",
-    "venue": "swansea-community-recreation-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "wellesley-community-centre",
     "start": "19:30",
     "end": "20:45",
@@ -11948,7 +10887,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "york-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -11959,7 +10898,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "19:45",
     "end": "20:45",
@@ -11970,7 +10909,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "east-york-community-recreation-centre",
     "start": "19:45",
     "end": "21:30",
@@ -11981,7 +10920,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -11992,7 +10931,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "agincourt-community-recreation-centre",
     "start": "20:00",
     "end": "21:30",
@@ -12003,29 +10942,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-07",
-    "venue": "hillcrest-community-centre",
+    "date": "2026-12-21",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "20:00",
     "end": "21:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-07",
-    "venue": "humber-community-pool",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -12036,7 +10964,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "main-square-community-recreation-centre",
     "start": "20:00",
     "end": "21:30",
@@ -12047,7 +10975,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -12058,7 +10986,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "annette-community-recreation-centre",
     "start": "20:05",
     "end": "20:45",
@@ -12069,7 +10997,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "cummer-park-community-centre",
     "start": "20:15",
     "end": "21:30",
@@ -12080,7 +11008,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "20:15",
     "end": "21:10",
@@ -12091,7 +11019,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "20:15",
     "end": "21:15",
@@ -12102,7 +11030,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "albion-pool-and-health-club",
     "start": "20:30",
     "end": "22:00",
@@ -12113,62 +11041,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-07",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-07",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-07",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-07",
-    "venue": "birchmount-community-centre",
-    "start": "20:45",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-07",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -12179,7 +11052,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -12190,7 +11063,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "venue": "memorial-pool-and-health-club",
     "start": "21:30",
     "end": "22:25",
@@ -12201,7 +11074,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:00",
@@ -12212,7 +11085,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -12223,7 +11096,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -12234,7 +11107,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -12245,29 +11118,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-08",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -12278,7 +11129,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "07:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -12289,7 +11151,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -12300,7 +11162,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "08:15",
@@ -12311,7 +11173,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:15",
@@ -12322,10 +11184,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "07:00",
-    "end": "08:45",
+    "end": "08:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -12333,7 +11195,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -12344,7 +11206,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "09:30",
@@ -12355,18 +11228,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-08",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-22",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "norseman-community-school-and-pool",
     "start": "07:15",
     "end": "08:10",
@@ -12377,7 +11250,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:45",
@@ -12388,18 +11261,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-08",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-22",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "07:30",
-    "end": "08:55",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "07:30",
     "end": "09:30",
@@ -12410,7 +11283,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "08:55",
@@ -12421,7 +11294,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "memorial-pool-and-health-club",
     "start": "08:00",
     "end": "09:00",
@@ -12432,7 +11305,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:00",
     "end": "09:15",
@@ -12443,7 +11316,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "08:00",
+    "end": "09:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
     "end": "09:30",
@@ -12454,7 +11338,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -12465,7 +11349,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:15",
     "end": "09:15",
@@ -12476,7 +11360,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -12487,40 +11371,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-08",
-    "venue": "cummer-park-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-08",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-22",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "09:00",
     "end": "10:00",
     "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-08",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -12531,7 +11393,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "matty-eckler-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -12542,7 +11404,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "memorial-pool-and-health-club",
     "start": "09:15",
     "end": "10:15",
@@ -12553,7 +11415,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "09:15",
+    "end": "10:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -12564,7 +11437,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "north-toronto-memorial-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -12575,7 +11448,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -12586,7 +11459,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -12597,21 +11470,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-08",
-    "venue": "cummer-park-community-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "etobicoke-olympium",
     "start": "10:00",
-    "end": "12:55",
+    "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -12619,7 +11481,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -12630,7 +11492,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "10:00",
     "end": "11:00",
@@ -12641,7 +11503,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -12652,18 +11514,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-08",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "10:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "10:30",
     "end": "11:30",
@@ -12674,7 +11525,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "10:30",
     "end": "13:00",
@@ -12685,7 +11536,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "matty-eckler-recreation-centre",
     "start": "10:30",
     "end": "11:30",
@@ -12696,7 +11547,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "10:30",
+    "end": "11:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "10:45",
     "end": "11:45",
@@ -12707,7 +11569,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:45",
     "end": "11:45",
@@ -12718,7 +11580,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "14:00",
@@ -12729,7 +11591,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "15:00",
@@ -12740,7 +11602,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -12751,7 +11613,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:15",
     "end": "13:45",
@@ -12762,7 +11624,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -12773,7 +11635,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "14:00",
@@ -12784,7 +11646,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -12795,7 +11657,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -12806,18 +11668,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-08",
-    "venue": "humber-community-pool",
-    "start": "11:30",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -12828,7 +11679,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -12839,7 +11690,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -12850,7 +11701,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "trinity-community-recreation-centre",
     "start": "11:45",
     "end": "15:45",
@@ -12861,7 +11712,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -12872,18 +11723,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-08",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-22",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "12:00",
-    "end": "13:55",
+    "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "etobicoke-olympium",
     "start": "12:00",
     "end": "13:25",
@@ -12894,7 +11745,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:00",
     "end": "13:10",
@@ -12905,7 +11756,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "north-toronto-memorial-community-centre",
     "start": "12:00",
     "end": "14:30",
@@ -12916,7 +11767,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:00",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "york-recreation-centre",
     "start": "12:00",
     "end": "13:25",
@@ -12927,7 +11789,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "12:15",
     "end": "15:15",
@@ -12938,7 +11800,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "13:15",
@@ -12949,18 +11811,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-08",
-    "venue": "rouge-valley-community-recreation-centre",
+    "date": "2026-12-22",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "12:30",
-    "end": "14:00",
+    "end": "15:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "12:30",
+    "end": "13:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -12971,7 +11844,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:45",
     "end": "15:30",
@@ -12982,7 +11855,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -12993,18 +11866,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-08",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-22",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "13:00",
-    "end": "15:00",
+    "end": "14:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "14:15",
@@ -13015,7 +11888,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "memorial-pool-and-health-club",
     "start": "13:15",
     "end": "15:45",
@@ -13026,18 +11899,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-08",
-    "venue": "etobicoke-olympium",
-    "start": "13:30",
-    "end": "14:55",
+    "date": "2026-12-22",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "13:15",
+    "end": "14:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:30",
     "end": "14:30",
@@ -13048,7 +11921,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:30",
@@ -13059,7 +11932,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "york-recreation-centre",
     "start": "13:30",
     "end": "14:45",
@@ -13070,7 +11943,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -13081,7 +11954,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -13092,21 +11965,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-08",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "rouge-valley-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:15",
+    "start": "14:45",
+    "end": "16:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -13114,29 +11976,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-08",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-08",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "15:45",
@@ -13147,7 +11987,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "16:00",
     "end": "18:30",
@@ -13158,7 +11998,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
@@ -13169,7 +12009,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "16:00",
     "end": "20:30",
@@ -13180,7 +12031,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-22",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "18:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "16:30",
     "end": "17:45",
@@ -13191,18 +12064,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-08",
-    "venue": "vaughan-road-academy",
+    "date": "2026-12-22",
+    "venue": "scadding-court-community-centre",
     "start": "16:30",
-    "end": "17:30",
+    "end": "19:00",
     "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "17:00",
+    "end": "18:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "wellesley-community-centre",
     "start": "17:00",
     "end": "18:45",
@@ -13213,7 +12097,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "17:15",
     "end": "18:00",
@@ -13224,7 +12108,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "norseman-community-school-and-pool",
     "start": "17:30",
     "end": "18:15",
@@ -13235,7 +12119,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "antibes-community-centre",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "18:00",
     "end": "19:00",
@@ -13246,7 +12141,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "18:00",
     "end": "21:00",
@@ -13257,7 +12152,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "annette-community-recreation-centre",
     "start": "18:30",
     "end": "19:15",
@@ -13268,7 +12163,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -13279,7 +12185,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "18:30",
+    "end": "19:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "18:45",
     "end": "19:45",
@@ -13290,7 +12207,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "19:00",
     "end": "20:00",
@@ -13301,7 +12218,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "memorial-pool-and-health-club",
     "start": "19:00",
     "end": "19:45",
@@ -13312,7 +12229,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "19:00",
+    "end": "20:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "wellesley-community-centre",
     "start": "19:00",
     "end": "20:00",
@@ -13323,7 +12251,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "east-york-community-recreation-centre",
     "start": "19:15",
     "end": "20:15",
@@ -13334,18 +12262,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-08",
-    "venue": "hillcrest-community-centre",
-    "start": "19:15",
-    "end": "20:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "19:15",
     "end": "20:15",
@@ -13356,7 +12273,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "agincourt-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -13367,7 +12284,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "annette-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -13378,7 +12295,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "antibes-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -13389,18 +12306,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-08",
-    "venue": "birchmount-community-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -13411,18 +12317,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-08",
-    "venue": "trinity-community-recreation-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "alderwood-pool",
     "start": "20:00",
     "end": "21:25",
@@ -13433,18 +12328,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-08",
-    "venue": "humber-community-pool",
+    "date": "2026-12-22",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "20:00",
-    "end": "20:55",
+    "end": "21:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "north-toronto-memorial-community-centre",
     "start": "20:00",
     "end": "21:30",
@@ -13455,29 +12350,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-08",
-    "venue": "st-lawrence-community-recreation-centre",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
     "start": "20:00",
     "end": "20:55",
-    "type": "Lane Swim",
+    "type": "Leisure Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-08",
-    "venue": "vaughan-road-academy",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1371"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -13488,7 +12372,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "wellesley-community-centre",
     "start": "20:00",
     "end": "21:00",
@@ -13499,7 +12383,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "cummer-park-community-centre",
     "start": "20:15",
     "end": "21:30",
@@ -13510,7 +12394,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "east-york-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -13521,7 +12405,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "main-square-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -13532,7 +12416,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "scadding-court-community-centre",
     "start": "20:15",
     "end": "21:00",
@@ -13543,7 +12427,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -13554,40 +12438,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-08",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-08",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-08",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -13598,18 +12449,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-08",
-    "venue": "birchmount-community-centre",
-    "start": "21:00",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -13620,7 +12460,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-22",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "21:00",
+    "end": "21:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-22",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "21:15",
     "end": "22:00",
@@ -13631,7 +12482,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -13642,7 +12493,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -13653,7 +12504,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -13664,7 +12515,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "06:30",
     "end": "08:00",
@@ -13675,29 +12526,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-09",
-    "venue": "humber-community-pool",
+    "date": "2026-12-23",
+    "venue": "the-elms-community-school-and-pool",
     "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
+    "end": "07:45",
+    "type": "Aquafit",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-09",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -13708,7 +12548,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "07:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "cummer-park-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -13719,7 +12570,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -13730,7 +12581,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -13741,7 +12592,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "08:15",
@@ -13752,18 +12603,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-09",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "07:00",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "07:00",
     "end": "08:25",
@@ -13774,7 +12614,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -13785,7 +12625,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "07:00",
     "end": "09:00",
@@ -13796,10 +12636,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "07:00",
-    "end": "08:45",
+    "end": "08:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -13807,7 +12647,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -13818,7 +12658,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "08:15",
@@ -13829,18 +12680,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-09",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-23",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:30",
@@ -13851,7 +12702,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "alderwood-pool",
     "start": "07:30",
     "end": "08:40",
@@ -13862,7 +12713,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "07:30",
     "end": "09:30",
@@ -13873,18 +12724,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-09",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-23",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "07:30",
-    "end": "08:55",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "norseman-community-school-and-pool",
     "start": "07:45",
     "end": "08:45",
@@ -13895,7 +12746,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "09:00",
@@ -13906,21 +12757,21 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-09",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-23",
+    "venue": "the-elms-community-school-and-pool",
     "start": "08:00",
     "end": "09:00",
     "type": "Aquafit",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
-    "end": "09:30",
+    "end": "10:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -13928,7 +12779,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -13939,7 +12790,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "08:15",
     "end": "09:15",
@@ -13950,7 +12801,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -13961,7 +12812,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "york-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -13972,18 +12823,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-09",
-    "venue": "cummer-park-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -13994,7 +12834,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:45",
     "end": "09:45",
@@ -14005,7 +12845,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "albion-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -14016,18 +12856,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-09",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "09:00",
     "end": "10:00",
@@ -14038,7 +12867,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "09:00",
+    "end": "10:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -14049,7 +12889,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -14060,7 +12900,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:00",
     "end": "10:00",
@@ -14071,7 +12911,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -14082,7 +12922,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "etobicoke-olympium",
     "start": "09:15",
     "end": "10:15",
@@ -14093,18 +12933,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-09",
-    "venue": "leaside-gardens-indoor-pool",
+    "date": "2026-12-23",
+    "venue": "the-elms-community-school-and-pool",
     "start": "09:15",
     "end": "10:15",
     "type": "Aquafit",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "alderwood-pool",
     "start": "09:30",
     "end": "10:30",
@@ -14115,7 +12955,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "east-york-community-recreation-centre",
     "start": "09:30",
     "end": "10:45",
@@ -14126,7 +12966,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -14137,7 +12977,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -14148,7 +12988,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "09:30",
     "end": "10:30",
@@ -14159,7 +12999,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "09:30",
     "end": "10:30",
@@ -14170,7 +13010,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -14181,7 +13021,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "dennis-r-timbrell-resource-centre",
+    "start": "09:45",
+    "end": "11:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "york-recreation-centre",
     "start": "09:45",
     "end": "10:45",
@@ -14192,7 +13043,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -14203,7 +13054,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -14214,7 +13065,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "10:00",
+    "end": "11:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "albion-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -14225,7 +13087,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -14236,7 +13098,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "cummer-park-community-centre",
     "start": "10:15",
     "end": "11:15",
@@ -14247,7 +13109,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "10:15",
     "end": "11:15",
@@ -14258,7 +13120,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "10:15",
+    "end": "11:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -14269,7 +13142,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "10:15",
+    "end": "11:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-23",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "10:30",
+    "end": "11:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "alderwood-pool",
     "start": "10:45",
     "end": "11:45",
@@ -14280,7 +13175,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "gus-ryder-pool-and-health-club",
+    "start": "10:45",
+    "end": "11:40",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "main-square-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -14291,7 +13197,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "trinity-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -14302,7 +13208,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "12:45",
@@ -14313,7 +13219,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "12:00",
@@ -14324,7 +13230,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -14335,18 +13241,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-09",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "11:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -14357,7 +13252,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "14:00",
@@ -14368,7 +13263,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -14379,7 +13274,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -14390,7 +13285,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "etobicoke-olympium",
     "start": "11:30",
     "end": "13:55",
@@ -14401,18 +13296,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-09",
-    "venue": "humber-community-pool",
-    "start": "11:30",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "11:30",
     "end": "12:50",
@@ -14423,7 +13307,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:30",
     "end": "13:15",
@@ -14434,18 +13318,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-09",
-    "venue": "swansea-community-recreation-centre",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "york-recreation-centre",
     "start": "11:30",
     "end": "12:45",
@@ -14456,7 +13329,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "cummer-park-community-centre",
     "start": "11:45",
     "end": "13:00",
@@ -14467,7 +13340,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
+    "start": "11:45",
+    "end": "12:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -14478,7 +13362,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "main-square-community-recreation-centre",
     "start": "11:50",
     "end": "13:45",
@@ -14489,7 +13373,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "alderwood-pool",
     "start": "12:00",
     "end": "13:55",
@@ -14500,7 +13384,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -14511,29 +13395,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-09",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "13:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-09",
-    "venue": "etobicoke-olympium",
-    "start": "12:00",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "norseman-community-school-and-pool",
     "start": "12:00",
     "end": "13:10",
@@ -14544,7 +13406,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "north-toronto-memorial-community-centre",
     "start": "12:00",
     "end": "14:00",
@@ -14555,7 +13417,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:00",
     "end": "15:00",
@@ -14566,7 +13428,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "trinity-community-recreation-centre",
     "start": "12:00",
     "end": "13:00",
@@ -14577,7 +13439,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:15",
     "end": "14:15",
@@ -14588,7 +13450,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "12:15",
     "end": "15:15",
@@ -14599,7 +13461,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:15",
+    "end": "15:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "14:00",
@@ -14610,7 +13483,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:30",
+    "end": "15:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-23",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "12:30",
+    "end": "13:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -14621,7 +13516,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -14632,7 +13527,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wellesley-community-centre",
     "start": "12:45",
     "end": "13:45",
@@ -14643,7 +13538,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "albion-pool-and-health-club",
     "start": "13:00",
     "end": "13:45",
@@ -14654,18 +13549,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-09",
-    "venue": "birchmount-community-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "13:00",
     "end": "14:00",
@@ -14676,7 +13560,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "trinity-community-recreation-centre",
     "start": "13:00",
     "end": "15:45",
@@ -14687,18 +13571,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-09",
-    "venue": "cummer-park-community-centre",
-    "start": "13:15",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "east-york-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -14709,7 +13582,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:25",
@@ -14720,7 +13593,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "13:30",
     "end": "14:30",
@@ -14731,7 +13604,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -14742,7 +13615,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -14753,29 +13626,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-09",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-23",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "14:00",
     "end": "15:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-09",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:00",
     "end": "15:00",
@@ -14786,7 +13648,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "14:15",
     "end": "15:15",
@@ -14797,7 +13659,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:15",
     "end": "15:15",
@@ -14808,7 +13670,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "14:30",
     "end": "15:30",
@@ -14819,7 +13681,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "east-york-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -14830,18 +13692,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-09",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "16:00",
@@ -14852,7 +13703,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "15:20",
     "end": "16:10",
@@ -14863,7 +13714,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "15:30",
     "end": "17:30",
@@ -14874,18 +13725,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
-    "venue": "birchmount-community-centre",
-    "start": "16:00",
-    "end": "17:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "main-square-community-recreation-centre",
     "start": "16:00",
     "end": "17:30",
@@ -14896,7 +13736,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "16:15",
     "end": "17:15",
@@ -14907,7 +13758,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-23",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "19:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "16:30",
     "end": "18:30",
@@ -14918,10 +13791,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "scadding-court-community-centre",
     "start": "16:30",
-    "end": "18:30",
+    "end": "18:45",
     "type": "Leisure Swim",
     "womenOnly": true,
     "free": true,
@@ -14929,7 +13802,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "17:00",
     "end": "19:45",
@@ -14940,18 +13813,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
-    "venue": "wellesley-community-centre",
+    "date": "2026-12-23",
+    "venue": "wallace-emerson-community-recreation-centre",
     "start": "17:00",
-    "end": "21:00",
+    "end": "18:15",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "17:45",
     "end": "20:45",
@@ -14962,7 +13835,51 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "antibes-community-centre",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
+  },
+  {
+    "date": "2026-12-23",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "18:30",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-23",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-23",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "18:30",
+    "end": "19:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "18:45",
     "end": "19:45",
@@ -14973,7 +13890,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "norseman-community-school-and-pool",
     "start": "18:45",
     "end": "19:25",
@@ -14984,18 +13901,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-09",
-    "venue": "hillcrest-community-centre",
-    "start": "19:00",
-    "end": "20:00",
-    "type": "Aquafit",
+    "date": "2026-12-23",
+    "venue": "wellesley-community-centre",
+    "start": "18:45",
+    "end": "21:00",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
+    "venue": "scadding-court-community-centre",
+    "start": "19:00",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": true,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-23",
     "venue": "annette-community-recreation-centre",
     "start": "19:05",
     "end": "20:00",
@@ -15006,7 +13934,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "alderwood-pool",
     "start": "19:30",
     "end": "20:30",
@@ -15017,29 +13945,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-09",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "19:30",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-09",
-    "venue": "swansea-community-recreation-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "york-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -15050,7 +13956,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "antibes-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -15061,7 +13967,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "19:45",
     "end": "20:45",
@@ -15072,7 +13978,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "east-york-community-recreation-centre",
     "start": "19:45",
     "end": "21:30",
@@ -15083,7 +13989,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -15094,7 +14000,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "norseman-community-school-and-pool",
     "start": "19:45",
     "end": "20:45",
@@ -15105,29 +14011,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-09",
-    "venue": "scadding-court-community-centre",
-    "start": "19:45",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": true,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
-  },
-  {
-    "date": "2026-12-09",
-    "venue": "humber-community-pool",
+    "date": "2026-12-23",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "20:00",
-    "end": "20:55",
+    "end": "21:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -15138,7 +14033,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "20:00",
     "end": "21:00",
@@ -15149,7 +14044,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -15160,7 +14055,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "annette-community-recreation-centre",
     "start": "20:05",
     "end": "20:45",
@@ -15171,7 +14066,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "agincourt-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -15182,7 +14077,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "cummer-park-community-centre",
     "start": "20:15",
     "end": "21:30",
@@ -15193,7 +14088,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "albion-pool-and-health-club",
     "start": "20:30",
     "end": "22:00",
@@ -15204,29 +14099,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-09",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-09",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "main-square-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -15237,7 +14110,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "memorial-pool-and-health-club",
     "start": "20:30",
     "end": "21:55",
@@ -15248,40 +14121,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-09",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-09",
-    "venue": "birchmount-community-centre",
-    "start": "20:45",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-09",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "20:45",
     "end": "21:45",
@@ -15292,7 +14132,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -15303,7 +14143,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -15314,7 +14154,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:00",
@@ -15325,7 +14165,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -15336,7 +14176,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -15347,7 +14187,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -15358,29 +14198,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-10",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -15391,18 +14209,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-10",
-    "venue": "cummer-park-community-centre",
+    "date": "2026-12-24",
+    "venue": "centennial-recreation-centre-scarborough",
     "start": "07:00",
-    "end": "08:30",
+    "end": "09:30",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "east-york-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -15413,7 +14231,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -15424,7 +14242,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:15",
@@ -15435,10 +14253,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "07:00",
-    "end": "09:30",
+    "end": "09:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -15446,7 +14264,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -15457,7 +14275,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "09:30",
@@ -15468,18 +14297,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-10",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-24",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "norseman-community-school-and-pool",
     "start": "07:15",
     "end": "08:10",
@@ -15490,7 +14319,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:45",
@@ -15501,18 +14330,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-10",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-24",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "07:30",
-    "end": "08:55",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "07:30",
     "end": "09:30",
@@ -15523,7 +14352,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "08:55",
@@ -15534,7 +14363,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "memorial-pool-and-health-club",
     "start": "08:00",
     "end": "09:00",
@@ -15545,7 +14374,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:00",
     "end": "12:30",
@@ -15556,10 +14385,21 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "08:00",
+    "end": "09:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
-    "end": "09:30",
+    "end": "14:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -15567,7 +14407,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -15578,7 +14418,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:15",
     "end": "09:15",
@@ -15589,18 +14429,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-10",
-    "venue": "cummer-park-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "alderwood-pool",
     "start": "09:00",
     "end": "10:00",
@@ -15611,29 +14440,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-10",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-24",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "09:00",
     "end": "10:00",
     "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-10",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -15644,7 +14462,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "09:00",
+    "end": "12:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -15655,7 +14484,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "matty-eckler-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -15666,7 +14495,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "memorial-pool-and-health-club",
     "start": "09:15",
     "end": "10:15",
@@ -15677,7 +14506,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "09:15",
+    "end": "10:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -15688,7 +14528,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -15699,7 +14539,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "13:30",
@@ -15710,7 +14550,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "north-toronto-memorial-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -15721,7 +14561,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -15732,7 +14572,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -15743,10 +14583,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "etobicoke-olympium",
     "start": "10:00",
-    "end": "12:55",
+    "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -15754,18 +14594,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-10",
-    "venue": "harrison-pool",
-    "start": "10:00",
-    "end": "17:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "10:00",
     "end": "11:00",
@@ -15776,7 +14605,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -15787,29 +14616,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-10",
-    "venue": "cummer-park-community-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "10:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "norseman-community-school-and-pool",
     "start": "10:15",
     "end": "11:15",
@@ -15820,7 +14627,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "matty-eckler-recreation-centre",
     "start": "10:30",
     "end": "11:30",
@@ -15831,7 +14638,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "10:30",
+    "end": "11:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "10:45",
     "end": "11:45",
@@ -15842,7 +14660,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:45",
     "end": "11:45",
@@ -15853,7 +14671,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "10:45",
+    "end": "12:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "13:15",
@@ -15864,7 +14693,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "11:15",
     "end": "15:15",
@@ -15875,7 +14704,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:15",
     "end": "13:45",
@@ -15886,7 +14715,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -15897,7 +14726,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "14:00",
@@ -15908,7 +14737,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -15919,7 +14748,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "east-york-community-recreation-centre",
     "start": "11:30",
     "end": "13:00",
@@ -15930,29 +14759,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-10",
-    "venue": "humber-community-pool",
-    "start": "11:30",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "cummer-park-community-centre",
-    "start": "11:45",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -15963,7 +14770,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -15974,18 +14781,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-10",
-    "venue": "trinity-community-recreation-centre",
-    "start": "11:45",
-    "end": "14:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "12:45",
@@ -15996,18 +14792,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-10",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-24",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "12:00",
-    "end": "13:55",
+    "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "etobicoke-olympium",
     "start": "12:00",
     "end": "13:25",
@@ -16018,7 +14814,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:00",
     "end": "13:10",
@@ -16029,7 +14825,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "north-toronto-memorial-community-centre",
     "start": "12:00",
     "end": "14:30",
@@ -16040,7 +14836,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "york-recreation-centre",
     "start": "12:00",
     "end": "13:25",
@@ -16051,7 +14847,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:15",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "13:15",
@@ -16062,7 +14869,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "12:30",
     "end": "14:00",
@@ -16073,7 +14880,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "the-elms-community-school-and-pool",
+    "start": "12:30",
+    "end": "13:25",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -16084,7 +14902,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:45",
     "end": "15:30",
@@ -16095,7 +14924,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -16106,7 +14935,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:45",
     "end": "13:45",
@@ -16117,18 +14946,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-10",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-24",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "13:00",
-    "end": "15:00",
+    "end": "14:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "13:00",
     "end": "14:00",
@@ -16139,7 +14968,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "14:15",
@@ -16150,10 +14979,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "memorial-pool-and-health-club",
     "start": "13:15",
-    "end": "15:45",
+    "end": "15:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -16161,18 +14990,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-10",
-    "venue": "etobicoke-olympium",
-    "start": "13:30",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "etobicoke-olympium",
     "start": "13:30",
     "end": "14:30",
@@ -16183,7 +15001,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:30",
     "end": "14:30",
@@ -16194,7 +15012,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:30",
@@ -16205,7 +15023,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "york-recreation-centre",
     "start": "13:30",
     "end": "14:45",
@@ -16216,7 +15034,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "main-square-community-recreation-centre",
     "start": "13:45",
     "end": "14:30",
@@ -16227,7 +15045,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -16238,18 +15056,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-10",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "14:00",
     "end": "15:00",
@@ -16260,7 +15067,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "14:00",
     "end": "15:15",
@@ -16271,18 +15078,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-10",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "14:15",
     "end": "15:15",
@@ -16293,7 +15089,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "14:30",
+    "end": "15:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-24",
     "venue": "trinity-community-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -16304,7 +15111,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-24",
     "venue": "annette-community-recreation-centre",
     "start": "15:10",
     "end": "15:55",
@@ -16315,142 +15122,54 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-10",
-    "venue": "main-square-community-recreation-centre",
-    "start": "16:00",
-    "end": "17:45",
+    "date": "2026-12-27",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "08:00",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "16:15",
-    "end": "17:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "wellesley-community-centre",
-    "start": "17:00",
-    "end": "18:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "17:15",
-    "end": "20:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-10",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "17:45",
-    "end": "19:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "main-square-community-recreation-centre",
-    "start": "18:00",
-    "end": "19:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "annette-community-recreation-centre",
-    "start": "18:30",
-    "end": "19:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "earl-beatty-community-centre",
-    "start": "18:30",
-    "end": "19:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-10",
+    "date": "2026-12-27",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "18:45",
-    "end": "19:45",
-    "type": "Aquafit",
+    "start": "08:30",
+    "end": "09:30",
+    "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-10",
-    "venue": "norseman-community-school-and-pool",
-    "start": "18:45",
-    "end": "19:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "wellesley-community-centre",
-    "start": "18:45",
-    "end": "21:00",
-    "type": "Lane Swim",
+    "date": "2026-12-27",
+    "venue": "main-square-community-recreation-centre",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-10",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "19:15",
-    "end": "20:15",
-    "type": "Aquafit",
+    "date": "2026-12-27",
+    "venue": "east-york-community-recreation-centre",
+    "start": "10:00",
+    "end": "13:00",
+    "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-27",
     "venue": "trinity-community-recreation-centre",
-    "start": "19:15",
-    "end": "20:45",
+    "start": "10:00",
+    "end": "12:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -16458,2097 +15177,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-10",
-    "venue": "earl-beatty-community-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "main-square-community-recreation-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "19:45",
-    "end": "21:25",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "annette-community-recreation-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "antibes-community-centre",
-    "start": "19:45",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "centennial-recreation-centre-scarborough",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "east-york-community-recreation-centre",
-    "start": "19:45",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "norseman-community-school-and-pool",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "19:45",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": true,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "birchmount-community-centre",
-    "start": "20:00",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "humber-community-pool",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "20:00",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "main-square-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "alderwood-pool",
-    "start": "20:45",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "york-recreation-centre",
-    "start": "20:45",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "etobicoke-olympium",
-    "start": "21:00",
-    "end": "21:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-10",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "21:00",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "etobicoke-olympium",
-    "start": "06:00",
-    "end": "07:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "06:30",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "06:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "06:30",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "humber-community-pool",
-    "start": "06:45",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "albion-pool-and-health-club",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "cummer-park-community-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "east-york-community-recreation-centre",
-    "start": "07:00",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "07:00",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "07:00",
-    "end": "07:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "memorial-pool-and-health-club",
-    "start": "07:00",
-    "end": "08:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "07:00",
-    "end": "09:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wellesley-community-centre",
-    "start": "07:00",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "york-recreation-centre",
-    "start": "07:10",
-    "end": "08:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "birchmount-community-centre",
-    "start": "07:15",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "07:15",
-    "end": "08:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "07:30",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "alderwood-pool",
-    "start": "07:45",
-    "end": "08:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "norseman-community-school-and-pool",
-    "start": "07:45",
-    "end": "08:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "etobicoke-olympium",
-    "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "08:00",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "trinity-community-recreation-centre",
-    "start": "08:00",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "08:15",
-    "end": "09:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "08:30",
-    "end": "09:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "08:30",
-    "end": "09:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "york-recreation-centre",
-    "start": "08:30",
-    "end": "09:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "cummer-park-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "albion-pool-and-health-club",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "alderwood-pool",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "memorial-pool-and-health-club",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "norseman-community-school-and-pool",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "etobicoke-olympium",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "09:15",
-    "end": "10:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "east-york-community-recreation-centre",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wellesley-community-centre",
-    "start": "09:30",
-    "end": "10:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "09:45",
-    "end": "11:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "09:45",
-    "end": "10:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "york-recreation-centre",
-    "start": "09:45",
-    "end": "10:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "antibes-community-centre",
-    "start": "10:00",
-    "end": "11:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "harrison-pool",
-    "start": "10:00",
-    "end": "17:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
+    "date": "2026-12-27",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "albion-pool-and-health-club",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "cummer-park-community-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "memorial-pool-and-health-club",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "10:45",
-    "end": "11:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "10:45",
-    "end": "11:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wellesley-community-centre",
-    "start": "10:45",
-    "end": "12:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "humber-community-pool",
-    "start": "11:00",
-    "end": "12:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=357"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "11:00",
     "end": "12:00",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "11:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "11:15",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "albion-pool-and-health-club",
-    "start": "11:30",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "alderwood-pool",
-    "start": "11:30",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "antibes-community-centre",
-    "start": "11:30",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "etobicoke-olympium",
-    "start": "11:30",
-    "end": "13:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "memorial-pool-and-health-club",
-    "start": "11:30",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "swansea-community-recreation-centre",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "york-recreation-centre",
-    "start": "11:30",
-    "end": "12:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "cummer-park-community-centre",
-    "start": "11:45",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "11:45",
-    "end": "13:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "11:45",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "trinity-community-recreation-centre",
-    "start": "11:45",
-    "end": "15:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "11:50",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "annette-community-recreation-centre",
-    "start": "12:00",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "etobicoke-olympium",
-    "start": "12:00",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "norseman-community-school-and-pool",
-    "start": "12:00",
-    "end": "13:10",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "12:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "12:15",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "east-york-community-recreation-centre",
-    "start": "12:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "12:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "12:15",
-    "end": "13:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "12:30",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "12:30",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "12:45",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "12:45",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "albion-pool-and-health-club",
-    "start": "13:00",
-    "end": "13:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "birchmount-community-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Aquafit",
-    "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-11",
-    "venue": "wellesley-community-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "cummer-park-community-centre",
-    "start": "13:15",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "east-york-community-recreation-centre",
-    "start": "13:15",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "13:15",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "antibes-community-centre",
-    "start": "13:30",
-    "end": "14:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "norseman-community-school-and-pool",
-    "start": "13:30",
-    "end": "14:25",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "annette-community-recreation-centre",
-    "start": "13:45",
-    "end": "14:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "birchmount-community-centre",
-    "start": "14:00",
-    "end": "15:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "14:00",
-    "end": "15:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:15",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "14:30",
-    "end": "15:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "east-york-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "memorial-pool-and-health-club",
-    "start": "14:30",
-    "end": "15:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "annette-community-recreation-centre",
-    "start": "15:00",
-    "end": "16:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "birchmount-community-centre",
-    "start": "16:00",
-    "end": "17:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "16:00",
-    "end": "18:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "trinity-community-recreation-centre",
-    "start": "16:00",
-    "end": "18:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "16:15",
-    "end": "17:10",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "16:15",
-    "end": "18:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "16:15",
-    "end": "18:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "antibes-community-centre",
-    "start": "17:00",
-    "end": "18:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "birchmount-community-centre",
-    "start": "17:15",
-    "end": "20:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "scadding-court-community-centre",
-    "start": "17:15",
-    "end": "19:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "17:15",
-    "end": "18:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "norseman-community-school-and-pool",
-    "start": "17:30",
-    "end": "18:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "17:45",
-    "end": "18:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "alderwood-pool",
-    "start": "18:00",
-    "end": "19:25",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "18:00",
-    "end": "20:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "18:15",
-    "end": "20:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "annette-community-recreation-centre",
-    "start": "18:30",
-    "end": "19:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "antibes-community-centre",
-    "start": "18:30",
-    "end": "20:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "matty-eckler-recreation-centre",
-    "start": "18:30",
-    "end": "21:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "norseman-community-school-and-pool",
-    "start": "18:30",
-    "end": "20:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "18:30",
-    "end": "19:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "18:30",
-    "end": "19:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "trinity-community-recreation-centre",
-    "start": "18:30",
-    "end": "19:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "18:45",
-    "end": "19:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "19:00",
-    "end": "20:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "centennial-recreation-centre-scarborough",
-    "start": "19:15",
-    "end": "20:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "cummer-park-community-centre",
-    "start": "19:15",
-    "end": "20:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "albion-pool-and-health-club",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "19:30",
-    "end": "20:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "scadding-court-community-centre",
-    "start": "19:30",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "swansea-community-recreation-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "19:30",
-    "end": "20:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "annette-community-recreation-centre",
-    "start": "19:35",
-    "end": "20:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "19:45",
-    "end": "21:25",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "alderwood-pool",
-    "start": "19:45",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wellesley-community-centre",
-    "start": "19:45",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "20:00",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "20:00",
-    "end": "21:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:15",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "memorial-pool-and-health-club",
-    "start": "20:15",
-    "end": "21:10",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "birchmount-community-centre",
-    "start": "20:30",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "east-york-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "20:30",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "main-square-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-11",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "21:00",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "cummer-park-community-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "main-square-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "memorial-pool-and-health-club",
-    "start": "07:45",
-    "end": "08:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "08:00",
-    "end": "09:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "main-square-community-recreation-centre",
-    "start": "08:45",
-    "end": "11:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "10:15",
-    "end": "12:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-12",
+    "date": "2026-12-27",
     "venue": "harrison-pool",
     "start": "11:00",
     "end": "11:45",
@@ -18559,7 +15199,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-12",
+    "date": "2026-12-27",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "13:00",
@@ -18570,131 +15210,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-12",
-    "venue": "wellesley-community-centre",
-    "start": "11:15",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-12",
+    "date": "2026-12-27",
     "venue": "scadding-court-community-centre",
-    "start": "11:30",
-    "end": "12:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "main-square-community-recreation-centre",
-    "start": "11:45",
-    "end": "13:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "albion-pool-and-health-club",
-    "start": "12:00",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "annette-community-recreation-centre",
-    "start": "12:00",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "harrison-pool",
-    "start": "12:00",
-    "end": "15:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "centennial-recreation-centre-scarborough",
-    "start": "12:30",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "east-york-community-recreation-centre",
-    "start": "12:30",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "norseman-community-school-and-pool",
-    "start": "12:30",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "12:30",
+    "start": "11:00",
     "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "12:45",
-    "end": "13:40",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "scadding-court-community-centre",
-    "start": "12:45",
-    "end": "15:30",
     "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
@@ -18702,590 +15221,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-12",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "12:45",
-    "end": "14:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "alderwood-pool",
-    "start": "13:00",
-    "end": "14:10",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "13:00",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "hillcrest-community-centre",
-    "start": "13:00",
-    "end": "14:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "13:00",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "albion-pool-and-health-club",
-    "start": "13:15",
-    "end": "15:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "13:15",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "annette-community-recreation-centre",
-    "start": "13:30",
-    "end": "14:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "antibes-community-centre",
-    "start": "13:30",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "lester-b-pearson-collegiate-institute",
-    "start": "13:30",
-    "end": "15:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1255"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "13:30",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": true,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "earl-beatty-community-centre",
-    "start": "13:45",
-    "end": "15:10",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "13:45",
-    "end": "14:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "norseman-community-school-and-pool",
-    "start": "13:45",
-    "end": "15:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "13:45",
-    "end": "14:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "main-square-community-recreation-centre",
-    "start": "14:00",
-    "end": "16:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "14:00",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "trinity-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "memorial-pool-and-health-club",
-    "start": "14:05",
-    "end": "14:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:15",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "14:15",
-    "end": "17:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "swansea-community-recreation-centre",
-    "start": "14:15",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "14:30",
-    "end": "18:25",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "alderwood-pool",
-    "start": "14:30",
-    "end": "15:55",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "annette-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "antibes-community-centre",
-    "start": "14:30",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "cummer-park-community-centre",
-    "start": "14:30",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "jimmie-simpson-recreation-centre",
-    "start": "14:30",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "the-elms-community-school-and-pool",
-    "start": "14:30",
-    "end": "15:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "east-york-community-recreation-centre",
-    "start": "15:00",
-    "end": "16:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "gus-ryder-pool-and-health-club",
-    "start": "15:00",
-    "end": "16:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "hillcrest-community-centre",
-    "start": "15:00",
-    "end": "16:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "15:00",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "memorial-pool-and-health-club",
-    "start": "15:05",
-    "end": "15:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "wexford-collegiate-institute",
-    "start": "15:15",
-    "end": "17:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "15:30",
-    "end": "19:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "15:45",
-    "end": "17:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "north-toronto-memorial-community-centre",
-    "start": "15:45",
-    "end": "17:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "swansea-community-recreation-centre",
-    "start": "16:00",
-    "end": "17:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "wellesley-community-centre",
-    "start": "16:00",
-    "end": "17:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "dennis-r-timbrell-resource-centre",
-    "start": "16:15",
-    "end": "17:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "16:15",
-    "end": "17:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "york-recreation-centre",
-    "start": "16:30",
-    "end": "17:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "birchmount-community-centre",
-    "start": "18:30",
-    "end": "19:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "19:00",
-    "end": "21:00",
-    "type": "Leisure Swim",
-    "womenOnly": true,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-12",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "19:15",
-    "end": "20:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "cummer-park-community-centre",
-    "start": "07:00",
-    "end": "08:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "07:30",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "rouge-valley-community-recreation-centre",
-    "start": "08:00",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "main-square-community-recreation-centre",
-    "start": "09:00",
-    "end": "11:15",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "harrison-pool",
-    "start": "11:00",
-    "end": "11:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "pam-mcconnell-aquatic-centre",
-    "start": "11:00",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "wellesley-community-centre",
     "start": "11:15",
     "end": "15:00",
@@ -19296,18 +15232,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-13",
-    "venue": "east-york-community-recreation-centre",
-    "start": "11:30",
-    "end": "13:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "main-square-community-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -19318,7 +15243,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "albion-pool-and-health-club",
     "start": "12:00",
     "end": "13:00",
@@ -19329,7 +15254,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "alderwood-pool",
     "start": "12:00",
     "end": "13:00",
@@ -19340,7 +15265,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "12:45",
@@ -19351,7 +15276,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "harrison-pool",
     "start": "12:00",
     "end": "16:00",
@@ -19362,7 +15287,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "12:00",
     "end": "14:15",
@@ -19373,18 +15298,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-13",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:15",
-    "end": "13:55",
+    "date": "2026-12-27",
+    "venue": "york-recreation-centre",
+    "start": "12:00",
+    "end": "13:30",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:15",
+    "end": "14:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-27",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "13:25",
@@ -19395,7 +15331,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "12:30",
     "end": "14:00",
@@ -19406,18 +15342,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "trinity-community-recreation-centre",
     "start": "12:30",
-    "end": "13:45",
-    "type": "Lane Swim",
+    "end": "15:30",
+    "type": "Leisure Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
+    "free": true,
+    "fee": "",
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "annette-community-recreation-centre",
     "start": "12:45",
     "end": "13:45",
@@ -19428,18 +15364,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-13",
-    "venue": "earl-beatty-community-centre",
-    "start": "12:45",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "the-elms-community-school-and-pool",
     "start": "12:45",
     "end": "14:15",
@@ -19450,7 +15375,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "13:00",
     "end": "16:00",
@@ -19461,7 +15386,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "agincourt-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
@@ -19472,7 +15397,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "14:45",
@@ -19483,7 +15408,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "13:15",
     "end": "16:00",
@@ -19494,7 +15419,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "13:15",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-27",
     "venue": "norseman-community-school-and-pool",
     "start": "13:15",
     "end": "14:10",
@@ -19505,7 +15441,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:15",
@@ -19516,18 +15452,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-13",
-    "venue": "lester-b-pearson-collegiate-institute",
-    "start": "13:30",
-    "end": "15:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1255"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "matty-eckler-recreation-centre",
     "start": "13:30",
     "end": "15:30",
@@ -19538,7 +15463,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "13:30",
     "end": "17:00",
@@ -19549,7 +15474,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "east-york-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -19560,7 +15485,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:45",
     "end": "14:45",
@@ -19571,7 +15496,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "main-square-community-recreation-centre",
     "start": "13:45",
     "end": "15:30",
@@ -19582,18 +15507,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-13",
-    "venue": "wallace-emerson-community-recreation-centre",
+    "date": "2026-12-27",
+    "venue": "york-recreation-centre",
     "start": "13:45",
-    "end": "14:45",
-    "type": "Lane Swim",
+    "end": "15:00",
+    "type": "Leisure Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "annette-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -19604,18 +15529,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-13",
-    "venue": "birchmount-community-centre",
-    "start": "14:00",
-    "end": "17:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:00",
     "end": "15:30",
@@ -19626,7 +15540,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "14:00",
     "end": "17:30",
@@ -19637,29 +15551,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-13",
-    "venue": "trinity-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "wexford-collegiate-institute",
-    "start": "14:00",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1387"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "memorial-pool-and-health-club",
     "start": "14:05",
     "end": "14:55",
@@ -19670,40 +15562,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-13",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-27",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "14:15",
-    "end": "15:30",
+    "end": "15:15",
     "type": "Leisure Swim",
     "womenOnly": false,
     "free": true,
     "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-13",
-    "venue": "earl-beatty-community-centre",
-    "start": "14:15",
-    "end": "15:45",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "14:15",
-    "end": "15:40",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "scadding-court-community-centre",
     "start": "14:15",
     "end": "17:00",
@@ -19714,7 +15584,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "14:15",
     "end": "15:30",
@@ -19725,18 +15595,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-13",
-    "venue": "swansea-community-recreation-centre",
+    "date": "2026-12-27",
+    "venue": "wallace-emerson-community-recreation-centre",
     "start": "14:15",
     "end": "15:45",
-    "type": "Leisure Swim",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:30",
     "end": "18:25",
@@ -19747,7 +15617,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "alderwood-pool",
     "start": "14:30",
     "end": "15:55",
@@ -19758,7 +15628,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "antibes-community-centre",
     "start": "14:30",
     "end": "15:30",
@@ -19769,7 +15639,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "14:30",
     "end": "17:30",
@@ -19780,18 +15650,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-13",
-    "venue": "cummer-park-community-centre",
-    "start": "14:30",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:30",
     "end": "15:30",
@@ -19802,7 +15661,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "norseman-community-school-and-pool",
     "start": "14:30",
     "end": "16:25",
@@ -19813,7 +15672,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "the-elms-community-school-and-pool",
     "start": "14:30",
     "end": "15:25",
@@ -19824,7 +15683,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "albion-pool-and-health-club",
     "start": "15:00",
     "end": "16:00",
@@ -19835,18 +15694,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-13",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "15:00",
-    "end": "16:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "memorial-pool-and-health-club",
     "start": "15:05",
     "end": "15:55",
@@ -19857,7 +15705,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "15:15",
+    "end": "16:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-27",
     "venue": "wellesley-community-centre",
     "start": "15:15",
     "end": "16:30",
@@ -19868,29 +15727,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-13",
-    "venue": "earl-beatty-community-centre",
-    "start": "15:45",
-    "end": "16:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=36"
-  },
-  {
-    "date": "2026-12-13",
-    "venue": "leaside-gardens-indoor-pool",
-    "start": "15:45",
-    "end": "17:30",
+    "date": "2026-12-27",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
+    "start": "15:30",
+    "end": "16:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=542"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
+    "venue": "york-recreation-centre",
+    "start": "15:30",
+    "end": "16:30",
+    "type": "Leisure Swim",
+    "womenOnly": true,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
+  },
+  {
+    "date": "2026-12-27",
     "venue": "matty-eckler-recreation-centre",
     "start": "15:45",
     "end": "17:15",
@@ -19901,7 +15760,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "north-toronto-memorial-community-centre",
     "start": "15:45",
     "end": "17:15",
@@ -19912,7 +15771,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
+    "venue": "trinity-community-recreation-centre",
+    "start": "15:45",
+    "end": "18:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-27",
     "venue": "east-york-community-recreation-centre",
     "start": "16:00",
     "end": "17:15",
@@ -19923,18 +15793,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-13",
-    "venue": "swansea-community-recreation-centre",
-    "start": "16:00",
-    "end": "17:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "16:15",
     "end": "17:15",
@@ -19945,7 +15804,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:30",
+    "end": "18:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-27",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "17:00",
     "end": "20:00",
@@ -19956,7 +15826,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "wellesley-community-centre",
     "start": "17:00",
     "end": "18:15",
@@ -19967,18 +15837,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-13",
-    "venue": "birchmount-community-centre",
-    "start": "18:30",
+    "date": "2026-12-27",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "17:45",
     "end": "19:45",
     "type": "Lane Swim",
     "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "venue": "wellesley-community-centre",
     "start": "18:30",
     "end": "19:30",
@@ -19989,7 +15859,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:40",
@@ -20000,7 +15870,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -20011,7 +15881,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -20022,7 +15892,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -20033,7 +15903,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -20044,18 +15914,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-14",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -20066,18 +15925,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-14",
-    "venue": "cummer-park-community-centre",
+    "date": "2026-12-28",
+    "venue": "centennial-recreation-centre-scarborough",
     "start": "07:00",
-    "end": "10:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
+    "start": "07:00",
+    "end": "09:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -20088,7 +15958,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "09:15",
@@ -20099,7 +15969,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "07:00",
     "end": "08:25",
@@ -20110,7 +15980,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:30",
@@ -20121,7 +15991,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "07:00",
     "end": "08:30",
@@ -20132,7 +16002,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "07:00",
+    "end": "09:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -20143,7 +16024,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "08:15",
@@ -20154,18 +16046,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-14",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-28",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:15",
@@ -20176,7 +16068,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "07:30",
     "end": "09:30",
@@ -20187,18 +16079,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-14",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-28",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "07:30",
-    "end": "08:55",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "norseman-community-school-and-pool",
     "start": "07:30",
     "end": "08:25",
@@ -20209,7 +16101,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "alderwood-pool",
     "start": "08:00",
     "end": "09:00",
@@ -20220,7 +16112,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "09:00",
@@ -20231,7 +16123,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "the-elms-community-school-and-pool",
     "start": "08:00",
     "end": "11:30",
@@ -20242,7 +16134,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
     "end": "09:30",
@@ -20253,18 +16145,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-14",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "08:00",
-    "end": "09:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -20275,7 +16156,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -20286,18 +16167,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
-    "venue": "york-recreation-centre",
-    "start": "08:30",
-    "end": "09:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:45",
     "end": "09:45",
@@ -20308,7 +16178,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:45",
     "end": "10:30",
@@ -20319,7 +16189,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "albion-pool-and-health-club",
     "start": "09:00",
     "end": "10:00",
@@ -20330,18 +16200,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-14",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "09:00",
     "end": "10:00",
@@ -20352,7 +16211,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "norseman-community-school-and-pool",
     "start": "09:00",
     "end": "10:00",
@@ -20363,7 +16222,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -20374,7 +16233,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "etobicoke-olympium",
     "start": "09:15",
     "end": "10:15",
@@ -20385,7 +16244,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "09:15",
     "end": "10:30",
@@ -20396,7 +16255,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
+    "start": "09:30",
+    "end": "10:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -20407,7 +16277,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -20418,7 +16288,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -20429,7 +16299,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -20440,7 +16310,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "trinity-community-recreation-centre",
     "start": "09:30",
     "end": "10:30",
@@ -20451,7 +16321,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -20462,7 +16332,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "dennis-r-timbrell-resource-centre",
+    "start": "09:45",
+    "end": "11:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "09:45",
     "end": "10:45",
@@ -20473,18 +16354,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-14",
-    "venue": "york-recreation-centre",
-    "start": "09:45",
-    "end": "10:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -20495,7 +16365,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -20506,7 +16376,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:00",
     "end": "11:00",
@@ -20517,7 +16387,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "albion-pool-and-health-club",
     "start": "10:15",
     "end": "11:15",
@@ -20528,7 +16398,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -20539,29 +16409,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-14",
-    "venue": "cummer-park-community-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-14",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "10:15",
-    "end": "11:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "10:15",
     "end": "11:15",
@@ -20572,7 +16420,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "norseman-community-school-and-pool",
     "start": "10:15",
     "end": "11:15",
@@ -20583,7 +16431,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "10:30",
     "end": "11:45",
@@ -20594,7 +16442,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "10:45",
     "end": "11:40",
@@ -20605,7 +16453,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -20616,7 +16464,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -20627,7 +16475,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "trinity-community-recreation-centre",
     "start": "10:45",
     "end": "11:45",
@@ -20638,7 +16486,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "10:45",
+    "end": "12:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "14:15",
@@ -20649,7 +16508,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "11:00",
     "end": "12:00",
@@ -20660,7 +16519,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "12:00",
@@ -20671,7 +16530,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -20682,7 +16541,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "11:15",
     "end": "15:15",
@@ -20693,7 +16552,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "11:15",
+    "end": "12:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "north-toronto-memorial-community-centre",
     "start": "11:15",
     "end": "14:00",
@@ -20704,7 +16574,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -20715,7 +16585,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "alderwood-pool",
     "start": "11:30",
     "end": "13:25",
@@ -20726,7 +16596,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "13:15",
@@ -20737,7 +16607,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -20748,7 +16618,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
+    "start": "11:30",
+    "end": "13:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "etobicoke-olympium",
     "start": "11:30",
     "end": "13:55",
@@ -20759,18 +16640,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-14",
-    "venue": "swansea-community-recreation-centre",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "york-recreation-centre",
     "start": "11:30",
     "end": "12:45",
@@ -20781,18 +16651,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-14",
-    "venue": "cummer-park-community-centre",
+    "date": "2026-12-28",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "11:45",
-    "end": "13:00",
+    "end": "12:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -20803,7 +16673,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -20814,7 +16684,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:45",
     "end": "13:15",
@@ -20825,7 +16695,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "11:50",
     "end": "13:45",
@@ -20836,7 +16706,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -20847,29 +16717,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-14",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "12:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-14",
-    "venue": "etobicoke-olympium",
-    "start": "12:00",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "12:00",
     "end": "13:00",
@@ -20880,7 +16728,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "trinity-community-recreation-centre",
     "start": "12:00",
     "end": "15:45",
@@ -20891,7 +16739,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:15",
     "end": "14:15",
@@ -20902,7 +16750,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "14:15",
@@ -20913,7 +16761,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:30",
     "end": "14:00",
@@ -20924,7 +16772,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "12:30",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "the-elms-community-school-and-pool",
     "start": "12:30",
     "end": "13:25",
@@ -20935,7 +16794,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -20946,7 +16805,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "centennial-recreation-centre-scarborough",
+    "start": "12:45",
+    "end": "14:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -20957,7 +16827,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "albion-pool-and-health-club",
     "start": "13:00",
     "end": "13:45",
@@ -20968,18 +16838,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-14",
-    "venue": "birchmount-community-centre",
-    "start": "13:00",
-    "end": "14:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "13:00",
     "end": "14:00",
@@ -20990,18 +16849,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-14",
-    "venue": "cummer-park-community-centre",
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
     "start": "13:15",
     "end": "14:15",
     "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "13:15",
     "end": "15:15",
@@ -21012,7 +16871,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "antibes-community-centre",
     "start": "13:30",
     "end": "14:30",
@@ -21023,7 +16882,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -21034,7 +16893,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "13:50",
     "end": "14:30",
@@ -21045,7 +16904,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -21056,18 +16915,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-14",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-28",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "14:00",
     "end": "15:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "14:00",
     "end": "15:00",
@@ -21078,7 +16937,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "north-toronto-memorial-community-centre",
     "start": "14:15",
     "end": "15:15",
@@ -21089,7 +16948,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "14:15",
     "end": "15:15",
@@ -21100,7 +16959,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "14:30",
     "end": "15:30",
@@ -21111,7 +16970,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
+    "start": "14:30",
+    "end": "15:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "16:00",
@@ -21122,7 +16992,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "15:15",
     "end": "16:10",
@@ -21133,18 +17003,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-14",
-    "venue": "birchmount-community-centre",
-    "start": "16:00",
-    "end": "17:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
@@ -21155,7 +17014,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "16:00",
     "end": "18:30",
@@ -21166,7 +17036,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
@@ -21177,7 +17047,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "16:15",
     "end": "17:10",
@@ -21188,7 +17058,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "19:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "scadding-court-community-centre",
     "start": "16:30",
     "end": "19:15",
@@ -21199,7 +17091,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "antibes-community-centre",
     "start": "17:00",
     "end": "21:00",
@@ -21210,7 +17102,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "17:00",
     "end": "18:30",
@@ -21221,18 +17113,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
-    "venue": "wellesley-community-centre",
+    "date": "2026-12-28",
+    "venue": "wallace-emerson-community-recreation-centre",
     "start": "17:00",
-    "end": "19:15",
-    "type": "Leisure Swim",
+    "end": "18:15",
+    "type": "Lane Swim",
     "womenOnly": false,
-    "free": true,
-    "fee": "",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "17:15",
     "end": "18:15",
@@ -21243,7 +17135,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "17:15",
     "end": "20:15",
@@ -21254,7 +17146,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "norseman-community-school-and-pool",
     "start": "17:30",
     "end": "18:15",
@@ -21265,7 +17157,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "north-toronto-memorial-community-centre",
     "start": "18:15",
     "end": "19:15",
@@ -21276,7 +17168,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "joseph-j-piccininni-community-recreation-centre",
+    "start": "18:30",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
+  },
+  {
+    "date": "2026-12-28",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -21287,7 +17201,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "18:30",
+    "end": "19:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "18:45",
     "end": "19:45",
@@ -21298,18 +17223,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
-    "venue": "hillcrest-community-centre",
-    "start": "19:00",
-    "end": "20:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=48"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "19:00",
     "end": "20:00",
@@ -21320,7 +17234,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "annette-community-recreation-centre",
     "start": "19:05",
     "end": "20:00",
@@ -21331,18 +17245,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-14",
-    "venue": "trinity-community-recreation-centre",
-    "start": "19:15",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "scadding-court-community-centre",
     "start": "19:30",
     "end": "21:00",
@@ -21353,7 +17256,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "19:30",
     "end": "20:55",
@@ -21364,18 +17267,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-14",
-    "venue": "swansea-community-recreation-centre",
-    "start": "19:30",
-    "end": "20:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "wellesley-community-centre",
     "start": "19:30",
     "end": "20:45",
@@ -21386,7 +17278,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "york-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -21397,7 +17289,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "19:45",
     "end": "20:45",
@@ -21408,7 +17300,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "east-york-community-recreation-centre",
+    "start": "19:45",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -21419,7 +17322,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "agincourt-community-recreation-centre",
     "start": "20:00",
     "end": "21:30",
@@ -21430,7 +17333,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
+    "start": "20:00",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
+  },
+  {
+    "date": "2026-12-28",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -21441,7 +17355,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "main-square-community-recreation-centre",
     "start": "20:00",
     "end": "21:30",
@@ -21452,7 +17366,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -21463,7 +17377,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "annette-community-recreation-centre",
     "start": "20:05",
     "end": "20:45",
@@ -21474,18 +17388,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-14",
-    "venue": "cummer-park-community-centre",
-    "start": "20:15",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "20:15",
     "end": "21:10",
@@ -21496,7 +17399,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "20:15",
     "end": "21:15",
@@ -21507,7 +17410,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "albion-pool-and-health-club",
     "start": "20:30",
     "end": "22:00",
@@ -21518,51 +17421,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-14",
-    "venue": "joseph-j-piccininni-community-recreation-centre",
-    "start": "20:30",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
-  },
-  {
-    "date": "2026-12-14",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-14",
-    "venue": "birchmount-community-centre",
-    "start": "20:45",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-14",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -21573,7 +17432,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -21584,7 +17443,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-28",
     "venue": "memorial-pool-and-health-club",
     "start": "21:30",
     "end": "22:25",
@@ -21595,7 +17454,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "alderwood-pool",
     "start": "06:00",
     "end": "07:00",
@@ -21606,7 +17465,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "etobicoke-olympium",
     "start": "06:00",
     "end": "07:45",
@@ -21617,7 +17476,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "06:30",
     "end": "07:55",
@@ -21628,7 +17487,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "06:30",
     "end": "08:45",
@@ -21639,18 +17498,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
-    "venue": "agincourt-community-recreation-centre",
-    "start": "07:00",
-    "end": "08:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "albion-pool-and-health-club",
     "start": "07:00",
     "end": "08:30",
@@ -21661,18 +17509,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-15",
-    "venue": "cummer-park-community-centre",
+    "date": "2026-12-29",
+    "venue": "centennial-recreation-centre-scarborough",
     "start": "07:00",
-    "end": "08:30",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
+  },
+  {
+    "date": "2026-12-29",
+    "venue": "east-york-community-recreation-centre",
+    "start": "07:00",
+    "end": "09:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "07:00",
     "end": "08:15",
@@ -21683,7 +17542,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "north-toronto-memorial-community-centre",
     "start": "07:00",
     "end": "08:15",
@@ -21694,10 +17553,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "07:00",
-    "end": "08:45",
+    "end": "08:15",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -21705,7 +17564,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wellesley-community-centre",
     "start": "07:00",
     "end": "09:15",
@@ -21716,7 +17575,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "agincourt-community-recreation-centre",
+    "start": "07:05",
+    "end": "08:55",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "york-recreation-centre",
     "start": "07:10",
     "end": "09:30",
@@ -21727,18 +17597,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-15",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-29",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "07:15",
     "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "norseman-community-school-and-pool",
     "start": "07:15",
     "end": "08:10",
@@ -21749,7 +17619,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "07:15",
     "end": "08:45",
@@ -21760,18 +17630,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-15",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-29",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "07:30",
-    "end": "08:55",
+    "end": "08:45",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "07:30",
     "end": "09:30",
@@ -21782,7 +17652,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "etobicoke-olympium",
     "start": "08:00",
     "end": "08:55",
@@ -21793,7 +17663,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "memorial-pool-and-health-club",
     "start": "08:00",
     "end": "09:00",
@@ -21804,7 +17674,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "08:00",
     "end": "09:15",
@@ -21815,7 +17685,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "08:00",
     "end": "09:00",
@@ -21826,7 +17696,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "trinity-community-recreation-centre",
     "start": "08:00",
     "end": "09:30",
@@ -21837,7 +17707,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "08:15",
     "end": "09:15",
@@ -21848,7 +17718,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "north-toronto-memorial-community-centre",
     "start": "08:15",
     "end": "09:15",
@@ -21859,7 +17729,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "08:30",
     "end": "09:30",
@@ -21870,29 +17740,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-15",
-    "venue": "cummer-park-community-centre",
-    "start": "08:45",
-    "end": "09:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-15",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-29",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "09:00",
     "end": "10:00",
     "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "agincourt-community-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -21903,7 +17762,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "matty-eckler-recreation-centre",
     "start": "09:15",
     "end": "10:15",
@@ -21914,7 +17773,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "memorial-pool-and-health-club",
     "start": "09:15",
     "end": "10:15",
@@ -21925,7 +17784,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "09:15",
     "end": "10:15",
@@ -21936,7 +17795,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "09:30",
     "end": "10:30",
@@ -21947,7 +17806,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "north-toronto-memorial-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -21958,7 +17817,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wellesley-community-centre",
     "start": "09:30",
     "end": "10:30",
@@ -21969,7 +17828,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "antibes-community-centre",
     "start": "10:00",
     "end": "11:30",
@@ -21980,18 +17839,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-15",
-    "venue": "cummer-park-community-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "etobicoke-olympium",
     "start": "10:00",
     "end": "13:00",
@@ -22002,7 +17850,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "harrison-pool",
     "start": "10:00",
     "end": "17:45",
@@ -22013,18 +17861,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=45"
   },
   {
-    "date": "2026-12-15",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "10:00",
-    "end": "11:00",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "10:15",
     "end": "11:15",
@@ -22035,7 +17872,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "10:30",
     "end": "11:30",
@@ -22046,7 +17883,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "10:30",
     "end": "13:00",
@@ -22057,7 +17894,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "matty-eckler-recreation-centre",
     "start": "10:30",
     "end": "11:30",
@@ -22068,7 +17905,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "10:30",
     "end": "11:30",
@@ -22079,7 +17916,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "10:45",
     "end": "11:45",
@@ -22090,7 +17927,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "north-toronto-memorial-community-centre",
     "start": "10:45",
     "end": "11:45",
@@ -22101,7 +17938,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wellesley-community-centre",
     "start": "10:45",
     "end": "14:00",
@@ -22112,7 +17949,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "11:00",
     "end": "15:00",
@@ -22123,7 +17960,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "11:00",
     "end": "12:00",
@@ -22134,7 +17971,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "st-lawrence-community-recreation-centre",
     "start": "11:15",
     "end": "13:45",
@@ -22145,7 +17982,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "albion-pool-and-health-club",
     "start": "11:30",
     "end": "13:00",
@@ -22156,7 +17993,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "antibes-community-centre",
     "start": "11:30",
     "end": "14:00",
@@ -22167,7 +18004,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "centennial-recreation-centre-scarborough",
     "start": "11:30",
     "end": "12:30",
@@ -22178,18 +18015,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=537"
   },
   {
-    "date": "2026-12-15",
-    "venue": "cummer-park-community-centre",
-    "start": "11:45",
+    "date": "2026-12-29",
+    "venue": "east-york-community-recreation-centre",
+    "start": "11:30",
     "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "11:45",
     "end": "13:45",
@@ -22200,7 +18037,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "norseman-community-school-and-pool",
     "start": "11:45",
     "end": "13:10",
@@ -22211,7 +18048,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "trinity-community-recreation-centre",
     "start": "11:45",
     "end": "15:45",
@@ -22222,7 +18059,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "annette-community-recreation-centre",
     "start": "12:00",
     "end": "13:30",
@@ -22233,29 +18070,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-15",
-    "venue": "douglas-snow-aquatic-centre",
+    "date": "2026-12-29",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "12:00",
-    "end": "13:55",
+    "end": "13:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-15",
-    "venue": "etobicoke-olympium",
-    "start": "12:00",
-    "end": "13:25",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "12:00",
     "end": "13:10",
@@ -22266,7 +18092,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "north-toronto-memorial-community-centre",
     "start": "12:00",
     "end": "14:30",
@@ -22277,7 +18103,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "12:00",
+    "end": "15:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "york-recreation-centre",
     "start": "12:00",
     "end": "13:25",
@@ -22288,7 +18125,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "12:15",
     "end": "15:15",
@@ -22299,7 +18136,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "memorial-pool-and-health-club",
     "start": "12:15",
     "end": "13:15",
@@ -22310,18 +18147,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-15",
-    "venue": "rouge-valley-community-recreation-centre",
+    "date": "2026-12-29",
+    "venue": "mary-mccormick-recreation-centre",
     "start": "12:30",
-    "end": "14:00",
+    "end": "15:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "12:30",
     "end": "13:25",
@@ -22332,7 +18169,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "agincourt-community-recreation-centre",
     "start": "12:45",
     "end": "14:00",
@@ -22343,7 +18180,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "dennis-r-timbrell-resource-centre",
     "start": "12:45",
     "end": "15:30",
@@ -22354,7 +18191,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1056"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "matty-eckler-recreation-centre",
     "start": "12:45",
     "end": "14:45",
@@ -22365,18 +18202,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-15",
-    "venue": "birchmount-community-centre",
+    "date": "2026-12-29",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "13:00",
-    "end": "15:00",
+    "end": "14:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "albion-pool-and-health-club",
     "start": "13:15",
     "end": "14:15",
@@ -22387,7 +18224,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=893"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "memorial-pool-and-health-club",
     "start": "13:15",
     "end": "15:45",
@@ -22398,7 +18235,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "rouge-valley-community-recreation-centre",
+    "start": "13:15",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "gus-ryder-pool-and-health-club",
     "start": "13:30",
     "end": "14:30",
@@ -22409,7 +18257,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=896"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "norseman-community-school-and-pool",
     "start": "13:30",
     "end": "14:30",
@@ -22420,7 +18268,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "york-recreation-centre",
     "start": "13:30",
     "end": "14:45",
@@ -22431,7 +18279,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "annette-community-recreation-centre",
     "start": "13:45",
     "end": "14:45",
@@ -22442,7 +18290,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "agincourt-community-recreation-centre",
     "start": "14:00",
     "end": "14:55",
@@ -22453,21 +18301,10 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-15",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "14:00",
-    "end": "14:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "rouge-valley-community-recreation-centre",
-    "start": "14:00",
-    "end": "15:15",
+    "start": "14:45",
+    "end": "16:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -22475,18 +18312,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-15",
-    "venue": "wallace-emerson-community-recreation-centre",
-    "start": "14:30",
-    "end": "15:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "annette-community-recreation-centre",
     "start": "15:00",
     "end": "15:45",
@@ -22497,7 +18323,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "jimmie-simpson-recreation-centre",
     "start": "16:00",
     "end": "18:30",
@@ -22508,7 +18334,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=58"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "16:00",
     "end": "17:00",
@@ -22519,7 +18345,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "16:00",
+    "end": "18:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "pam-mcconnell-aquatic-centre",
     "start": "16:00",
     "end": "20:30",
@@ -22530,7 +18367,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2012"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "trinity-community-recreation-centre",
+    "start": "16:15",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
+  },
+  {
+    "date": "2026-12-29",
+    "venue": "east-york-community-recreation-centre",
+    "start": "16:30",
+    "end": "18:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "16:30",
     "end": "17:45",
@@ -22541,7 +18400,29 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "scadding-court-community-centre",
+    "start": "16:30",
+    "end": "19:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
+  },
+  {
+    "date": "2026-12-29",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "17:00",
+    "end": "18:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "wellesley-community-centre",
     "start": "17:00",
     "end": "18:45",
@@ -22552,7 +18433,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "17:15",
     "end": "18:00",
@@ -22563,7 +18444,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "norseman-community-school-and-pool",
     "start": "17:30",
     "end": "18:15",
@@ -22574,7 +18455,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "antibes-community-centre",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "18:00",
     "end": "19:00",
@@ -22585,7 +18477,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "18:00",
     "end": "21:00",
@@ -22596,7 +18488,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3858"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "annette-community-recreation-centre",
     "start": "18:30",
     "end": "19:15",
@@ -22607,7 +18499,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "mary-mccormick-recreation-centre",
+    "start": "18:30",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=100"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "norseman-community-school-and-pool",
     "start": "18:30",
     "end": "20:40",
@@ -22618,7 +18521,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=797"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "wallace-emerson-community-recreation-centre",
+    "start": "18:30",
+    "end": "19:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": true,
+    "fee": "",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
     "start": "18:45",
     "end": "19:45",
@@ -22629,7 +18543,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "19:00",
     "end": "20:00",
@@ -22640,7 +18554,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "memorial-pool-and-health-club",
     "start": "19:00",
     "end": "19:45",
@@ -22651,7 +18565,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=891"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "19:00",
     "end": "20:00",
@@ -22662,7 +18576,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wellesley-community-centre",
     "start": "19:00",
     "end": "20:00",
@@ -22673,7 +18587,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "east-york-community-recreation-centre",
+    "start": "19:15",
+    "end": "20:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "19:15",
     "end": "20:15",
@@ -22684,7 +18609,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "agincourt-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -22695,7 +18620,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=523"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "annette-community-recreation-centre",
     "start": "19:30",
     "end": "20:30",
@@ -22706,7 +18631,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=17"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "antibes-community-centre",
     "start": "19:45",
     "end": "21:00",
@@ -22717,18 +18642,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=42"
   },
   {
-    "date": "2026-12-15",
-    "venue": "birchmount-community-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "matty-eckler-recreation-centre",
     "start": "19:45",
     "end": "20:45",
@@ -22739,18 +18653,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=234"
   },
   {
-    "date": "2026-12-15",
-    "venue": "trinity-community-recreation-centre",
-    "start": "19:45",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=287"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "alderwood-pool",
     "start": "20:00",
     "end": "21:25",
@@ -22761,7 +18664,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=897"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
+    "venue": "ethennonnhawahstihnen-community-recreation-centre-and-library",
+    "start": "20:00",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "Regular drop-in fee",
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3775"
+  },
+  {
+    "date": "2026-12-29",
     "venue": "north-toronto-memorial-community-centre",
     "start": "20:00",
     "end": "21:30",
@@ -22772,18 +18686,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189"
   },
   {
-    "date": "2026-12-15",
-    "venue": "st-lawrence-community-recreation-centre",
-    "start": "20:00",
-    "end": "20:55",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=272"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "20:00",
     "end": "20:55",
@@ -22794,7 +18697,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wallace-emerson-community-recreation-centre",
     "start": "20:00",
     "end": "21:00",
@@ -22805,7 +18708,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=294"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "wellesley-community-centre",
     "start": "20:00",
     "end": "21:00",
@@ -22816,18 +18719,18 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=451"
   },
   {
-    "date": "2026-12-15",
-    "venue": "cummer-park-community-centre",
+    "date": "2026-12-29",
+    "venue": "east-york-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
     "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=499"
+    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=329"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "main-square-community-recreation-centre",
     "start": "20:15",
     "end": "21:30",
@@ -22838,7 +18741,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=85"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "scadding-court-community-centre",
     "start": "20:15",
     "end": "21:00",
@@ -22849,7 +18752,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1098"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "joseph-j-piccininni-community-recreation-centre",
     "start": "20:30",
     "end": "21:30",
@@ -22860,29 +18763,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=509"
   },
   {
-    "date": "2026-12-15",
-    "venue": "swansea-community-recreation-centre",
-    "start": "20:35",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=282"
-  },
-  {
-    "date": "2026-12-15",
-    "venue": "douglas-snow-aquatic-centre",
-    "start": "20:45",
-    "end": "22:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=567"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "york-recreation-centre",
     "start": "20:45",
     "end": "21:30",
@@ -22893,18 +18774,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501"
   },
   {
-    "date": "2026-12-15",
-    "venue": "birchmount-community-centre",
-    "start": "21:00",
-    "end": "21:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "Regular drop-in fee",
-    "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=507"
-  },
-  {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "etobicoke-olympium",
     "start": "21:00",
     "end": "21:55",
@@ -22915,7 +18785,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=892"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "the-elms-community-school-and-pool",
     "start": "21:00",
     "end": "21:55",
@@ -22926,7 +18796,7 @@ export const schedule: Array<{date: string; venue: VenueId; start: string; end: 
     "source": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=795"
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-29",
     "venue": "rouge-valley-community-recreation-centre",
     "start": "21:15",
     "end": "22:00",
