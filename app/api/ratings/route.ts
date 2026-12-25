@@ -1,8 +1,9 @@
 import { getD1 } from "../../../db";
 import { regionalVenues } from "../../regional-schedule-data";
 import { venues } from "../../schedule-data";
+import { ymcaVenues } from "../../ymca-schedule-data";
 
-const allowedVenueIds = new Set([...venues, ...regionalVenues].map((venue) => venue.id));
+const allowedVenueIds = new Set([...venues, ...regionalVenues, ...ymcaVenues].map((venue) => venue.id));
 const allowedTags = [
   "Quiet",
   "Comfortable water",
