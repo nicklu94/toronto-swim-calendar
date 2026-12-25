@@ -3,17 +3,19 @@
 import { useEffect, useMemo, useState } from "react";
 import { schedule, scheduleMetadata, venues } from "./schedule-data";
 import { regionalSchedule, regionalVenues } from "./regional-schedule-data";
+import { ymcaSchedule, ymcaVenues } from "./ymca-schedule-data";
 import { PoolRating } from "./pool-rating";
 import { buildDisplayWeek } from "./schedule-window";
 import { poolSettingForVenue, sessionContainsTime, type PoolSettingFilter } from "./schedule-filters";
 
-const allVenues = [...venues, ...regionalVenues];
+const allVenues = [...venues, ...regionalVenues, ...ymcaVenues];
 const allSchedule = [
   ...schedule.map((item) => ({ ...item, free: item.free ?? true, fee: item.fee ?? "", source: item.source || venues.find((venue) => venue.id === item.venue)?.source || "" })),
   ...regionalSchedule,
+  ...ymcaSchedule,
 ];
 const venueNames = new Map(allVenues.map((venue) => [venue.id, venue.name]));
-type CityFilter = "all" | "Toronto" | "Markham" | "Richmond Hill" | "Vaughan";
+type CityFilter = "all" | "Toronto" | "Markham" | "Richmond Hill" | "Vaughan" | "YMCA";
 const serviceAlerts = [
   {
     venue: "Toronto Pan Am Sports Centre",
@@ -24,7 +26,8 @@ const serviceAlerts = [
   },
 ] as const;
 
-function cityForVenue(venue: { district: string }): Exclude<CityFilter, "all"> {
+function cityForVenue(venue: { id: string; district: string }): Exclude<CityFilter, "all"> {
+  if (venue.id.startsWith("ymca-")) return "YMCA";
   if (venue.district === "Markham" || venue.district === "Richmond Hill" || venue.district === "Vaughan") {
     return venue.district;
   }
@@ -37,6 +40,7 @@ const cityOptions: Array<{ value: CityFilter; label: Record<"zh" | "en", string>
   { value: "Markham", label: { zh: "万锦市", en: "Markham" } },
   { value: "Richmond Hill", label: { zh: "列治文山市", en: "Richmond Hill" } },
   { value: "Vaughan", label: { zh: "旺市", en: "Vaughan" } },
+  { value: "YMCA", label: { zh: "YMCA", en: "YMCA" } },
 ];
 const collapsedVenueLimit = 12;
 const englishDayNames: Record<string, string> = {
@@ -109,7 +113,7 @@ const copy = {
     nextUpdate: "数据抓取于",
     releaseLabel: "最新更新",
     releaseDate: "2026 年 8 月 16 日",
-    releaseSummary: "已修正 Pleasantview Community Centre 的泳池类型，现在正确显示为露天泳池。",
+    releaseSummary: "测试新增 North York YMCA 和 Scarborough YMCA 日程。选择 YMCA 可查看需会员或入场券的场次。",
     dayFilter: "星期",
     allDays: "显示全部日期",
     poolSetting: "泳池类型",
@@ -181,7 +185,7 @@ const copy = {
     nextUpdate: "Data collected",
     releaseLabel: "Latest update",
     releaseDate: "August 16, 2026",
-    releaseSummary: "Corrected Pleasantview Community Centre so it is now shown as an outdoor pool.",
+    releaseSummary: "Preview: North York and Scarborough YMCA schedules. Select YMCA to view membership or day-pass sessions.",
     dayFilter: "Day",
     allDays: "Show all days",
     poolSetting: "Pool setting",
@@ -483,6 +487,7 @@ export default function Home() {
                 className={city === option.value ? "active" : ""}
                 onClick={() => {
                   setCity(option.value);
+                  if (option.value === "YMCA") setCost("all");
                   setSelected("all");
                 }}
               >
@@ -591,7 +596,7 @@ export default function Home() {
                       <strong>{item.start}<i>—</i>{item.end}</strong>
                       <div className="slot-labels">
                         <small>{item.free ? (item.type === "Aquafit" ? text.freeAquafit : item.type === "Lane Swim" ? text.freeLaneSwim : text.freeSwim) : item.type}</small>
-                        {!item.free && <span className="paid-badge">{text.paid} · {item.fee}</span>}
+                        {!item.free && <span className="paid-badge">{item.venue.startsWith("ymca-") ? (language === "zh" ? "需 YMCA 会员或入场券" : "YMCA membership or day pass") : `${text.paid} · ${item.fee}`}</span>}
                         {item.womenOnly && <span className="women-only-badge">{text.womenOnlyBadge}</span>}
                       </div>
                     </a>
