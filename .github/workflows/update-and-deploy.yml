@@ -69,7 +69,7 @@ jobs:
         shell: bash
         run: |
           for attempt in 1 2 3; do
-            if pnpm run update:schedule; then
+            if pnpm run update:toronto && pnpm run update:regional; then
               exit 0
             fi
             if [[ "$attempt" -lt 3 ]]; then
@@ -78,6 +78,21 @@ jobs:
             fi
           done
           exit 1
+
+      - name: Refresh YMCA schedules
+        if: steps.freshness.outputs.needs_refresh == 'true'
+        shell: bash
+        run: |
+          for attempt in 1 2 3; do
+            if pnpm run update:ymca; then
+              exit 0
+            fi
+            if [[ "$attempt" -lt 3 ]]; then
+              sleep $((attempt * 30))
+            fi
+          done
+          echo "::warning::YMCA refresh failed; retaining previously published YMCA dates."
+          test -s app/ymca-schedule-data.ts
 
       - name: Build
         if: steps.freshness.outputs.needs_refresh == 'true'
