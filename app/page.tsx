@@ -99,9 +99,9 @@ const copy = {
     calendar: "未来七天游泳日历",
     today: "今天",
     empty: "暂无开放时段",
-    freeSwim: "免费开放游泳",
-    freeLaneSwim: "免费 Lane Swim",
-    freeAquafit: "免费 Aquafit",
+    freeSwim: "免费休闲游泳",
+    freeLaneSwim: "免费泳道游泳",
+    freeAquafit: "免费水中健身",
     womenOnlyBadge: "仅限女性",
     sources: "地点与官方来源",
     sourceCount: (value: number) => `${value} 个地点 · 点击展开`,
@@ -623,8 +623,8 @@ export default function Home() {
                       <span className="slot-venue">{venue.shortName}</span>
                       <strong>{item.start}<i>—</i>{item.end}</strong>
                       <div className="slot-labels">
-                        <small>{item.free ? (item.type === "Aquafit" ? text.freeAquafit : item.type === "Lane Swim" ? text.freeLaneSwim : text.freeSwim) : item.type}</small>
-                        {!item.free && <span className="paid-badge">{item.venue.startsWith("ymca-") ? (language === "zh" ? "需 YMCA 会员或入场券" : "YMCA membership or day pass") : `${text.paid} · ${item.fee}`}</span>}
+                        <small>{item.free ? (item.type === "Aquafit" ? text.freeAquafit : item.type === "Lane Swim" ? text.freeLaneSwim : text.freeSwim) : (item.type === "Aquafit" ? text.aquafit : item.type === "Lane Swim" ? text.laneSwim : text.leisureSwim)}</small>
+                        {!item.free && <span className="paid-badge">{item.venue.startsWith("ymca-") ? (language === "zh" ? "需 YMCA 会员或入场券" : "YMCA membership or day pass") : `${text.paid} · ${language === "zh" ? (item.fee === "Regular drop-in fee" ? "常规单次费用" : item.fee === "Richmond Hill drop-in fee" ? "列治文山市单次费用" : item.fee === "No fee" ? "无费用" : item.fee) : item.fee}`}</span>}
                         {item.womenOnly && <span className="women-only-badge">{text.womenOnlyBadge}</span>}
                       </div>
                     </a>
