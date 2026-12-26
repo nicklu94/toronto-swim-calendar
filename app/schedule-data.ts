@@ -1,8 +1,8 @@
 export const scheduleMetadata = {
   "cacheStart": "2026-12-25",
   "cacheEnd": "2027-01-09",
-  "fetchedAt": "2026-12-26T03:22:47.750Z",
-  "updatedLabel": "12/25 22:22"
+  "fetchedAt": "2026-12-26T03:32:13.781Z",
+  "updatedLabel": "12/25 22:32"
 } as const;
 
 export const venues = [
