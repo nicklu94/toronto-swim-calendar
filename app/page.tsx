@@ -15,7 +15,9 @@ const allSchedule = [
   ...ymcaSchedule,
 ];
 const venueNames = new Map(allVenues.map((venue) => [venue.id, venue.name]));
-type CityFilter = "all" | "Toronto" | "Markham" | "Richmond Hill" | "Vaughan" | "YMCA";
+type CityFilter = "all" | "Toronto" | "Markham" | "Richmond Hill" | "Vaughan";
+type OperatorFilter = "all" | "city" | "ymca";
+type ActivityFilter = "Leisure Swim" | "Lane Swim" | "Aquafit" | "Women Only";
 const serviceAlerts = [
   {
     venue: "Toronto Pan Am Sports Centre",
@@ -27,7 +29,6 @@ const serviceAlerts = [
 ] as const;
 
 function cityForVenue(venue: { id: string; district: string }): Exclude<CityFilter, "all"> {
-  if (venue.id.startsWith("ymca-")) return "YMCA";
   if (venue.district === "Markham" || venue.district === "Richmond Hill" || venue.district === "Vaughan") {
     return venue.district;
   }
@@ -40,7 +41,6 @@ const cityOptions: Array<{ value: CityFilter; label: Record<"zh" | "en", string>
   { value: "Markham", label: { zh: "万锦市", en: "Markham" } },
   { value: "Richmond Hill", label: { zh: "列治文山市", en: "Richmond Hill" } },
   { value: "Vaughan", label: { zh: "旺市", en: "Vaughan" } },
-  { value: "YMCA", label: { zh: "YMCA", en: "YMCA" } },
 ];
 const collapsedVenueLimit = 12;
 const englishDayNames: Record<string, string> = {
@@ -218,7 +218,8 @@ export default function Home() {
   const displayDateIndex = useMemo(() => new Map(week.dateKeys.map((date, index) => [date, index])), [week]);
   const [language, setLanguage] = useState<"zh" | "en">("en");
   const [city, setCity] = useState<CityFilter>("all");
-  const [activity, setActivity] = useState<"all" | "Leisure Swim" | "Lane Swim" | "Aquafit" | "Women Only">("all");
+  const [activities, setActivities] = useState<ActivityFilter[]>([]);
+  const [operator, setOperator] = useState<OperatorFilter>("all");
   const [cost, setCost] = useState<"free" | "all">("free");
   const [selectedDays, setSelectedDays] = useState<string[]>([]);
   const [poolSetting, setPoolSetting] = useState<PoolSettingFilter>("all");
@@ -277,8 +278,9 @@ export default function Home() {
   const cityFilteredVenues = useMemo(
     () => allVenues
       .filter((venue) => city === "all" || cityForVenue(venue) === city)
+      .filter((venue) => operator === "all" || (operator === "ymca" ? venue.id.startsWith("ymca-") : !venue.id.startsWith("ymca-")))
       .filter((venue) => poolSetting === "all" || poolSettingForVenue(venue.id) === poolSetting),
-    [city, poolSetting]
+    [city, operator, poolSetting]
   );
 
   const filteredVenues = useMemo(() => {
@@ -306,7 +308,7 @@ export default function Home() {
 
   useEffect(() => {
     setVenueExpanded(false);
-  }, [city, origin, poolSetting, radiusKm]);
+  }, [city, operator, origin, poolSetting, radiusKm]);
 
   const visible = useMemo(
     () => [...allSchedule]
@@ -315,14 +317,14 @@ export default function Home() {
       .filter((item) => selected === "all" || item.venue === selected)
       .filter((item) => selectedDays.length === 0 || selectedDays.includes(item.date))
       .filter((item) => cost === "all" || item.free)
-      .filter((item) => activity === "all" || (activity === "Women Only" ? item.womenOnly : item.type === activity))
+      .filter((item) => activities.length === 0 || activities.some((activity) => activity === "Women Only" ? item.womenOnly : item.type === activity))
       .filter((item) => sessionContainsTime(item, selectedTime))
       .sort((a, b) =>
         (displayDateIndex.get(a.date) ?? 99) - (displayDateIndex.get(b.date) ?? 99) ||
         timeToMinutes(a.start) - timeToMinutes(b.start) ||
         (venueNames.get(a.venue) ?? "").localeCompare(venueNames.get(b.venue) ?? "", "en-CA")
       ),
-    [activity, cost, displayDateIndex, filteredVenueIds, selected, selectedDays, selectedTime]
+    [activities, cost, displayDateIndex, filteredVenueIds, selected, selectedDays, selectedTime]
   );
 
   const displayedDayIndices = useMemo(
@@ -336,7 +338,8 @@ export default function Home() {
   const count = visible.length;
   const activeFilterCount = [
     city !== "all",
-    activity !== "all",
+    activities.length > 0,
+    operator !== "all",
     cost !== "free",
     selectedDays.length > 0,
     poolSetting !== "all",
@@ -487,7 +490,6 @@ export default function Home() {
                 className={city === option.value ? "active" : ""}
                 onClick={() => {
                   setCity(option.value);
-                  if (option.value === "YMCA") setCost("all");
                   setSelected("all");
                 }}
               >
@@ -499,11 +501,37 @@ export default function Home() {
         <div className="activity-row">
           <span>{text.activityType}</span>
           <div className="activity-tabs" role="group" aria-label={text.activityType}>
-            <button className={activity === "all" ? "active" : ""} onClick={() => setActivity("all")}>{text.allActivities}</button>
-            <button className={activity === "Leisure Swim" ? "active" : ""} onClick={() => setActivity("Leisure Swim")}>{text.leisureSwim}</button>
-            <button className={activity === "Lane Swim" ? "active" : ""} onClick={() => setActivity("Lane Swim")}>{text.laneSwim}</button>
-            <button className={activity === "Aquafit" ? "active" : ""} onClick={() => setActivity("Aquafit")}>{text.aquafit}</button>
-            <button className={activity === "Women Only" ? "active" : ""} onClick={() => setActivity("Women Only")}>{text.womenOnly}</button>
+            <button className={activities.length === 0 ? "active" : ""} aria-pressed={activities.length === 0} onClick={() => setActivities([])}>{text.allActivities}</button>
+            {([
+              ["Leisure Swim", text.leisureSwim],
+              ["Lane Swim", text.laneSwim],
+              ["Aquafit", text.aquafit],
+              ["Women Only", text.womenOnly],
+            ] as const).map(([value, label]) => (
+              <button key={value} className={activities.includes(value) ? "active" : ""} aria-pressed={activities.includes(value)}
+                onClick={() => setActivities((current) => current.includes(value) ? current.filter((item) => item !== value) : [...current, value])}>
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="activity-row">
+          <span>{language === "en" ? "Operator" : "运营方"}</span>
+          <div className="activity-tabs" role="group" aria-label={language === "en" ? "Operator" : "运营方"}>
+            {([
+              ["all", language === "en" ? "All operators" : "全部运营方"],
+              ["city", language === "en" ? "City-operated" : "市营场馆"],
+              ["ymca", "YMCA"],
+            ] as const).map(([value, label]) => (
+              <button key={value} className={operator === value ? "active" : ""} aria-pressed={operator === value}
+                onClick={() => {
+                  setOperator(value);
+                  setSelected("all");
+                  if (value === "ymca") setCost("all");
+                }}>
+                {label}
+              </button>
+            ))}
           </div>
         </div>
         <div className="activity-row cost-row">
