@@ -1,6 +1,6 @@
 import type { RegionalEvent } from "./regional-schedule-data";
 
-export const ymcaUpdatedDate = "2026-12-28";
+export const ymcaUpdatedDate = "2026-12-30";
 export const ymcaVenues = [
   {
     "id": "ymca-north-york",
@@ -21,11 +21,31 @@ export const ymcaVenues = [
     "lng": -79.257,
     "color": "#bd343b",
     "source": "https://www.ymcagta.org/find-a-y/scarborough-ymca"
+  },
+  {
+    "id": "ymca-mcdonald-family",
+    "name": "McDonald Family YMCA",
+    "shortName": "McDonald Family YMCA",
+    "district": "Toronto and East York",
+    "lat": 43.6472,
+    "lng": -79.3996,
+    "color": "#bd343b",
+    "source": "https://www.ymcagta.org/find-a-y/McDonald-Family-YMCA-Centre"
+  },
+  {
+    "id": "ymca-west-end",
+    "name": "West End YMCA",
+    "shortName": "West End YMCA",
+    "district": "Toronto and East York",
+    "lat": 43.6534225,
+    "lng": -79.42593,
+    "color": "#bd343b",
+    "source": "https://www.ymcagta.org/find-a-y/west-end-ymca"
   }
 ];
 export const ymcaSchedule: RegionalEvent[] = [
   {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "venue": "ymca-north-york",
     "start": "06:00",
     "end": "06:50",
@@ -36,10 +56,21 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
   },
   {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-30",
     "venue": "ymca-scarborough",
     "start": "06:30",
-    "end": "07:00",
+    "end": "21:30",
     "type": "Leisure Swim",
     "womenOnly": false,
     "free": false,
@@ -47,10 +78,10 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
   },
   {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "venue": "ymca-scarborough",
     "start": "06:30",
-    "end": "07:00",
+    "end": "10:00",
     "type": "Lane Swim",
     "womenOnly": false,
     "free": false,
@@ -58,7 +89,7 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
   },
   {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "venue": "ymca-north-york",
     "start": "07:00",
     "end": "07:50",
@@ -69,7 +100,7 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
   },
   {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -80,29 +111,7 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
   },
   {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "07:00",
-    "end": "07:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "07:45",
-    "end": "08:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "venue": "ymca-north-york",
     "start": "08:00",
     "end": "10:50",
@@ -113,7 +122,18 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
   },
   {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-30",
     "venue": "ymca-scarborough",
     "start": "08:45",
     "end": "09:30",
@@ -124,576 +144,15 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
   },
   {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "08:45",
-    "end": "10:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "10:00",
-    "end": "11:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-north-york",
-    "start": "11:00",
-    "end": "11:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-north-york",
-    "start": "12:00",
-    "end": "13:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "12:15",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "13:30",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "13:30",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-north-york",
-    "start": "14:00",
-    "end": "14:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "14:15",
-    "end": "18:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-north-york",
-    "start": "15:00",
-    "end": "21:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "18:30",
-    "end": "19:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "18:30",
-    "end": "19:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "19:15",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-28",
-    "venue": "ymca-scarborough",
-    "start": "19:15",
-    "end": "21:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "06:00",
-    "end": "06:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "06:30",
-    "end": "07:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "06:30",
-    "end": "07:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "07:00",
-    "end": "07:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "07:00",
-    "end": "07:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "07:00",
-    "end": "07:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "07:45",
-    "end": "09:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "08:00",
-    "end": "10:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
     "start": "09:00",
     "end": "09:45",
     "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "09:00",
-    "end": "10:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "10:00",
-    "end": "11:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "11:00",
-    "end": "11:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "11:00",
-    "end": "12:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "11:30",
-    "end": "12:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "12:00",
-    "end": "14:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "12:15",
-    "end": "13:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "13:30",
-    "end": "14:15",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "13:30",
-    "end": "14:15",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "14:15",
-    "end": "18:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "15:00",
-    "end": "15:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "16:00",
-    "end": "18:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "18:00",
-    "end": "20:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "18:00",
-    "end": "20:00",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "19:00",
-    "end": "19:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-north-york",
-    "start": "20:00",
-    "end": "21:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "20:00",
-    "end": "20:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "20:00",
-    "end": "20:45",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-29",
-    "venue": "ymca-scarborough",
-    "start": "20:45",
-    "end": "21:30",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-north-york",
-    "start": "06:00",
-    "end": "06:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-scarborough",
-    "start": "06:30",
-    "end": "21:30",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-scarborough",
-    "start": "06:30",
-    "end": "10:00",
-    "type": "Lane Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-north-york",
-    "start": "07:00",
-    "end": "07:50",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-scarborough",
-    "start": "07:00",
-    "end": "07:45",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-north-york",
-    "start": "08:00",
-    "end": "10:50",
-    "type": "Leisure Swim",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
-  },
-  {
-    "date": "2026-12-30",
-    "venue": "ymca-scarborough",
-    "start": "08:45",
-    "end": "09:30",
-    "type": "Aquafit",
-    "womenOnly": false,
-    "free": false,
-    "fee": "YMCA membership or day pass",
-    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-30",
@@ -705,6 +164,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "10:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-30",
@@ -741,6 +211,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-30",
     "venue": "ymca-scarborough",
     "start": "13:30",
     "end": "14:15",
@@ -760,6 +252,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "14:00",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-30",
@@ -793,6 +296,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "19:00",
+    "end": "19:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-30",
+    "venue": "ymca-west-end",
+    "start": "20:00",
+    "end": "20:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-30",
@@ -807,6 +332,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
     "venue": "ymca-north-york",
     "start": "06:00",
     "end": "07:50",
@@ -815,6 +351,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-31",
@@ -851,6 +398,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
     "venue": "ymca-north-york",
     "start": "08:00",
     "end": "08:50",
@@ -870,6 +428,39 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2026-12-31",
@@ -895,6 +486,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "09:00",
+    "end": "09:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-31",
     "venue": "ymca-scarborough",
     "start": "10:00",
     "end": "17:30",
@@ -903,6 +505,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "10:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-31",
@@ -928,6 +541,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
     "venue": "ymca-north-york",
     "start": "12:00",
     "end": "14:50",
@@ -939,6 +563,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2026-12-31",
     "venue": "ymca-scarborough",
     "start": "13:30",
     "end": "14:15",
@@ -947,6 +604,39 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "14:00",
+    "end": "15:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2026-12-31",
@@ -969,6 +659,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2026-12-31",
+    "venue": "ymca-west-end",
+    "start": "16:00",
+    "end": "16:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "10:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-01",
@@ -1005,6 +717,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-01",
+    "venue": "ymca-west-end",
+    "start": "08:00",
+    "end": "09:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-01",
     "venue": "ymca-scarborough",
     "start": "09:00",
     "end": "09:45",
@@ -1027,6 +750,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-01",
+    "venue": "ymca-west-end",
+    "start": "10:00",
+    "end": "10:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "ymca-mcdonald-family",
+    "start": "11:00",
+    "end": "11:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-01",
     "venue": "ymca-north-york",
     "start": "11:00",
     "end": "12:50",
@@ -1035,6 +780,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "ymca-west-end",
+    "start": "11:00",
+    "end": "12:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-01",
@@ -1049,6 +805,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-01",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "13:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "13:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-01",
     "venue": "ymca-scarborough",
     "start": "12:30",
     "end": "15:00",
@@ -1057,6 +835,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "ymca-west-end",
+    "start": "12:30",
+    "end": "14:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-01",
@@ -1071,6 +860,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-01",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "15:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-01",
     "venue": "ymca-north-york",
     "start": "14:00",
     "end": "16:00",
@@ -1079,6 +879,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-01",
+    "venue": "ymca-west-end",
+    "start": "14:45",
+    "end": "15:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "07:00",
+    "end": "09:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-02",
@@ -1090,6 +912,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-west-end",
+    "start": "07:00",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-02",
@@ -1137,6 +970,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "12:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "12:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-02",
     "venue": "ymca-north-york",
     "start": "09:00",
     "end": "10:50",
@@ -1145,6 +1000,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-west-end",
+    "start": "09:00",
+    "end": "09:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-west-end",
+    "start": "10:00",
+    "end": "11:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-02",
@@ -1159,6 +1036,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-02",
+    "venue": "ymca-west-end",
+    "start": "11:00",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-02",
     "venue": "ymca-north-york",
     "start": "12:00",
     "end": "14:50",
@@ -1167,6 +1055,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:15",
+    "end": "13:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:15",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-02",
@@ -1203,6 +1113,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "15:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-02",
     "venue": "ymca-north-york",
     "start": "15:00",
     "end": "15:50",
@@ -1211,6 +1132,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-west-end",
+    "start": "15:00",
+    "end": "17:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-02",
@@ -1224,6 +1156,61 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
   },
   {
+    "date": "2027-01-02",
+    "venue": "ymca-west-end",
+    "start": "17:00",
+    "end": "19:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-02",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "07:00",
+    "end": "09:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
     "date": "2027-01-03",
     "venue": "ymca-north-york",
     "start": "07:00",
@@ -1233,6 +1220,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-west-end",
+    "start": "07:00",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-03",
@@ -1280,6 +1278,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "12:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "12:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
     "venue": "ymca-north-york",
     "start": "09:00",
     "end": "10:50",
@@ -1288,6 +1308,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-west-end",
+    "start": "09:00",
+    "end": "09:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-west-end",
+    "start": "10:00",
+    "end": "11:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
   },
   {
     "date": "2027-01-03",
@@ -1302,6 +1344,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-03",
+    "venue": "ymca-west-end",
+    "start": "11:00",
+    "end": "15:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-03",
     "venue": "ymca-north-york",
     "start": "12:00",
     "end": "14:50",
@@ -1313,6 +1366,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:15",
+    "end": "13:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:15",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
     "venue": "ymca-scarborough",
     "start": "13:45",
     "end": "14:30",
@@ -1321,6 +1396,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "15:00",
+    "end": "16:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-03",
@@ -1346,6 +1432,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-03",
+    "venue": "ymca-west-end",
+    "start": "15:00",
+    "end": "17:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-03",
     "venue": "ymca-north-york",
     "start": "16:00",
     "end": "21:30",
@@ -1354,6 +1451,83 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "17:00",
+    "end": "17:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-west-end",
+    "start": "17:00",
+    "end": "19:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=13&embedded=1&pref_club=15851"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "19:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-03",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2026-12-28?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-04",
@@ -1379,6 +1553,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-04",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -1387,6 +1572,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "09:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-04",
@@ -1412,6 +1619,61 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "16:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:30",
+    "end": "16:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "10:00",
+    "end": "10:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-04",
     "venue": "ymca-scarborough",
     "start": "11:30",
     "end": "12:15",
@@ -1420,6 +1682,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-04",
@@ -1442,6 +1715,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "14:00",
+    "end": "14:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "15:00",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-04",
@@ -1467,6 +1762,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:00",
+    "end": "19:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
     "venue": "ymca-scarborough",
     "start": "19:00",
     "end": "20:30",
@@ -1478,6 +1784,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "19:45",
+    "end": "20:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:00",
+    "end": "20:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-04",
     "venue": "ymca-scarborough",
     "start": "20:30",
     "end": "21:30",
@@ -1486,6 +1825,39 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-04",
+    "venue": "ymca-north-york",
+    "start": "20:40",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "08:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-05",
@@ -1511,6 +1883,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-05",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -1519,6 +1902,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "09:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "10:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-05",
@@ -1533,6 +1938,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
     "venue": "ymca-scarborough",
     "start": "09:00",
     "end": "09:45",
@@ -1541,6 +1968,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-05",
@@ -1555,6 +1993,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "11:15",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
     "venue": "ymca-scarborough",
     "start": "11:30",
     "end": "12:15",
@@ -1563,6 +2012,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "12:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-05",
@@ -1588,6 +2059,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "13:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-05",
     "venue": "ymca-scarborough",
     "start": "13:30",
     "end": "14:15",
@@ -1599,6 +2092,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "16:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-north-york",
+    "start": "14:30",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-05",
     "venue": "ymca-scarborough",
     "start": "14:30",
     "end": "16:15",
@@ -1607,6 +2133,50 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "16:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "18:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:45",
+    "end": "20:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-05",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:00",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-05",
@@ -1643,6 +2213,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-06",
     "venue": "ymca-scarborough",
     "start": "06:30",
     "end": "16:15",
@@ -1665,6 +2257,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-06",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -1673,6 +2276,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "09:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-06",
@@ -1687,6 +2312,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:30",
+    "end": "11:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "10:00",
+    "end": "10:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-06",
     "venue": "ymca-scarborough",
     "start": "10:00",
     "end": "11:30",
@@ -1695,6 +2353,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-06",
@@ -1720,6 +2389,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-06",
     "venue": "ymca-scarborough",
     "start": "12:30",
     "end": "13:15",
@@ -1731,6 +2422,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "16:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "16:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
     "venue": "ymca-scarborough",
     "start": "13:30",
     "end": "14:15",
@@ -1739,6 +2452,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "14:00",
+    "end": "14:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "15:00",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-06",
@@ -1761,6 +2496,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:30",
+    "end": "20:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "19:45",
+    "end": "20:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-06",
@@ -1797,6 +2554,50 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:30",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-north-york",
+    "start": "20:40",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "21:00",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
+    "venue": "ymca-mcdonald-family",
+    "start": "21:00",
+    "end": "21:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-06",
     "venue": "ymca-scarborough",
     "start": "21:00",
     "end": "21:30",
@@ -1805,6 +2606,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-07",
@@ -1827,6 +2650,39 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "10:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-07",
@@ -1841,6 +2697,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
     "venue": "ymca-scarborough",
     "start": "09:00",
     "end": "09:45",
@@ -1849,6 +2727,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-07",
@@ -1863,6 +2752,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "12:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-07",
     "venue": "ymca-scarborough",
     "start": "12:30",
     "end": "13:15",
@@ -1871,6 +2782,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "13:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-07",
@@ -1885,6 +2818,61 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "16:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-north-york",
+    "start": "14:30",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "16:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "18:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
     "venue": "ymca-scarborough",
     "start": "18:30",
     "end": "19:15",
@@ -1896,6 +2884,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:00",
+    "end": "19:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-07",
     "venue": "ymca-scarborough",
     "start": "20:10",
     "end": "20:55",
@@ -1904,6 +2914,39 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "06:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:30",
+    "end": "07:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-08",
@@ -1929,6 +2972,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "07:00",
+    "end": "07:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -1937,6 +3002,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "09:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-08",
@@ -1962,6 +3049,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "17:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "17:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "10:00",
+    "end": "10:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
     "venue": "ymca-scarborough",
     "start": "10:30",
     "end": "11:15",
@@ -1970,6 +3090,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-08",
@@ -1984,6 +3115,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
     "venue": "ymca-scarborough",
     "start": "13:15",
     "end": "14:00",
@@ -1992,6 +3134,50 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "14:00",
+    "end": "14:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "15:00",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "17:00",
+    "end": "18:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "17:00",
+    "end": "18:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-08",
@@ -2039,6 +3225,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:00",
+    "end": "19:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-north-york",
+    "start": "19:30",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-08",
     "venue": "ymca-scarborough",
     "start": "19:30",
     "end": "21:30",
@@ -2049,6 +3257,72 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
   },
   {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:00",
+    "end": "20:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-08",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:30",
+    "end": "21:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "07:00",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "08:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
     "date": "2027-01-09",
     "venue": "ymca-scarborough",
     "start": "08:00",
@@ -2080,6 +3354,50 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "09:00",
+    "end": "09:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:15",
+    "end": "13:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "13:00",
+    "end": "13:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:15",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-09",
@@ -2115,6 +3433,116 @@ export const ymcaSchedule: RegionalEvent[] = [
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
   },
   {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "14:00",
+    "end": "14:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "15:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "15:00",
+    "end": "15:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-north-york",
+    "start": "16:00",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "19:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:15",
+    "end": "19:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-09",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:45",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "07:00",
+    "end": "08:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "08:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
     "date": "2027-01-10",
     "venue": "ymca-scarborough",
     "start": "08:00",
@@ -2149,6 +3577,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-10",
+    "venue": "ymca-north-york",
+    "start": "09:00",
+    "end": "12:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:15",
+    "end": "13:00",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:15",
+    "end": "14:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
     "venue": "ymca-scarborough",
     "start": "13:30",
     "end": "17:30",
@@ -2179,6 +3640,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "15:00",
+    "end": "16:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-10",
@@ -2190,6 +3662,83 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-north-york",
+    "start": "15:30",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "17:00",
+    "end": "17:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "18:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:45",
+    "end": "19:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-10",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:45",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-04?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-11",
@@ -2215,6 +3764,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-11",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -2223,6 +3783,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "09:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-11",
@@ -2248,6 +3830,61 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "09:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "16:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:30",
+    "end": "16:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "10:00",
+    "end": "10:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-11",
     "venue": "ymca-scarborough",
     "start": "11:30",
     "end": "12:15",
@@ -2256,6 +3893,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-11",
@@ -2278,6 +3926,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "14:00",
+    "end": "14:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "15:00",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-11",
@@ -2303,6 +3973,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:00",
+    "end": "19:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
     "venue": "ymca-scarborough",
     "start": "19:00",
     "end": "20:30",
@@ -2314,6 +3995,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "19:45",
+    "end": "20:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:00",
+    "end": "20:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-11",
     "venue": "ymca-scarborough",
     "start": "20:30",
     "end": "21:30",
@@ -2322,6 +4036,39 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-11",
+    "venue": "ymca-north-york",
+    "start": "20:40",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-12",
@@ -2347,6 +4094,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-12",
     "venue": "ymca-scarborough",
     "start": "07:00",
     "end": "07:45",
@@ -2355,6 +4113,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "09:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "10:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-12",
@@ -2369,6 +4149,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
     "venue": "ymca-scarborough",
     "start": "09:00",
     "end": "09:45",
@@ -2377,6 +4179,17 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-12",
@@ -2391,6 +4204,17 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "11:15",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
     "venue": "ymca-scarborough",
     "start": "11:30",
     "end": "12:15",
@@ -2399,6 +4223,28 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "12:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
   },
   {
     "date": "2027-01-12",
@@ -2424,6 +4270,28 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "13:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-12",
     "venue": "ymca-scarborough",
     "start": "13:30",
     "end": "14:15",
@@ -2435,6 +4303,39 @@ export const ymcaSchedule: RegionalEvent[] = [
   },
   {
     "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "16:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-north-york",
+    "start": "14:30",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-12",
     "venue": "ymca-scarborough",
     "start": "14:30",
     "end": "16:15",
@@ -2443,6 +4344,50 @@ export const ymcaSchedule: RegionalEvent[] = [
     "free": false,
     "fee": "YMCA membership or day pass",
     "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "16:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "18:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:45",
+    "end": "20:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-12",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:00",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
   },
   {
     "date": "2027-01-12",
@@ -2472,6 +4417,710 @@ export const ymcaSchedule: RegionalEvent[] = [
     "start": "20:15",
     "end": "21:30",
     "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "06:30",
+    "end": "16:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "06:30",
+    "end": "10:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "07:00",
+    "end": "07:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "09:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "08:45",
+    "end": "09:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:30",
+    "end": "11:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "10:00",
+    "end": "10:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "10:00",
+    "end": "11:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "11:30",
+    "end": "12:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "11:30",
+    "end": "16:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "12:30",
+    "end": "13:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "16:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "16:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "13:30",
+    "end": "14:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "14:00",
+    "end": "14:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "15:00",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "16:15",
+    "end": "20:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "18:30",
+    "end": "19:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:30",
+    "end": "20:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "19:45",
+    "end": "20:30",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "20:05",
+    "end": "20:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "20:15",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "20:15",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "20:30",
+    "end": "21:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-north-york",
+    "start": "20:40",
+    "end": "21:30",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "21:00",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-mcdonald-family",
+    "start": "21:00",
+    "end": "21:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-13",
+    "venue": "ymca-scarborough",
+    "start": "21:00",
+    "end": "21:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "06:00",
+    "end": "07:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "06:00",
+    "end": "06:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "06:30",
+    "end": "16:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "06:30",
+    "end": "08:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "07:00",
+    "end": "07:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "08:00",
+    "end": "08:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "08:00",
+    "end": "10:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "08:00",
+    "end": "16:15",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "09:00",
+    "end": "11:15",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "09:00",
+    "end": "09:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "11:00",
+    "end": "11:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "11:30",
+    "end": "12:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "12:00",
+    "end": "12:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "12:00",
+    "end": "12:50",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "12:30",
+    "end": "13:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "13:00",
+    "end": "14:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "13:00",
+    "end": "13:50",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "13:30",
+    "end": "14:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "16:00",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "14:00",
+    "end": "17:45",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-north-york",
+    "start": "14:30",
+    "end": "16:00",
+    "type": "Leisure Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=1&embedded=1&pref_club=21785"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "16:00",
+    "end": "17:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "18:00",
+    "end": "18:45",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "18:30",
+    "end": "19:15",
+    "type": "Aquafit",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=16&embedded=1&pref_club=20596"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:00",
+    "end": "19:30",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-mcdonald-family",
+    "start": "19:30",
+    "end": "21:45",
+    "type": "Lane Swim",
+    "womenOnly": false,
+    "free": false,
+    "fee": "YMCA membership or day pass",
+    "source": "https://ymcanorthyork.virtuagym.com/classes/week/2027-01-11?event_type=2&embedded=1&pref_club=90765"
+  },
+  {
+    "date": "2027-01-14",
+    "venue": "ymca-scarborough",
+    "start": "20:10",
+    "end": "20:55",
+    "type": "Aquafit",
     "womenOnly": false,
     "free": false,
     "fee": "YMCA membership or day pass",

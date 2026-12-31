@@ -5,6 +5,8 @@ import { addDays, dedupeAndSort, torontoDateKey } from "./lib/regional-schedule.
 const centres = [
   { id: "ymca-north-york", name: "North York YMCA", shortName: "North York YMCA", district: "North York", lat: 43.769, lng: -79.387, color: "#bd343b", slug: "north-york-ymca", club: 21785, activity: 1 },
   { id: "ymca-scarborough", name: "Scarborough YMCA", shortName: "Scarborough YMCA", district: "Scarborough", lat: 43.773, lng: -79.257, color: "#bd343b", slug: "scarborough-ymca", club: 20596, activity: 16 },
+  { id: "ymca-mcdonald-family", name: "McDonald Family YMCA", shortName: "McDonald Family YMCA", district: "Toronto and East York", lat: 43.6472, lng: -79.3996, color: "#bd343b", slug: "McDonald-Family-YMCA-Centre", club: 90765, activity: 2 },
+  { id: "ymca-west-end", name: "West End YMCA", shortName: "West End YMCA", district: "Toronto and East York", lat: 43.6534225, lng: -79.42593, color: "#bd343b", slug: "west-end-ymca", club: 15851, activity: 13 },
 ];
 const today = torontoDateKey();
 const end = addDays(today, 15);
