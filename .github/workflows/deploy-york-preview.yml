@@ -8,6 +8,7 @@ on:
       - codex/filters-localization-banner-test
       - codex/filter-panel-accordion-test
       - codex/ymca-swim-test
+      - codex/ymca-downtown-test
 
 permissions:
   contents: read
